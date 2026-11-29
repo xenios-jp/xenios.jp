@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:38:44.697Z",
+  "generatedAt": "2026-11-29T21:55:43.850Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -300,54 +300,51 @@
           }
         },
         {
-          "id": "comment-4817752791",
+          "id": "comment-4425767551",
           "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/514#issuecomment-4817752791",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/351#issuecomment-4425767551",
           "author": "xenios-jp",
-          "createdAt": "2026-06-27",
-          "createdAtMs": 1782565995000,
-          "issueNumber": 514,
-          "excerpt": "Plays so fine 💯. Just some minor graphics glitches i.e scope all reddish. 9/10",
+          "createdAt": "2026-05-11",
+          "createdAtMs": 1778539612000,
+          "issueNumber": 351,
+          "excerpt": "Cyan for a split second, then black screen, then crashes back to dashboard. Relaunch stays black. Have to restart app to get back to dashboard.",
           "images": [],
           "meta": {
-            "status": "playable",
-            "perf": "great",
-            "device": "iPhone 16 Pro",
-            "platform": "iOS",
-            "osVersion": "iOS 26.5",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "buildStage": "stable",
-            "commitShort": "`57c3ca140`"
-          }
-        },
-        {
-          "id": "comment-4702923908",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/514#issuecomment-4702923908",
-          "author": "xenios-jp",
-          "createdAt": "2026-06-14",
-          "createdAtMs": 1781468089000,
-          "issueNumber": 514,
-          "excerpt": "campaign and special ops works okay",
-          "images": [
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/41560817/1781468082414-1.jpg",
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/41560817/1781468082414-2.jpg"
-          ],
-          "meta": {
-            "status": "playable",
-            "perf": "ok",
-            "device": "iPhone 16",
+            "status": "nothing",
+            "perf": "n/a",
+            "device": "iPad Pro 11-inch (M5)",
             "platform": "iOS",
             "osVersion": "iOS 26.4.2",
             "gpuBackend": "MSL",
             "buildChannel": "self-built",
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
+            "appVersion": "1.0.1",
+            "buildNumber": "9288",
             "buildStage": "stable",
-            "commitShort": "`57c3ca140`"
+            "commitShort": "`056d2f64d`"
+          }
+        },
+        {
+          "id": "issue-351",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/351",
+          "author": "xenios-jp",
+          "createdAt": "2026-03-24",
+          "createdAtMs": 1774323741000,
+          "issueNumber": 351,
+          "excerpt": "Doesn’t launch",
+          "images": [],
+          "meta": {
+            "status": "nothing",
+            "perf": "n/a",
+            "device": "iPhone 14 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 16.4.1",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "1.0.1",
+            "buildNumber": "9288",
+            "buildStage": "stable",
+            "commitShort": "`056d2f64d`"
           }
         }
       ]
@@ -2164,10 +2161,22 @@
     },
     "45410912": {
       "titleId": "45410912",
-      "issueNumber": 634,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/634",
-      "updatedAt": "2026-09-13",
+      "issueNumber": 101,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/101",
+      "updatedAt": "2026-11-29",
       "entries": [
+        {
+          "id": "issue-858",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/858",
+          "author": "NikanGameDev",
+          "createdAt": "2026-11-29",
+          "createdAtMs": 1795989169000,
+          "issueNumber": 858,
+          "excerpt": "It works very well. It actually plays way better than I expected. Controls are kinda difficult on touchscreen, so I connected a controller and it worked perfectly. I saw some reports about the audio not working, but for me the audio did work. Vibration on the controller works.\nIt does get a slight lag spike when entering portals.\n\n(I use XeniOS on LiveContainer with StikDebug)",
+          "images": [],
+          "meta": {}
+        },
         {
           "id": "comment-5653444538",
           "type": "comment",
@@ -2276,34 +2285,6 @@
             "device": "iPhone12,1",
             "platform": "iOS",
             "osVersion": "iOS 17.5.1",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "buildStage": "stable",
-            "commitShort": "`056d2f64d`"
-          }
-        },
-        {
-          "id": "comment-4060692488",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/252#issuecomment-4060692488",
-          "author": "xenios-jp",
-          "createdAt": "2026-03-14",
-          "createdAtMs": 1773500931000,
-          "issueNumber": 252,
-          "excerpt": "No audio or text.",
-          "images": [
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410912/1773500928011-1.jpg",
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410912/1773500928011-2.jpg",
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410912/1773500928011-3.jpg"
-          ],
-          "meta": {
-            "status": "playable",
-            "perf": "poor",
-            "device": "iPhone 17 Pro Max",
-            "platform": "iOS",
-            "osVersion": "iOS 26.3.1",
             "gpuBackend": "MSL",
             "buildChannel": "self-built",
             "appVersion": "1.0.1",

@@ -132816,24 +132816,42 @@
     "titleIds": [
       "45410912"
     ],
-    "status": "ingame",
+    "status": "playable",
     "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone18,5",
+      "device": "iPhone 15 Pro Max",
       "platform": "ios",
-      "osVersion": "26.3",
+      "osVersion": "26.6.2",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-09-13",
+    "updatedAt": "2026-11-29",
     "issueNumber": 101,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/101",
-    "notes": "No text and audio at all, but if you remember how to navigate to start a new game, in game performance is very good ( fps above 45",
+    "notes": "It works very well. It actually plays way better than I expected. Controls are kinda difficult on touchscreen, so I connected a controller and it worked perfectly. I saw some reports about the audio not working, but for me the audio did work. Vibration on the controller works.\nIt does get a slight lag spike when entering portals.\n\n(I use XeniOS on LiveContainer with StikDebug)",
     "reports": [
+      {
+        "device": "iPhone 15 Pro Max",
+        "platform": "ios",
+        "osVersion": "26.6.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-11-29",
+        "notes": "It works very well. It actually plays way better than I expected. Controls are kinda difficult on touchscreen, so I connected a controller and it worked perfectly. I saw some reports about the audio not working, but for me the audio did work. Vibration on the controller works.\nIt does get a slight lag spike when entering portals.\n\n(I use XeniOS on LiveContainer with StikDebug)",
+        "screenshots": [],
+        "source": "github",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac"
+        }
+      },
       {
         "device": "iPhone18,5",
         "platform": "ios",
@@ -132905,56 +132923,56 @@
     ],
     "summaries": {
       "all": {
-        "status": "ingame",
+        "status": "playable",
         "perf": "great",
-        "notes": "No text and audio at all, but if you remember how to navigate to start a new game, in game performance is very good ( fps above 45",
-        "updatedAt": "2026-09-13",
-        "reportCount": 3,
+        "notes": "It works very well. It actually plays way better than I expected. Controls are kinda difficult on touchscreen, so I connected a controller and it worked perfectly. I saw some reports about the audio not working, but for me the audio did work. Vibration on the controller works.\nIt does get a slight lag spike when entering portals.\n\n(I use XeniOS on LiveContainer with StikDebug)",
+        "updatedAt": "2026-11-29",
+        "reportCount": 4,
         "latestReport": {
-          "device": "iPhone18,5",
+          "device": "iPhone 15 Pro Max",
           "platform": "ios",
-          "osVersion": "26.3",
+          "osVersion": "26.6.2",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
+          "status": "playable",
           "perf": "great",
-          "date": "2026-09-13",
-          "notes": "No text and audio at all, but if you remember how to navigate to start a new game, in game performance is very good ( fps above 45",
+          "date": "2026-11-29",
+          "notes": "It works very well. It actually plays way better than I expected. Controls are kinda difficult on touchscreen, so I connected a controller and it worked perfectly. I saw some reports about the audio not working, but for me the audio did work. Vibration on the controller works.\nIt does get a slight lag spike when entering portals.\n\n(I use XeniOS on LiveContainer with StikDebug)",
           "screenshots": [],
-          "source": "app",
+          "source": "github",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac"
           }
         },
         "bestReport": {
-          "device": "iPhone18,5",
+          "device": "iPhone 15 Pro Max",
           "platform": "ios",
-          "osVersion": "26.3",
+          "osVersion": "26.6.2",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
+          "status": "playable",
           "perf": "great",
-          "date": "2026-09-13",
-          "notes": "No text and audio at all, but if you remember how to navigate to start a new game, in game performance is very good ( fps above 45",
+          "date": "2026-11-29",
+          "notes": "It works very well. It actually plays way better than I expected. Controls are kinda difficult on touchscreen, so I connected a controller and it worked perfectly. I saw some reports about the audio not working, but for me the audio did work. Vibration on the controller works.\nIt does get a slight lag spike when entering portals.\n\n(I use XeniOS on LiveContainer with StikDebug)",
           "screenshots": [],
-          "source": "app",
+          "source": "github",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac"
           }
         },
-        "device": "iPhone18,5",
+        "device": "iPhone 15 Pro Max",
         "platform": "ios",
-        "osVersion": "26.3",
+        "osVersion": "26.6.2",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac"
         }
       }
     }
