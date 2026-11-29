@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **443 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **444 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **253** · 🔵 In-Game: **66** · 🟡 Intro: **22** · 🟠 Loads: **48** · 🔴 Doesn't Boot: **54**
+> 🟢 Playable: **254** · 🔵 In-Game: **66** · 🟡 Intro: **22** · 🟠 Loads: **48** · 🔴 Doesn't Boot: **54**
 >
-> 📱 iOS: **409** · 🖥️ macOS: **55**
+> 📱 iOS: **410** · 🖥️ macOS: **55**
 
 ## Legend
 
@@ -68,6 +68,7 @@
 | 🟢 | Contra | `58410818` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-06-07 |
 | 🟢 | Crackdown | `4D5307DC` | 📱 iOS | Playable | 🚀 Great | iPhone19,7 | 2026-11-20 |
 | 🟢 | Crash Of The Titans | `565507E4` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro | 2026-11-21 |
+| 🟢 | Crysis | `45410968` | 📱 iOS | Playable | 🚀 Great | iPhone19,7 | 2026-11-29 |
 | 🟢 | Dante's Inferno | `454108CF` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-15 |
 | 🟢 | Dark Souls | `4E4D083A` | 📱 iOS | Playable | 👌 OK | iPhone 15 Pro Max | 2026-11-15 |
 | 🟢 | Dark Souls 2 | `465307E4` | 📱 iOS | Playable | 🐢 Poor | iPhone 17 Pro Max | 2026-07-22 |
@@ -126,7 +127,7 @@
 | 🟢 | Guitar Hero III Legends of Rock | `415607F7` | 📱 iOS | Playable | 👌 OK | iPhone 13 mini | 2026-03-22 |
 | 🟢 | Halo - Combat Evolved (USA).xiso | `4D530004` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro | 2026-11-16 |
 | 🟢 | Halo 2 | `4D530064` | 📱 iOS | Playable | 👌 OK | iPad19,1 | 2026-11-22 |
-| 🟢 | Halo 3 | `4D5307E6` | 🖥️ macOS, 📱 iOS | Playable | 👌 OK | iPad Air 11-inch (M2) | 2026-11-16 |
+| 🟢 | Halo 3 | `4D5307E6` | 🖥️ macOS, 📱 iOS | Playable | 🚀 Great | 17 pro | 2026-11-29 |
 | 🟢 | Halo 3: ODST | `4D530877` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro | 2026-11-19 |
 | 🟢 | Halo 4 | `4D530919` | 📱 iOS | Playable | 🚀 Great | iPad19,1 | 2026-11-07 |
 | 🟢 | Halo Wars | `4D530808` | 📱 iOS | Playable | 👌 OK | iPad19,1 | 2026-11-08 |

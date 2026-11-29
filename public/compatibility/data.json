@@ -44467,24 +44467,99 @@
     "titleIds": [
       "45410968"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
-    "screenshots": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone19,7",
+      "platform": "ios",
+      "osVersion": "27.2.1",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-11-29",
+    "issueNumber": 856,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/856",
+    "notes": "Runs great on 18 pro Max",
+    "reports": [
+      {
+        "device": "iPhone19,7",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-11-29",
+        "notes": "Runs great on 18 pro Max",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      }
+    ],
+    "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410968/1795952926488-1.jpg"
+    ],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "Runs great on 18 pro Max",
+        "updatedAt": "2026-11-29",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone19,7",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-11-29",
+          "notes": "Runs great on 18 pro Max",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone19,7",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-11-29",
+          "notes": "Runs great on 18 pro Max",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "device": "iPhone19,7",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
       }
     }
   },
@@ -81532,24 +81607,42 @@
       "4D530939"
     ],
     "status": "playable",
-    "perf": "ok",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "macos",
       "ios"
     ],
     "lastReport": {
-      "device": "iPad Air 11-inch (M2)",
+      "device": "17 pro",
       "platform": "ios",
-      "osVersion": "27.2",
+      "osVersion": "26.7.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-16",
+    "updatedAt": "2026-11-29",
     "issueNumber": 42,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/42",
-    "notes": "Runs at about 30 FPS, shader caching makes it stutter sometimes",
+    "notes": "Jzndjsms",
     "reports": [
+      {
+        "device": "17 pro",
+        "platform": "ios",
+        "osVersion": "26.7.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-11-29",
+        "notes": "Jzndjsms",
+        "screenshots": [],
+        "source": "github",
+        "build": {
+          "appVersion": "0.4.2",
+          "buildNumber": "45",
+          "commitShort": "7f5bda9e8"
+        }
+      },
       {
         "device": "iPhone 17 Pro",
         "platform": "ios",
@@ -81876,55 +81969,55 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "ok",
-        "notes": "Runs at about 30 FPS, shader caching makes it stutter sometimes",
-        "updatedAt": "2026-11-16",
-        "reportCount": 18,
+        "perf": "great",
+        "notes": "Jzndjsms",
+        "updatedAt": "2026-11-29",
+        "reportCount": 19,
         "latestReport": {
-          "device": "iPhone 17 Pro",
+          "device": "17 pro",
           "platform": "ios",
-          "osVersion": "27.2.1",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "great",
-          "date": "2026-11-16",
-          "notes": "Only issue is the beginning cutscene loops over and over. it plays up until right before arbiter and just restarts",
-          "screenshots": [],
-          "source": "app",
-          "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
-          }
-        },
-        "bestReport": {
-          "device": "iPad Air 11-inch (M2)",
-          "platform": "ios",
-          "osVersion": "27.2",
+          "osVersion": "26.7.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-11-07",
-          "notes": "Runs at about 30 FPS, shader caching makes it stutter sometimes",
+          "perf": "great",
+          "date": "2026-11-29",
+          "notes": "Jzndjsms",
           "screenshots": [],
-          "source": "app",
+          "source": "github",
           "build": {
-            "appVersion": "2.2.4",
-            "buildNumber": "11500",
-            "commitShort": "bef950648"
+            "appVersion": "0.4.2",
+            "buildNumber": "45",
+            "commitShort": "7f5bda9e8"
           }
         },
-        "device": "iPad Air 11-inch (M2)",
+        "bestReport": {
+          "device": "17 pro",
+          "platform": "ios",
+          "osVersion": "26.7.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-11-29",
+          "notes": "Jzndjsms",
+          "screenshots": [],
+          "source": "github",
+          "build": {
+            "appVersion": "0.4.2",
+            "buildNumber": "45",
+            "commitShort": "7f5bda9e8"
+          }
+        },
+        "device": "17 pro",
         "platform": "ios",
-        "osVersion": "27.2",
+        "osVersion": "26.7.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.2.4",
-          "buildNumber": "11500",
-          "commitShort": "bef950648"
+          "appVersion": "0.4.2",
+          "buildNumber": "45",
+          "commitShort": "7f5bda9e8"
         }
       }
     }
