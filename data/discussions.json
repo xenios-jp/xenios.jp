@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T06:13:29.504Z",
+  "generatedAt": "2026-11-29T05:19:51.686Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -203,8 +203,30 @@
       "titleId": "41560817",
       "issueNumber": 767,
       "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/767",
-      "updatedAt": "2026-11-08",
+      "updatedAt": "2026-11-29",
       "entries": [
+        {
+          "id": "comment-7251151300",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/767#issuecomment-7251151300",
+          "author": "xenios-jp",
+          "createdAt": "2026-11-29",
+          "createdAtMs": 1795929363000,
+          "issueNumber": 767,
+          "excerpt": "When in Serious thermal states. Sometimes the frames go from 15-45 fps",
+          "images": [],
+          "meta": {
+            "status": "ingame",
+            "perf": "ok",
+            "device": "iPhone 13 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        },
         {
           "id": "issue-767",
           "type": "issue",
@@ -320,30 +342,6 @@
             "device": "iPhone 16",
             "platform": "iOS",
             "osVersion": "iOS 26.4.2",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "buildStage": "stable",
-            "commitShort": "`57c3ca140`"
-          }
-        },
-        {
-          "id": "issue-514",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/514",
-          "author": "xenios-jp",
-          "createdAt": "2026-06-14",
-          "createdAtMs": 1781437586000,
-          "issueNumber": 514,
-          "excerpt": "it doesn’t launch",
-          "images": [],
-          "meta": {
-            "status": "nothing",
-            "perf": "n/a",
-            "device": "iPhone 13",
-            "platform": "iOS",
-            "osVersion": "iOS 18.5",
             "gpuBackend": "MSL",
             "buildChannel": "self-built",
             "appVersion": "2.0.1",
@@ -4786,6 +4784,66 @@
           "excerpt": "Boot it 5-7 times so it stops crashing/plays audio. Audio is inconsistent throughout.",
           "images": [],
           "meta": {}
+        }
+      ]
+    },
+    "434D083D": {
+      "titleId": "434D083D",
+      "issueNumber": 855,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/855",
+      "updatedAt": "2026-11-28",
+      "entries": [
+        {
+          "id": "issue-855",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/855",
+          "author": "xenios-jp",
+          "createdAt": "2026-11-28",
+          "createdAtMs": 1795856122000,
+          "issueNumber": 855,
+          "excerpt": "Oclusion set to strict, resolution 1, runs great also on low power mode. 18 Pro Max.",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone19,7",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        }
+      ]
+    },
+    "555307D4": {
+      "titleId": "555307D4",
+      "issueNumber": 854,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/854",
+      "updatedAt": "2026-11-28",
+      "entries": [
+        {
+          "id": "issue-854",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/854",
+          "author": "xenios-jp",
+          "createdAt": "2026-11-28",
+          "createdAtMs": 1795855841000,
+          "issueNumber": 854,
+          "excerpt": "Runs great în 18 Pro Max, Oclusion has to be set to strict.",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone19,7",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
         }
       ]
     },

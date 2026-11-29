@@ -12328,24 +12328,97 @@
     "titleIds": [
       "555307D4"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone19,7",
+      "platform": "ios",
+      "osVersion": "27.2.1",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-11-28",
+    "issueNumber": 854,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/854",
+    "notes": "Runs great în 18 Pro Max, Oclusion has to be set to strict.",
+    "reports": [
+      {
+        "device": "iPhone19,7",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-11-28",
+        "notes": "Runs great în 18 Pro Max, Oclusion has to be set to strict.",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "Runs great în 18 Pro Max, Oclusion has to be set to strict.",
+        "updatedAt": "2026-11-28",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone19,7",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-11-28",
+          "notes": "Runs great în 18 Pro Max, Oclusion has to be set to strict.",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone19,7",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-11-28",
+          "notes": "Runs great în 18 Pro Max, Oclusion has to be set to strict.",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "device": "iPhone19,7",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
       }
     }
   },
@@ -21917,24 +21990,6 @@
           "buildNumber": "12324",
           "commitShort": "0c5630661"
         }
-      },
-      {
-        "device": "iPhone 15 Pro Max",
-        "platform": "ios",
-        "osVersion": "26.3",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "ingame",
-        "perf": "ok",
-        "date": "2026-03-09",
-        "notes": "Intro is messed up, but loads.\n\nCrashes occasionally (upon new game, and certain heavy scene changes)\n\nSlows down occasionally, lights also visible through geometry, and models sometimes appear and disappear.",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "1.0.0",
-          "buildNumber": "9280",
-          "commitShort": "2633e8177"
-        }
       }
     ],
     "screenshots": [],
@@ -21944,7 +21999,7 @@
         "perf": "ok",
         "notes": "Is kindy slow sometimes…",
         "updatedAt": "2026-11-28",
-        "reportCount": 2,
+        "reportCount": 1,
         "latestReport": {
           "device": "iPhone 13 Pro Max",
           "platform": "ios",
@@ -35007,17 +35062,35 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPad19,1",
+      "device": "iPhone 13 Pro Max",
       "platform": "ios",
-      "osVersion": "27.2",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-08",
+    "updatedAt": "2026-11-29",
     "issueNumber": 29,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/29",
-    "notes": "I can start the game, level loads crashed during playing",
+    "notes": "When in Serious thermal states. Sometimes the frames go from 15-45 fps",
     "reports": [
+      {
+        "device": "iPhone 13 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "ok",
+        "date": "2026-11-29",
+        "notes": "When in Serious thermal states. Sometimes the frames go from 15-45 fps",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPad19,1",
         "platform": "ios",
@@ -35081,54 +35154,54 @@
       "all": {
         "status": "ingame",
         "perf": "ok",
-        "notes": "I can start the game, level loads crashed during playing",
-        "updatedAt": "2026-11-08",
-        "reportCount": 3,
+        "notes": "When in Serious thermal states. Sometimes the frames go from 15-45 fps",
+        "updatedAt": "2026-11-29",
+        "reportCount": 4,
         "latestReport": {
-          "device": "iPad19,1",
+          "device": "iPhone 13 Pro Max",
           "platform": "ios",
-          "osVersion": "27.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "ingame",
           "perf": "ok",
-          "date": "2026-11-08",
-          "notes": "I can start the game, level loads crashed during playing",
+          "date": "2026-11-29",
+          "notes": "When in Serious thermal states. Sometimes the frames go from 15-45 fps",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.1",
-            "buildNumber": "11662",
-            "commitShort": "cf7c7ee45"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPad19,1",
+          "device": "iPhone 13 Pro Max",
           "platform": "ios",
-          "osVersion": "27.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "ingame",
           "perf": "ok",
-          "date": "2026-11-08",
-          "notes": "I can start the game, level loads crashed during playing",
+          "date": "2026-11-29",
+          "notes": "When in Serious thermal states. Sometimes the frames go from 15-45 fps",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.1",
-            "buildNumber": "11662",
-            "commitShort": "cf7c7ee45"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPad19,1",
+        "device": "iPhone 13 Pro Max",
         "platform": "ios",
-        "osVersion": "27.2",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.1",
-          "buildNumber": "11662",
-          "commitShort": "cf7c7ee45"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
@@ -52410,24 +52483,97 @@
     "titleIds": [
       "434D083D"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone19,7",
+      "platform": "ios",
+      "osVersion": "27.2.1",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-11-28",
+    "issueNumber": 855,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/855",
+    "notes": "Oclusion set to strict, resolution 1, runs great also on low power mode. 18 Pro Max.",
+    "reports": [
+      {
+        "device": "iPhone19,7",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-11-28",
+        "notes": "Oclusion set to strict, resolution 1, runs great also on low power mode. 18 Pro Max.",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "Oclusion set to strict, resolution 1, runs great also on low power mode. 18 Pro Max.",
+        "updatedAt": "2026-11-28",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone19,7",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-11-28",
+          "notes": "Oclusion set to strict, resolution 1, runs great also on low power mode. 18 Pro Max.",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone19,7",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-11-28",
+          "notes": "Oclusion set to strict, resolution 1, runs great also on low power mode. 18 Pro Max.",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "device": "iPhone19,7",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
       }
     }
   },
@@ -189753,7 +189899,7 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPad (A16)",
+      "device": "iPad A16",
       "platform": "ios",
       "osVersion": "27.3",
       "arch": "arm64",
@@ -189765,7 +189911,7 @@
     "notes": "Playable at 20 to 30fps but crashes due to OOM",
     "reports": [
       {
-        "device": "iPad (A16)",
+        "device": "iPad A16",
         "platform": "ios",
         "osVersion": "27.3",
         "arch": "arm64",
@@ -189774,7 +189920,12 @@
         "perf": "ok",
         "date": "2026-11-28",
         "notes": "Playable at 20 to 30fps but crashes due to OOM",
-        "screenshots": [],
+        "reportedTitleId": "555308B7",
+        "reportedTitle": "Watchdogs",
+        "screenshots": [
+          "https://github.com/user-attachments/assets/d1f9467d-bd66-4cd4-9582-7e5fbe687412"
+        ],
+        "submittedBy": "kolayuvan-cmyk",
         "source": "github",
         "build": {
           "appVersion": "2.33",
@@ -189782,7 +189933,9 @@
         }
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      "https://github.com/user-attachments/assets/d1f9467d-bd66-4cd4-9582-7e5fbe687412"
+    ],
     "summaries": {
       "all": {
         "status": "ingame",
@@ -189791,7 +189944,7 @@
         "updatedAt": "2026-11-28",
         "reportCount": 1,
         "latestReport": {
-          "device": "iPad (A16)",
+          "device": "iPad A16",
           "platform": "ios",
           "osVersion": "27.3",
           "arch": "arm64",
@@ -189800,7 +189953,12 @@
           "perf": "ok",
           "date": "2026-11-28",
           "notes": "Playable at 20 to 30fps but crashes due to OOM",
-          "screenshots": [],
+          "reportedTitleId": "555308B7",
+          "reportedTitle": "Watchdogs",
+          "screenshots": [
+            "https://github.com/user-attachments/assets/d1f9467d-bd66-4cd4-9582-7e5fbe687412"
+          ],
+          "submittedBy": "kolayuvan-cmyk",
           "source": "github",
           "build": {
             "appVersion": "2.33",
@@ -189808,7 +189966,7 @@
           }
         },
         "bestReport": {
-          "device": "iPad (A16)",
+          "device": "iPad A16",
           "platform": "ios",
           "osVersion": "27.3",
           "arch": "arm64",
@@ -189817,14 +189975,19 @@
           "perf": "ok",
           "date": "2026-11-28",
           "notes": "Playable at 20 to 30fps but crashes due to OOM",
-          "screenshots": [],
+          "reportedTitleId": "555308B7",
+          "reportedTitle": "Watchdogs",
+          "screenshots": [
+            "https://github.com/user-attachments/assets/d1f9467d-bd66-4cd4-9582-7e5fbe687412"
+          ],
+          "submittedBy": "kolayuvan-cmyk",
           "source": "github",
           "build": {
             "appVersion": "2.33",
             "buildNumber": "45"
           }
         },
-        "device": "iPad (A16)",
+        "device": "iPad A16",
         "platform": "ios",
         "osVersion": "27.3",
         "arch": "arm64",
