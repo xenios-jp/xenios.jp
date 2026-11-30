@@ -267,7 +267,7 @@
 | 🟢 | Ultra Street Fighter IV | `434307FC` | 📱 iOS | Playable | 👌 OK | iPhone 16 Pro Max | 2026-03-09 |
 | 🟢 | Virtua Fighter 5: Final Showdown | `534507EE` | 📱 iOS | Playable | 👌 OK | iPhone 17 Pro Max | 2026-03-03 |
 | 🟢 | WRC 5: FIA WORLD RALLY CHAMPIONSHIP | `573607E2` | 📱 iOS | Playable | 🐢 Poor | iPhone 17 Pro Max | 2026-03-17 |
-| 🟢 | WWE 2k14 | `545408B2` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Plus | 2026-11-27 |
+| 🟢 | WWE 2k14 | `545408B2` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Plus | 2026-11-30 |
 | 🟢 | WWE All Stars | `54510866` | 📱 iOS | Playable | 🚀 Great | iPad Pro 11-inch (M2) | 2026-11-08 |
 | 🟢 | WWE Smackdown vs RAW 2008 | `5451080B` | 📱 iOS | Playable | 👌 OK | iPhone 16e | 2026-03-16 |
 | 🟢 | X-Men Origins: Wolverine | `41560816` | 📱 iOS | Playable | 👌 OK | iPhone 13 Pro Max | 2026-11-11 |

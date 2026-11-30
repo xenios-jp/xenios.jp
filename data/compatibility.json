@@ -193661,11 +193661,29 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-30",
     "issueNumber": 827,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/827",
     "notes": "it works",
     "reports": [
+      {
+        "device": "iPhone 15 Plus",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "intro",
+        "perf": "poor",
+        "date": "2026-11-30",
+        "notes": "Game stuck at match start , royal rumble is playable and backstage brawls",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 16 Pro Max",
         "platform": "ios",
@@ -193709,18 +193727,18 @@
         "status": "playable",
         "perf": "great",
         "notes": "it works",
-        "updatedAt": "2026-11-27",
-        "reportCount": 2,
+        "updatedAt": "2026-11-30",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone 15 Plus",
           "platform": "ios",
-          "osVersion": "27.0",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "loads",
-          "perf": "great",
-          "date": "2026-11-27",
-          "notes": "It loads menus and everything but as soon as a match starts it crashes the guest. I might just have a bad copy of the game so I’ll try getting another one to test it out",
+          "status": "intro",
+          "perf": "poor",
+          "date": "2026-11-30",
+          "notes": "Game stuck at match start , royal rumble is playable and backstage brawls",
           "screenshots": [],
           "source": "app",
           "build": {
