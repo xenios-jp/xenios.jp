@@ -202765,17 +202765,35 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPad19,1",
+      "device": "iPhone 17 Pro",
       "platform": "ios",
-      "osVersion": "27.2",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-11-30",
     "issueNumber": 800,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/800",
-    "notes": "Laggs sometimes in new zones but in general playable on the ipad mini 8. Someqtimes while booting the game can crash but after its launched you can play",
+    "notes": "It does lag and stutter",
     "reports": [
+      {
+        "device": "iPhone 17 Pro",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-11-30",
+        "notes": "It does lag and stutter",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPad19,1",
         "platform": "ios",
@@ -202821,54 +202839,54 @@
       "all": {
         "status": "playable",
         "perf": "ok",
-        "notes": "Laggs sometimes in new zones but in general playable on the ipad mini 8. Someqtimes while booting the game can crash but after its launched you can play",
-        "updatedAt": "2026-11-22",
-        "reportCount": 2,
+        "notes": "It does lag and stutter",
+        "updatedAt": "2026-11-30",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPad19,1",
+          "device": "iPhone 17 Pro",
           "platform": "ios",
-          "osVersion": "27.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "ok",
-          "date": "2026-11-22",
-          "notes": "Laggs sometimes in new zones but in general playable on the ipad mini 8. Someqtimes while booting the game can crash but after its launched you can play",
+          "date": "2026-11-30",
+          "notes": "It does lag and stutter",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPad19,1",
+          "device": "iPhone 17 Pro",
           "platform": "ios",
-          "osVersion": "27.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "ok",
-          "date": "2026-11-22",
-          "notes": "Laggs sometimes in new zones but in general playable on the ipad mini 8. Someqtimes while booting the game can crash but after its launched you can play",
+          "date": "2026-11-30",
+          "notes": "It does lag and stutter",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPad19,1",
+        "device": "iPhone 17 Pro",
         "platform": "ios",
-        "osVersion": "27.2",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.3",
-          "buildNumber": "11940",
-          "commitShort": "77cc1358b"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
