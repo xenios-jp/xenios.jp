@@ -77804,11 +77804,29 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-11-30",
     "issueNumber": 62,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/62",
     "notes": "Now and then a small graphic glitch. Mostly in sky. Runs smooth",
     "reports": [
+      {
+        "device": "iPhone 16 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "ok",
+        "date": "2026-11-30",
+        "notes": "Lot of audio glitches and occasional black box graphics plus fps drops. Almost playable though",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.3",
+          "buildNumber": "11940",
+          "commitShort": "77cc1358b"
+        }
+      },
       {
         "device": "iPhone 17 Pro Max",
         "platform": "ios",
@@ -77895,18 +77913,18 @@
         "status": "playable",
         "perf": "great",
         "notes": "Now and then a small graphic glitch. Mostly in sky. Runs smooth",
-        "updatedAt": "2026-11-18",
-        "reportCount": 3,
+        "updatedAt": "2026-11-30",
+        "reportCount": 4,
         "latestReport": {
-          "device": "iPhone 17 Pro Max",
+          "device": "iPhone 16 Pro Max",
           "platform": "ios",
           "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "playable",
-          "perf": "great",
-          "date": "2026-11-18",
-          "notes": "Now and then a small graphic glitch. Mostly in sky. Runs smooth",
+          "status": "ingame",
+          "perf": "ok",
+          "date": "2026-11-30",
+          "notes": "Lot of audio glitches and occasional black box graphics plus fps drops. Almost playable though",
           "screenshots": [],
           "source": "app",
           "build": {
