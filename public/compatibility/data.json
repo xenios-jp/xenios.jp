@@ -81607,42 +81607,24 @@
       "4D530939"
     ],
     "status": "playable",
-    "perf": "great",
+    "perf": "ok",
     "tags": [],
     "platforms": [
       "macos",
       "ios"
     ],
     "lastReport": {
-      "device": "17 pro",
+      "device": "iPad Air 11-inch (M2)",
       "platform": "ios",
-      "osVersion": "26.7.3",
+      "osVersion": "27.2",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-29",
+    "updatedAt": "2026-11-16",
     "issueNumber": 42,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/42",
-    "notes": "Jzndjsms",
+    "notes": "Runs at about 30 FPS, shader caching makes it stutter sometimes",
     "reports": [
-      {
-        "device": "17 pro",
-        "platform": "ios",
-        "osVersion": "26.7.3",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "great",
-        "date": "2026-11-29",
-        "notes": "Jzndjsms",
-        "screenshots": [],
-        "source": "github",
-        "build": {
-          "appVersion": "0.4.2",
-          "buildNumber": "45",
-          "commitShort": "7f5bda9e8"
-        }
-      },
       {
         "device": "iPhone 17 Pro",
         "platform": "ios",
@@ -81969,55 +81951,55 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "great",
-        "notes": "Jzndjsms",
-        "updatedAt": "2026-11-29",
-        "reportCount": 19,
+        "perf": "ok",
+        "notes": "Runs at about 30 FPS, shader caching makes it stutter sometimes",
+        "updatedAt": "2026-11-16",
+        "reportCount": 18,
         "latestReport": {
-          "device": "17 pro",
+          "device": "iPhone 17 Pro",
           "platform": "ios",
-          "osVersion": "26.7.3",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "playable",
+          "status": "ingame",
           "perf": "great",
-          "date": "2026-11-29",
-          "notes": "Jzndjsms",
+          "date": "2026-11-16",
+          "notes": "Only issue is the beginning cutscene loops over and over. it plays up until right before arbiter and just restarts",
           "screenshots": [],
-          "source": "github",
+          "source": "app",
           "build": {
-            "appVersion": "0.4.2",
-            "buildNumber": "45",
-            "commitShort": "7f5bda9e8"
+            "appVersion": "2.3.3",
+            "buildNumber": "11940",
+            "commitShort": "77cc1358b"
           }
         },
         "bestReport": {
-          "device": "17 pro",
+          "device": "iPad Air 11-inch (M2)",
           "platform": "ios",
-          "osVersion": "26.7.3",
+          "osVersion": "27.2",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-11-29",
-          "notes": "Jzndjsms",
+          "perf": "ok",
+          "date": "2026-11-07",
+          "notes": "Runs at about 30 FPS, shader caching makes it stutter sometimes",
           "screenshots": [],
-          "source": "github",
+          "source": "app",
           "build": {
-            "appVersion": "0.4.2",
-            "buildNumber": "45",
-            "commitShort": "7f5bda9e8"
+            "appVersion": "2.2.4",
+            "buildNumber": "11500",
+            "commitShort": "bef950648"
           }
         },
-        "device": "17 pro",
+        "device": "iPad Air 11-inch (M2)",
         "platform": "ios",
-        "osVersion": "26.7.3",
+        "osVersion": "27.2",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "0.4.2",
-          "buildNumber": "45",
-          "commitShort": "7f5bda9e8"
+          "appVersion": "2.2.4",
+          "buildNumber": "11500",
+          "commitShort": "bef950648"
         }
       }
     }
@@ -132816,42 +132798,24 @@
     "titleIds": [
       "45410912"
     ],
-    "status": "playable",
+    "status": "ingame",
     "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 15 Pro Max",
+      "device": "iPhone18,5",
       "platform": "ios",
-      "osVersion": "26.6.2",
+      "osVersion": "26.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-29",
+    "updatedAt": "2026-09-13",
     "issueNumber": 101,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/101",
-    "notes": "It works very well. It actually plays way better than I expected. Controls are kinda difficult on touchscreen, so I connected a controller and it worked perfectly. I saw some reports about the audio not working, but for me the audio did work. Vibration on the controller works.\nIt does get a slight lag spike when entering portals.\n\n(I use XeniOS on LiveContainer with StikDebug)",
+    "notes": "No text and audio at all, but if you remember how to navigate to start a new game, in game performance is very good ( fps above 45",
     "reports": [
-      {
-        "device": "iPhone 15 Pro Max",
-        "platform": "ios",
-        "osVersion": "26.6.2",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "great",
-        "date": "2026-11-29",
-        "notes": "It works very well. It actually plays way better than I expected. Controls are kinda difficult on touchscreen, so I connected a controller and it worked perfectly. I saw some reports about the audio not working, but for me the audio did work. Vibration on the controller works.\nIt does get a slight lag spike when entering portals.\n\n(I use XeniOS on LiveContainer with StikDebug)",
-        "screenshots": [],
-        "source": "github",
-        "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac"
-        }
-      },
       {
         "device": "iPhone18,5",
         "platform": "ios",
@@ -132923,56 +132887,56 @@
     ],
     "summaries": {
       "all": {
-        "status": "playable",
+        "status": "ingame",
         "perf": "great",
-        "notes": "It works very well. It actually plays way better than I expected. Controls are kinda difficult on touchscreen, so I connected a controller and it worked perfectly. I saw some reports about the audio not working, but for me the audio did work. Vibration on the controller works.\nIt does get a slight lag spike when entering portals.\n\n(I use XeniOS on LiveContainer with StikDebug)",
-        "updatedAt": "2026-11-29",
-        "reportCount": 4,
+        "notes": "No text and audio at all, but if you remember how to navigate to start a new game, in game performance is very good ( fps above 45",
+        "updatedAt": "2026-09-13",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPhone 15 Pro Max",
+          "device": "iPhone18,5",
           "platform": "ios",
-          "osVersion": "26.6.2",
+          "osVersion": "26.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "playable",
+          "status": "ingame",
           "perf": "great",
-          "date": "2026-11-29",
-          "notes": "It works very well. It actually plays way better than I expected. Controls are kinda difficult on touchscreen, so I connected a controller and it worked perfectly. I saw some reports about the audio not working, but for me the audio did work. Vibration on the controller works.\nIt does get a slight lag spike when entering portals.\n\n(I use XeniOS on LiveContainer with StikDebug)",
+          "date": "2026-09-13",
+          "notes": "No text and audio at all, but if you remember how to navigate to start a new game, in game performance is very good ( fps above 45",
           "screenshots": [],
-          "source": "github",
+          "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac"
+            "appVersion": "2.0.1",
+            "buildNumber": "9730",
+            "commitShort": "57c3ca140"
           }
         },
         "bestReport": {
-          "device": "iPhone 15 Pro Max",
+          "device": "iPhone18,5",
           "platform": "ios",
-          "osVersion": "26.6.2",
+          "osVersion": "26.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "playable",
+          "status": "ingame",
           "perf": "great",
-          "date": "2026-11-29",
-          "notes": "It works very well. It actually plays way better than I expected. Controls are kinda difficult on touchscreen, so I connected a controller and it worked perfectly. I saw some reports about the audio not working, but for me the audio did work. Vibration on the controller works.\nIt does get a slight lag spike when entering portals.\n\n(I use XeniOS on LiveContainer with StikDebug)",
+          "date": "2026-09-13",
+          "notes": "No text and audio at all, but if you remember how to navigate to start a new game, in game performance is very good ( fps above 45",
           "screenshots": [],
-          "source": "github",
+          "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac"
+            "appVersion": "2.0.1",
+            "buildNumber": "9730",
+            "commitShort": "57c3ca140"
           }
         },
-        "device": "iPhone 15 Pro Max",
+        "device": "iPhone18,5",
         "platform": "ios",
-        "osVersion": "26.6.2",
+        "osVersion": "26.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac"
+          "appVersion": "2.0.1",
+          "buildNumber": "9730",
+          "commitShort": "57c3ca140"
         }
       }
     }
