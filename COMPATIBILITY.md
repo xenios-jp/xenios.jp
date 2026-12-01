@@ -4,7 +4,7 @@
 >
 > 🟢 Playable: **254** · 🔵 In-Game: **66** · 🟡 Intro: **22** · 🟠 Loads: **48** · 🔴 Doesn't Boot: **54**
 >
-> 📱 iOS: **410** · 🖥️ macOS: **55**
+> 📱 iOS: **410** · 🖥️ macOS: **56**
 
 ## Legend
 
@@ -227,7 +227,7 @@
 | 🟢 | Sonic The Hedgehog 3 | `584109A3` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-06-07 |
 | 🟢 | Sonic the Hedgehog 4: Episode II | `584111F2` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-05-15 |
 | 🟢 | Sonic Unleashed | `53450812` | 📱 iOS | Playable | 👌 OK | iPad 9 | 2026-04-30 |
-| 🟢 | Spider-Man: Web of Shadows | `41560815` | 📱 iOS | Playable | 👌 OK | iPhone 16 Pro | 2026-11-08 |
+| 🟢 | Spider-Man: Web of Shadows | `41560815` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | MacBook Air (M2) | 2026-11-30 |
 | 🟢 | SpongeBob HeroPants | `41560919` | 📱 iOS | Playable | 👌 OK | iPad Mini (A17 Pro) | 2026-03-08 |
 | 🟢 | SpongeBob: Truth-Sq. | `54510850` | 📱 iOS | Playable | 🚀 Great | iPad Mini (A17 Pro) | 2026-06-27 |
 | 🟢 | Star Wars: The Force Unleashed | `4C4107D2` | 📱 iOS | Playable | 🚀 Great | iPhone 15 Pro | 2026-03-10 |

@@ -161157,23 +161157,41 @@
       "41560815"
     ],
     "status": "playable",
-    "perf": "ok",
+    "perf": "great",
     "tags": [],
     "platforms": [
-      "ios"
+      "ios",
+      "macos"
     ],
     "lastReport": {
-      "device": "iPhone 16 Pro",
-      "platform": "ios",
-      "osVersion": "26.4.2",
+      "device": "MacBook Air (M2)",
+      "platform": "macos",
+      "osVersion": "27.0",
       "arch": "arm64",
-      "gpuBackend": "msl"
+      "gpuBackend": "msc"
     },
-    "updatedAt": "2026-11-08",
-    "issueNumber": 652,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/652",
-    "notes": "Sometimes frame rate is stable, sometimes it dips.",
+    "updatedAt": "2026-11-30",
+    "issueNumber": 375,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/375",
+    "notes": "Fairly good. Certain shaders looked a bit off but I think this is a spirv2air thing. Happy to send any more details regarding, but overall, very playable and preferable over wine",
     "reports": [
+      {
+        "device": "MacBook Air (M2)",
+        "platform": "macos",
+        "osVersion": "27.0",
+        "arch": "arm64",
+        "gpuBackend": "msc",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-11-30",
+        "notes": "Fairly good. Certain shaders looked a bit off but I think this is a spirv2air thing. Happy to send any more details regarding, but overall, very playable and preferable over wine",
+        "screenshots": [],
+        "source": "github",
+        "build": {
+          "appVersion": "2.0",
+          "buildNumber": "45"
+        }
+      },
       {
         "device": "iPhone 16 Pro",
         "platform": "ios",
@@ -161233,55 +161251,52 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "ok",
-        "notes": "Sometimes frame rate is stable, sometimes it dips.",
-        "updatedAt": "2026-11-08",
-        "reportCount": 3,
+        "perf": "great",
+        "notes": "Fairly good. Certain shaders looked a bit off but I think this is a spirv2air thing. Happy to send any more details regarding, but overall, very playable and preferable over wine",
+        "updatedAt": "2026-11-30",
+        "reportCount": 4,
         "latestReport": {
-          "device": "iPhone 16 Pro",
-          "platform": "ios",
-          "osVersion": "26.4.2",
+          "device": "MacBook Air (M2)",
+          "platform": "macos",
+          "osVersion": "27.0",
           "arch": "arm64",
-          "gpuBackend": "msl",
+          "gpuBackend": "msc",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-11-08",
-          "notes": "Sometimes frame rate is stable, sometimes it dips.",
+          "perf": "great",
+          "date": "2026-11-30",
+          "notes": "Fairly good. Certain shaders looked a bit off but I think this is a spirv2air thing. Happy to send any more details regarding, but overall, very playable and preferable over wine",
           "screenshots": [],
-          "source": "app",
+          "source": "github",
           "build": {
-            "appVersion": "2.3.0",
-            "buildNumber": "11659",
-            "commitShort": "cef52a33f"
+            "appVersion": "2.0",
+            "buildNumber": "45"
           }
         },
         "bestReport": {
-          "device": "iPhone 16 Pro",
-          "platform": "ios",
-          "osVersion": "26.4.2",
+          "device": "MacBook Air (M2)",
+          "platform": "macos",
+          "osVersion": "27.0",
           "arch": "arm64",
-          "gpuBackend": "msl",
+          "gpuBackend": "msc",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-11-08",
-          "notes": "Sometimes frame rate is stable, sometimes it dips.",
+          "perf": "great",
+          "date": "2026-11-30",
+          "notes": "Fairly good. Certain shaders looked a bit off but I think this is a spirv2air thing. Happy to send any more details regarding, but overall, very playable and preferable over wine",
           "screenshots": [],
-          "source": "app",
+          "source": "github",
           "build": {
-            "appVersion": "2.3.0",
-            "buildNumber": "11659",
-            "commitShort": "cef52a33f"
+            "appVersion": "2.0",
+            "buildNumber": "45"
           }
         },
-        "device": "iPhone 16 Pro",
-        "platform": "ios",
-        "osVersion": "26.4.2",
+        "device": "MacBook Air (M2)",
+        "platform": "macos",
+        "osVersion": "27.0",
         "arch": "arm64",
-        "gpuBackend": "msl",
+        "gpuBackend": "msc",
         "build": {
-          "appVersion": "2.3.0",
-          "buildNumber": "11659",
-          "commitShort": "cef52a33f"
+          "appVersion": "2.0",
+          "buildNumber": "45"
         }
       }
     }
