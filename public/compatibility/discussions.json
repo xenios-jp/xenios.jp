@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:01:44.151Z",
+  "generatedAt": "2026-12-01T15:20:33.856Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -4841,6 +4841,150 @@
         }
       ]
     },
+    "4D530AA4": {
+      "titleId": "4D530AA4",
+      "issueNumber": 862,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/862",
+      "updatedAt": "2026-12-01",
+      "entries": [
+        {
+          "id": "issue-862",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/862",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-01",
+          "createdAtMs": 1796135579000,
+          "issueNumber": 862,
+          "excerpt": "Runs smoothly with FPS mostly locked at a stable 30. Only minor rendering glitches with vehicle shadows, otherwise completely playable.",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4D530AA4/1796135568303-1.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4D530AA4/1796135568303-2.jpg"
+          ],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPad Pro 11-inch (M4)",
+            "platform": "iOS",
+            "osVersion": "iOS 27.0",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        },
+        {
+          "id": "comment-4458837955",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/415#issuecomment-4458837955",
+          "author": "xenios-jp",
+          "createdAt": "2026-05-15",
+          "createdAtMs": 1778839333000,
+          "issueNumber": 415,
+          "excerpt": "When Booted, it shows the copyright screen after waiting even for a long time, it still hasn’t loaded anything. It may be from the iso but i don’t know honestly.",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4D530AA4/1778839326257-1.jpg"
+          ],
+          "meta": {
+            "status": "loads",
+            "perf": "poor",
+            "device": "iPad Air 4",
+            "platform": "iOS",
+            "osVersion": "iOS 18.0.1",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "1.0.1",
+            "buildNumber": "9288",
+            "buildStage": "stable",
+            "commitShort": "`056d2f64d`"
+          }
+        },
+        {
+          "id": "comment-4445124644",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/415#issuecomment-4445124644",
+          "author": "xenios-jp",
+          "createdAt": "2026-05-13",
+          "createdAtMs": 1778705578000,
+          "issueNumber": 415,
+          "excerpt": "Few artifacts here and there, but it’s playable",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4D530AA4/1778705572921-1.jpg"
+          ],
+          "meta": {
+            "status": "playable",
+            "perf": "ok",
+            "device": "iPad Pro 12.9-inch (M2)",
+            "platform": "iOS",
+            "osVersion": "iOS 26.1",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "1.0.0",
+            "buildNumber": "0",
+            "commitShort": "`f9f7b046b`"
+          }
+        },
+        {
+          "id": "comment-4311232082",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/415#issuecomment-4311232082",
+          "author": "xenios-jp",
+          "createdAt": "2026-04-24",
+          "createdAtMs": 1777013258000,
+          "issueNumber": 415,
+          "excerpt": "Got past the profile select and then waited to load for about as long as my phone could handle without blowing up",
+          "images": [],
+          "meta": {
+            "status": "intro",
+            "perf": "poor",
+            "device": "iPhone 16 Pro",
+            "platform": "iOS",
+            "osVersion": "iOS 26.4",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "1.0.1",
+            "buildNumber": "9288",
+            "buildStage": "stable",
+            "commitShort": "`056d2f64d`"
+          }
+        },
+        {
+          "id": "issue-415",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/415",
+          "author": "xenios-jp",
+          "createdAt": "2026-04-13",
+          "createdAtMs": 1776058938000,
+          "issueNumber": 415,
+          "excerpt": "On only one run was it able to get to the copyright text which presumably is shown when the game is booted, otherwise it’s just a black screen.",
+          "images": [],
+          "meta": {
+            "status": "nothing",
+            "perf": "n/a",
+            "device": "iPhone 12",
+            "platform": "iOS",
+            "osVersion": "iOS 18.5",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "1.0.1",
+            "buildNumber": "9288",
+            "buildStage": "stable",
+            "commitShort": "`056d2f64d`"
+          }
+        },
+        {
+          "id": "issue-95",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/95",
+          "author": "QualityControled",
+          "createdAt": "2026-03-08",
+          "createdAtMs": 1773005611000,
+          "issueNumber": 95,
+          "excerpt": "Game boots on first try. Menu's work as intended, pre-rendered scenes behind the menus have graphical issues. \nUpon prompting the game to load into first area, the game will load indefinitely.",
+          "images": [],
+          "meta": {}
+        }
+      ]
+    },
     "5841125A": {
       "titleId": "5841125A",
       "issueNumber": 861,
@@ -6521,8 +6665,30 @@
       "titleId": "545408A7",
       "issueNumber": 818,
       "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/818",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-01",
       "entries": [
+        {
+          "id": "comment-7315532420",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/818#issuecomment-7315532420",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-01",
+          "createdAtMs": 1796137964000,
+          "issueNumber": 818,
+          "excerpt": "Loading game data",
+          "images": [],
+          "meta": {
+            "status": "loads",
+            "perf": "great",
+            "device": "iPad Pro 11-inch 3",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        },
         {
           "id": "comment-7294226404",
           "type": "comment",
@@ -6612,18 +6778,6 @@
             "buildNumber": "11662",
             "commitShort": "`cf7c7ee45`"
           }
-        },
-        {
-          "id": "comment-6104025731",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/369#issuecomment-6104025731",
-          "author": "parrajoserey4-cell",
-          "createdAt": "2026-10-11",
-          "createdAtMs": 1791680678000,
-          "issueNumber": 369,
-          "excerpt": "Bbhy",
-          "images": [],
-          "meta": {}
         }
       ]
     },
@@ -17450,125 +17604,6 @@
             "buildStage": "stable",
             "commitShort": "`056d2f64d`"
           }
-        }
-      ]
-    },
-    "4D530AA4": {
-      "titleId": "4D530AA4",
-      "issueNumber": 415,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/415",
-      "updatedAt": "2026-05-15",
-      "entries": [
-        {
-          "id": "comment-4458837955",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/415#issuecomment-4458837955",
-          "author": "xenios-jp",
-          "createdAt": "2026-05-15",
-          "createdAtMs": 1778839333000,
-          "issueNumber": 415,
-          "excerpt": "When Booted, it shows the copyright screen after waiting even for a long time, it still hasn’t loaded anything. It may be from the iso but i don’t know honestly.",
-          "images": [
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4D530AA4/1778839326257-1.jpg"
-          ],
-          "meta": {
-            "status": "loads",
-            "perf": "poor",
-            "device": "iPad Air 4",
-            "platform": "iOS",
-            "osVersion": "iOS 18.0.1",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "buildStage": "stable",
-            "commitShort": "`056d2f64d`"
-          }
-        },
-        {
-          "id": "comment-4445124644",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/415#issuecomment-4445124644",
-          "author": "xenios-jp",
-          "createdAt": "2026-05-13",
-          "createdAtMs": 1778705578000,
-          "issueNumber": 415,
-          "excerpt": "Few artifacts here and there, but it’s playable",
-          "images": [
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4D530AA4/1778705572921-1.jpg"
-          ],
-          "meta": {
-            "status": "playable",
-            "perf": "ok",
-            "device": "iPad Pro 12.9-inch (M2)",
-            "platform": "iOS",
-            "osVersion": "iOS 26.1",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "1.0.0",
-            "buildNumber": "0",
-            "commitShort": "`f9f7b046b`"
-          }
-        },
-        {
-          "id": "comment-4311232082",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/415#issuecomment-4311232082",
-          "author": "xenios-jp",
-          "createdAt": "2026-04-24",
-          "createdAtMs": 1777013258000,
-          "issueNumber": 415,
-          "excerpt": "Got past the profile select and then waited to load for about as long as my phone could handle without blowing up",
-          "images": [],
-          "meta": {
-            "status": "intro",
-            "perf": "poor",
-            "device": "iPhone 16 Pro",
-            "platform": "iOS",
-            "osVersion": "iOS 26.4",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "buildStage": "stable",
-            "commitShort": "`056d2f64d`"
-          }
-        },
-        {
-          "id": "issue-415",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/415",
-          "author": "xenios-jp",
-          "createdAt": "2026-04-13",
-          "createdAtMs": 1776058938000,
-          "issueNumber": 415,
-          "excerpt": "On only one run was it able to get to the copyright text which presumably is shown when the game is booted, otherwise it’s just a black screen.",
-          "images": [],
-          "meta": {
-            "status": "nothing",
-            "perf": "n/a",
-            "device": "iPhone 12",
-            "platform": "iOS",
-            "osVersion": "iOS 18.5",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "buildStage": "stable",
-            "commitShort": "`056d2f64d`"
-          }
-        },
-        {
-          "id": "issue-95",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/95",
-          "author": "QualityControled",
-          "createdAt": "2026-03-08",
-          "createdAtMs": 1773005611000,
-          "issueNumber": 95,
-          "excerpt": "Game boots on first try. Menu's work as intended, pre-rendered scenes behind the menus have graphical issues. \nUpon prompting the game to load into first area, the game will load indefinitely.",
-          "images": [],
-          "meta": {}
         }
       ]
     },

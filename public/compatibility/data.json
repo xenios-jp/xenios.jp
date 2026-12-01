@@ -70604,93 +70604,39 @@
       "4D538AB2"
     ],
     "status": "playable",
-    "perf": "ok",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPad Pro 12.9-inch (M2)",
+      "device": "iPad Pro 11-inch (M4)",
       "platform": "ios",
-      "osVersion": "26.1",
+      "osVersion": "27.0",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-05-15",
+    "updatedAt": "2026-12-01",
     "issueNumber": 95,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/95",
-    "notes": "Few artifacts here and there, but it’s playable",
+    "notes": "Runs smoothly with FPS mostly locked at a stable 30. Only minor rendering glitches with vehicle shadows, otherwise completely playable.",
     "reports": [
       {
-        "device": "iPad Air 4",
+        "device": "iPad Pro 11-inch (M4)",
         "platform": "ios",
-        "osVersion": "18.0.1",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "loads",
-        "perf": "poor",
-        "date": "2026-05-15",
-        "notes": "When Booted, it shows the copyright screen after waiting even for a long time, it still hasn’t loaded anything. It may be from the iso but i don’t know honestly.",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
-        }
-      },
-      {
-        "device": "iPad Pro 12.9-inch (M2)",
-        "platform": "ios",
-        "osVersion": "26.1",
+        "osVersion": "27.0",
         "arch": "arm64",
         "gpuBackend": "msl",
         "status": "playable",
-        "perf": "ok",
-        "date": "2026-05-13",
-        "notes": "Few artifacts here and there, but it’s playable",
+        "perf": "great",
+        "date": "2026-12-01",
+        "notes": "Runs smoothly with FPS mostly locked at a stable 30. Only minor rendering glitches with vehicle shadows, otherwise completely playable.",
         "screenshots": [],
         "source": "app",
         "build": {
-          "appVersion": "1.0.0",
-          "buildNumber": "0",
-          "commitShort": "f9f7b046b"
-        }
-      },
-      {
-        "device": "iPhone 16 Pro",
-        "platform": "ios",
-        "osVersion": "26.4",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "intro",
-        "perf": "poor",
-        "date": "2026-04-24",
-        "notes": "Got past the profile select and then waited to load for about as long as my phone could handle without blowing up",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
-        }
-      },
-      {
-        "device": "iPhone 12",
-        "platform": "ios",
-        "osVersion": "18.5",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "nothing",
-        "perf": "n/a",
-        "date": "2026-04-13",
-        "notes": "On only one run was it able to get to the copyright text which presumably is shown when the game is booted, otherwise it’s just a black screen.",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       },
       {
@@ -70715,61 +70661,63 @@
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4D530AA4/1796135568303-1.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4D530AA4/1796135568303-2.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4D530AA4/1778839326257-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4D530AA4/1778705572921-1.jpg"
     ],
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "ok",
-        "notes": "Few artifacts here and there, but it’s playable",
-        "updatedAt": "2026-05-15",
-        "reportCount": 5,
+        "perf": "great",
+        "notes": "Runs smoothly with FPS mostly locked at a stable 30. Only minor rendering glitches with vehicle shadows, otherwise completely playable.",
+        "updatedAt": "2026-12-01",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPad Air 4",
+          "device": "iPad Pro 11-inch (M4)",
           "platform": "ios",
-          "osVersion": "18.0.1",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "loads",
-          "perf": "poor",
-          "date": "2026-05-15",
-          "notes": "When Booted, it shows the copyright screen after waiting even for a long time, it still hasn’t loaded anything. It may be from the iso but i don’t know honestly.",
-          "screenshots": [],
-          "source": "app",
-          "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
-          }
-        },
-        "bestReport": {
-          "device": "iPad Pro 12.9-inch (M2)",
-          "platform": "ios",
-          "osVersion": "26.1",
+          "osVersion": "27.0",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-05-13",
-          "notes": "Few artifacts here and there, but it’s playable",
+          "perf": "great",
+          "date": "2026-12-01",
+          "notes": "Runs smoothly with FPS mostly locked at a stable 30. Only minor rendering glitches with vehicle shadows, otherwise completely playable.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "0",
-            "commitShort": "f9f7b046b"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPad Pro 12.9-inch (M2)",
+        "bestReport": {
+          "device": "iPad Pro 11-inch (M4)",
+          "platform": "ios",
+          "osVersion": "27.0",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-01",
+          "notes": "Runs smoothly with FPS mostly locked at a stable 30. Only minor rendering glitches with vehicle shadows, otherwise completely playable.",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "device": "iPad Pro 11-inch (M4)",
         "platform": "ios",
-        "osVersion": "26.1",
+        "osVersion": "27.0",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.0",
-          "buildNumber": "0",
-          "commitShort": "f9f7b046b"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
@@ -77822,11 +77770,29 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-01",
     "issueNumber": 62,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/62",
     "notes": "Now and then a small graphic glitch. Mostly in sky. Runs smooth",
     "reports": [
+      {
+        "device": "iPad Pro 11-inch 3",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "loads",
+        "perf": "great",
+        "date": "2026-12-01",
+        "notes": "Loading game data",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 16 Pro Max",
         "platform": "ios",
@@ -77931,24 +77897,24 @@
         "status": "playable",
         "perf": "great",
         "notes": "Now and then a small graphic glitch. Mostly in sky. Runs smooth",
-        "updatedAt": "2026-11-30",
-        "reportCount": 4,
+        "updatedAt": "2026-12-01",
+        "reportCount": 5,
         "latestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPad Pro 11-inch 3",
           "platform": "ios",
           "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "ok",
-          "date": "2026-11-30",
-          "notes": "Lot of audio glitches and occasional black box graphics plus fps drops. Almost playable though",
+          "status": "loads",
+          "perf": "great",
+          "date": "2026-12-01",
+          "notes": "Loading game data",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
