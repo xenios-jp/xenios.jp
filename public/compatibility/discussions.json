@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:57:20.729Z",
+  "generatedAt": "2026-12-01T05:46:37.842Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -5544,8 +5544,30 @@
       "titleId": "584111F7",
       "issueNumber": 837,
       "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/837",
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-12-01",
       "entries": [
+        {
+          "id": "comment-7302055129",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/837#issuecomment-7302055129",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-01",
+          "createdAtMs": 1796103761000,
+          "issueNumber": 837,
+          "excerpt": "Minecraft XBLA (584111F7) TU75 on iPad Pro M4 (iPadOS 27.0) works great after the latest update (2.3.5).",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPad Pro 11-inch (M4)",
+            "platform": "iOS",
+            "osVersion": "iOS 27.0",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        },
         {
           "id": "issue-837",
           "type": "issue",
@@ -5672,18 +5694,6 @@
             "buildStage": "stable",
             "commitShort": "`2633e8177`"
           }
-        },
-        {
-          "id": "issue-156",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/156",
-          "author": "nyquickee",
-          "createdAt": "2026-03-09",
-          "createdAtMs": 1773092266000,
-          "issueNumber": 156,
-          "excerpt": "Game runs and is playable. Saves also work as expected. Installed title update and performance was unchanged. If black screen on launch restart and relaunch.",
-          "images": [],
-          "meta": {}
         }
       ]
     },
