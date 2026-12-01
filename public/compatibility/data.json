@@ -42698,96 +42698,98 @@
     "titleIds": [
       "5841125A"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16",
+      "device": "iPad Pro 11-inch (M4)",
       "platform": "ios",
-      "osVersion": "18.3.1",
+      "osVersion": "27.0",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-07-15",
-    "issueNumber": 538,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/538",
-    "notes": "o emulador fecha junto com o jogo",
+    "updatedAt": "2026-12-01",
+    "issueNumber": 861,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/861",
+    "notes": "Locked at a stable 30 FPS. No errors, crashes, or graphical glitches. Runs smoothly.",
     "reports": [
       {
-        "device": "iPhone 16",
+        "device": "iPad Pro 11-inch (M4)",
         "platform": "ios",
-        "osVersion": "18.3.1",
+        "osVersion": "27.0",
         "arch": "arm64",
         "gpuBackend": "msl",
-        "status": "nothing",
-        "perf": "n/a",
-        "date": "2026-07-15",
-        "notes": "o emulador fecha junto com o jogo",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-01",
+        "notes": "Locked at a stable 30 FPS. No errors, crashes, or graphical glitches. Runs smoothly.",
         "screenshots": [],
         "source": "app",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/5841125A/1796122653333-1.jpg"
+    ],
     "summaries": {
       "all": {
-        "status": "nothing",
-        "perf": "n/a",
-        "notes": "o emulador fecha junto com o jogo",
-        "updatedAt": "2026-07-15",
+        "status": "playable",
+        "perf": "great",
+        "notes": "Locked at a stable 30 FPS. No errors, crashes, or graphical glitches. Runs smoothly.",
+        "updatedAt": "2026-12-01",
         "reportCount": 1,
         "latestReport": {
-          "device": "iPhone 16",
+          "device": "iPad Pro 11-inch (M4)",
           "platform": "ios",
-          "osVersion": "18.3.1",
+          "osVersion": "27.0",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-07-15",
-          "notes": "o emulador fecha junto com o jogo",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-01",
+          "notes": "Locked at a stable 30 FPS. No errors, crashes, or graphical glitches. Runs smoothly.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 16",
+          "device": "iPad Pro 11-inch (M4)",
           "platform": "ios",
-          "osVersion": "18.3.1",
+          "osVersion": "27.0",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-07-15",
-          "notes": "o emulador fecha junto com o jogo",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-01",
+          "notes": "Locked at a stable 30 FPS. No errors, crashes, or graphical glitches. Runs smoothly.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 16",
+        "device": "iPad Pro 11-inch (M4)",
         "platform": "ios",
-        "osVersion": "18.3.1",
+        "osVersion": "27.0",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
@@ -55749,24 +55751,42 @@
     "titleIds": [
       "424107DC"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16 Pro Max",
+      "device": "iPhone19,7",
       "platform": "ios",
-      "osVersion": "26.2",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-03-09",
+    "updatedAt": "2026-12-01",
     "issueNumber": 107,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/107",
-    "notes": "Stuck on cyan/black screen when trying to boot",
+    "notes": "Runs great on 18 pro max widgeturile low power mode enabled",
     "reports": [
+      {
+        "device": "iPhone19,7",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-01",
+        "notes": "Runs great on 18 pro max widgeturile low power mode enabled",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 16 Pro Max",
         "platform": "ios",
@@ -55788,63 +55808,61 @@
         }
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/424107DC/1796116707821-1.jpg"
+    ],
     "summaries": {
       "all": {
-        "status": "nothing",
-        "perf": "n/a",
-        "notes": "Stuck on cyan/black screen when trying to boot",
-        "updatedAt": "2026-03-09",
-        "reportCount": 1,
+        "status": "playable",
+        "perf": "great",
+        "notes": "Runs great on 18 pro max widgeturile low power mode enabled",
+        "updatedAt": "2026-12-01",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone19,7",
           "platform": "ios",
-          "osVersion": "26.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-03-09",
-          "notes": "Stuck on cyan/black screen when trying to boot",
-          "reportedTitleId": "424107DC",
-          "reportedTitle": "DBZ: BURST LIMIT",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-01",
+          "notes": "Runs great on 18 pro max widgeturile low power mode enabled",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "9280",
-            "commitShort": "2633e8177"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone19,7",
           "platform": "ios",
-          "osVersion": "26.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-03-09",
-          "notes": "Stuck on cyan/black screen when trying to boot",
-          "reportedTitleId": "424107DC",
-          "reportedTitle": "DBZ: BURST LIMIT",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-01",
+          "notes": "Runs great on 18 pro max widgeturile low power mode enabled",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "9280",
-            "commitShort": "2633e8177"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 16 Pro Max",
+        "device": "iPhone19,7",
         "platform": "ios",
-        "osVersion": "26.2",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.0",
-          "buildNumber": "9280",
-          "commitShort": "2633e8177"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
@@ -119401,23 +119419,41 @@
       "454189B4"
     ],
     "status": "playable",
-    "perf": "ok",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone19,2",
+      "device": "iPhone 16e",
       "platform": "ios",
-      "osVersion": "27.0.1",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-01",
     "issueNumber": 90,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/90",
-    "notes": "Runs well besides some artifacts",
+    "notes": "Minor graphical glitches",
     "reports": [
+      {
+        "device": "iPhone 16e",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-01",
+        "notes": "Minor graphical glitches",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone19,2",
         "platform": "ios",
@@ -119463,55 +119499,55 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "ok",
-        "notes": "Runs well besides some artifacts",
-        "updatedAt": "2026-11-18",
-        "reportCount": 2,
+        "perf": "great",
+        "notes": "Minor graphical glitches",
+        "updatedAt": "2026-12-01",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPhone19,2",
+          "device": "iPhone 16e",
           "platform": "ios",
-          "osVersion": "27.0.1",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-11-18",
-          "notes": "Runs well besides some artifacts",
+          "perf": "great",
+          "date": "2026-12-01",
+          "notes": "Minor graphical glitches",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone19,2",
+          "device": "iPhone 16e",
           "platform": "ios",
-          "osVersion": "27.0.1",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-11-18",
-          "notes": "Runs well besides some artifacts",
+          "perf": "great",
+          "date": "2026-12-01",
+          "notes": "Minor graphical glitches",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone19,2",
+        "device": "iPhone 16e",
         "platform": "ios",
-        "osVersion": "27.0.1",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.3",
-          "buildNumber": "11940",
-          "commitShort": "77cc1358b"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }

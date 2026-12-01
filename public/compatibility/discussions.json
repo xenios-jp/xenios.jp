@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T05:46:37.842Z",
+  "generatedAt": "2026-12-01T12:01:44.151Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -2515,8 +2515,30 @@
       "titleId": "45410961",
       "issueNumber": 815,
       "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/815",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-01",
       "entries": [
+        {
+          "id": "comment-7310384249",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/815#issuecomment-7310384249",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-01",
+          "createdAtMs": 1796126178000,
+          "issueNumber": 815,
+          "excerpt": "Minor graphical glitches",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone 16e",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        },
         {
           "id": "issue-815",
           "type": "issue",
@@ -4816,6 +4838,130 @@
           "excerpt": "Boot it 5-7 times so it stops crashing/plays audio. Audio is inconsistent throughout.",
           "images": [],
           "meta": {}
+        }
+      ]
+    },
+    "5841125A": {
+      "titleId": "5841125A",
+      "issueNumber": 861,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/861",
+      "updatedAt": "2026-12-01",
+      "entries": [
+        {
+          "id": "issue-861",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/861",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-01",
+          "createdAtMs": 1796122661000,
+          "issueNumber": 861,
+          "excerpt": "Locked at a stable 30 FPS. No errors, crashes, or graphical glitches. Runs smoothly.",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/5841125A/1796122653333-1.jpg"
+          ],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPad Pro 11-inch (M4)",
+            "platform": "iOS",
+            "osVersion": "iOS 27.0",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        },
+        {
+          "id": "comment-4979321071",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/538#issuecomment-4979321071",
+          "author": "xenios-jp",
+          "createdAt": "2026-07-15",
+          "createdAtMs": 1784109685000,
+          "issueNumber": 538,
+          "excerpt": "o emulador fecha junto com o jogo",
+          "images": [],
+          "meta": {
+            "status": "nothing",
+            "perf": "n/a",
+            "device": "iPhone 16",
+            "platform": "iOS",
+            "osVersion": "iOS 18.3.1",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "2.0.1",
+            "buildNumber": "9730",
+            "buildStage": "stable",
+            "commitShort": "`57c3ca140`"
+          }
+        },
+        {
+          "id": "issue-538",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/538",
+          "author": "arieco57",
+          "createdAt": "2026-06-20",
+          "createdAtMs": 1781984229000,
+          "issueNumber": 538,
+          "excerpt": "The game works fine, I only have one issue, sometimes the game freezes when the enemy kills you, apart from that the game is playable on iPhone 15",
+          "images": [],
+          "meta": {}
+        }
+      ]
+    },
+    "424107DC": {
+      "titleId": "424107DC",
+      "issueNumber": 860,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/860",
+      "updatedAt": "2026-12-01",
+      "entries": [
+        {
+          "id": "issue-860",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/860",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-01",
+          "createdAtMs": 1796116714000,
+          "issueNumber": 860,
+          "excerpt": "Runs great on 18 pro max widgeturile low power mode enabled",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/424107DC/1796116707821-1.jpg"
+          ],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone19,7",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        },
+        {
+          "id": "issue-107",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/107",
+          "author": "xenios-jp",
+          "createdAt": "2026-03-09",
+          "createdAtMs": 1773016749000,
+          "issueNumber": 107,
+          "excerpt": "Stuck on cyan/black screen when trying to boot",
+          "images": [],
+          "meta": {
+            "status": "nothing",
+            "perf": "n/a",
+            "device": "iPhone 16 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 26.2",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "1.0.0",
+            "buildNumber": "9280",
+            "buildStage": "stable",
+            "commitShort": "`2633e8177`"
+          }
         }
       ]
     },
@@ -14743,50 +14889,6 @@
         }
       ]
     },
-    "5841125A": {
-      "titleId": "5841125A",
-      "issueNumber": 538,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/538",
-      "updatedAt": "2026-07-15",
-      "entries": [
-        {
-          "id": "comment-4979321071",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/538#issuecomment-4979321071",
-          "author": "xenios-jp",
-          "createdAt": "2026-07-15",
-          "createdAtMs": 1784109685000,
-          "issueNumber": 538,
-          "excerpt": "o emulador fecha junto com o jogo",
-          "images": [],
-          "meta": {
-            "status": "nothing",
-            "perf": "n/a",
-            "device": "iPhone 16",
-            "platform": "iOS",
-            "osVersion": "iOS 18.3.1",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "buildStage": "stable",
-            "commitShort": "`57c3ca140`"
-          }
-        },
-        {
-          "id": "issue-538",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/538",
-          "author": "arieco57",
-          "createdAt": "2026-06-20",
-          "createdAtMs": 1781984229000,
-          "issueNumber": 538,
-          "excerpt": "The game works fine, I only have one issue, sometimes the game freezes when the enemy kills you, apart from that the game is playable on iPhone 15",
-          "images": [],
-          "meta": {}
-        }
-      ]
-    },
     "4B4E0805": {
       "titleId": "4B4E0805",
       "issueNumber": 537,
@@ -22290,38 +22392,6 @@
           "excerpt": "Runs pretty well at locked 30FPS",
           "images": [],
           "meta": {}
-        }
-      ]
-    },
-    "424107DC": {
-      "titleId": "424107DC",
-      "issueNumber": 107,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/107",
-      "updatedAt": "2026-03-09",
-      "entries": [
-        {
-          "id": "issue-107",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/107",
-          "author": "xenios-jp",
-          "createdAt": "2026-03-09",
-          "createdAtMs": 1773016749000,
-          "issueNumber": 107,
-          "excerpt": "Stuck on cyan/black screen when trying to boot",
-          "images": [],
-          "meta": {
-            "status": "nothing",
-            "perf": "n/a",
-            "device": "iPhone 16 Pro Max",
-            "platform": "iOS",
-            "osVersion": "iOS 26.2",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "1.0.0",
-            "buildNumber": "9280",
-            "buildStage": "stable",
-            "commitShort": "`2633e8177`"
-          }
         }
       ]
     },
