@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T06:23:49.446Z",
+  "generatedAt": "2026-12-04T08:01:13.905Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -4841,6 +4841,36 @@
         }
       ]
     },
+    "5451087D": {
+      "titleId": "5451087D",
+      "issueNumber": 863,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/863",
+      "updatedAt": "2026-12-03",
+      "entries": [
+        {
+          "id": "issue-863",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/863",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-03",
+          "createdAtMs": 1796269607000,
+          "issueNumber": 863,
+          "excerpt": "Runs in slowmo at 30fps. 45fps seems ideal. Some gamemodes may not work but exhibition is great",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "ok",
+            "device": "iPhone 17 Pro",
+            "platform": "iOS",
+            "osVersion": "iOS 27.0.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        }
+      ]
+    },
     "4D530AA4": {
       "titleId": "4D530AA4",
       "issueNumber": 862,
@@ -6689,8 +6719,36 @@
       "titleId": "545408A7",
       "issueNumber": 818,
       "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/818",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-04",
       "entries": [
+        {
+          "id": "comment-7405299595",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/818#issuecomment-7405299595",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-04",
+          "createdAtMs": 1796371019000,
+          "issueNumber": 818,
+          "excerpt": "Has artifacts and runs 10-20 fps in gane. Sometimes full 25-30 fps in the starting story",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1796371002170-1.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1796371002170-2.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1796371002170-3.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1796371002170-4.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1796371002170-5.jpg"
+          ],
+          "meta": {
+            "status": "ingame",
+            "perf": "ok",
+            "device": "iPhone 13 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        },
         {
           "id": "comment-7315532420",
           "type": "comment",
@@ -6780,28 +6838,6 @@
           "excerpt": "Please give me the GTA v",
           "images": [],
           "meta": {}
-        },
-        {
-          "id": "comment-6726883924",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/663#issuecomment-6726883924",
-          "author": "xenios-jp",
-          "createdAt": "2026-11-08",
-          "createdAtMs": 1794170684000,
-          "issueNumber": 663,
-          "excerpt": "It runs and very playable but after a while fps drops because of heat. If you use cooler it works perfect",
-          "images": [],
-          "meta": {
-            "status": "playable",
-            "perf": "great",
-            "device": "iPhone 17 Pro Max",
-            "platform": "iOS",
-            "osVersion": "iOS 27.0.1",
-            "gpuBackend": "MSL",
-            "appVersion": "2.3.1",
-            "buildNumber": "11662",
-            "commitShort": "`cf7c7ee45`"
-          }
         }
       ]
     },
