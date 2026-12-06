@@ -153796,11 +153796,29 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-06-12",
+    "updatedAt": "2026-12-05",
     "issueNumber": 30,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/30",
     "notes": "Works perfectly",
     "reports": [
+      {
+        "device": "iPhone 13",
+        "platform": "ios",
+        "osVersion": "26.6",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "ok",
+        "date": "2026-12-05",
+        "notes": "Lags when pushing on board or doing flips. Stutters quite a bit.",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 17 Pro Max",
         "platform": "ios",
@@ -153963,24 +153981,24 @@
         "status": "playable",
         "perf": "great",
         "notes": "Works perfectly",
-        "updatedAt": "2026-06-12",
-        "reportCount": 8,
+        "updatedAt": "2026-12-05",
+        "reportCount": 9,
         "latestReport": {
-          "device": "iPhone 17 Pro Max",
+          "device": "iPhone 13",
           "platform": "ios",
-          "osVersion": "26.3",
+          "osVersion": "26.6",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "playable",
-          "perf": "great",
-          "date": "2026-06-12",
-          "notes": "Works perfectly",
+          "status": "ingame",
+          "perf": "ok",
+          "date": "2026-12-05",
+          "notes": "Lags when pushing on board or doing flips. Stutters quite a bit.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
