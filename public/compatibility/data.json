@@ -77789,11 +77789,29 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-04",
+    "updatedAt": "2026-12-06",
     "issueNumber": 62,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/62",
     "notes": "Now and then a small graphic glitch. Mostly in sky. Runs smooth",
     "reports": [
+      {
+        "device": "iPhone 16 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.0",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "loads",
+        "perf": "ok",
+        "date": "2026-12-06",
+        "notes": "It take forever to load",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 13 Pro Max",
         "platform": "ios",
@@ -77908,6 +77926,7 @@
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1796582200860-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1796371002170-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1796371002170-2.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1796371002170-3.jpg",
@@ -77926,26 +77945,25 @@
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774665519540-2.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774665519540-3.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774665519540-4.jpg",
-      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774090937401-1.jpg",
-      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774090937401-2.jpg"
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774090937401-1.jpg"
     ],
     "summaries": {
       "all": {
         "status": "playable",
         "perf": "great",
         "notes": "Now and then a small graphic glitch. Mostly in sky. Runs smooth",
-        "updatedAt": "2026-12-04",
-        "reportCount": 6,
+        "updatedAt": "2026-12-06",
+        "reportCount": 7,
         "latestReport": {
-          "device": "iPhone 13 Pro Max",
+          "device": "iPhone 16 Pro Max",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.0",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
+          "status": "loads",
           "perf": "ok",
-          "date": "2026-12-04",
-          "notes": "Has artifacts and runs 10-20 fps in gane. Sometimes full 25-30 fps in the starting story",
+          "date": "2026-12-06",
+          "notes": "It take forever to load",
           "screenshots": [],
           "source": "app",
           "build": {
@@ -134497,114 +134515,96 @@
       "4B4E884F",
       "4B4E8852"
     ],
-    "status": "ingame",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16",
+      "device": "iPhone 15",
       "platform": "ios",
-      "osVersion": "18.6.2",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-04-06",
-    "issueNumber": 148,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/148",
-    "notes": "Graphical glitches in cutscenes and the menu is ok but can't play a footbal' game",
+    "updatedAt": "2026-12-06",
+    "issueNumber": 868,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/868",
+    "notes": "Stable 60+ fps im having fun playing it",
     "reports": [
       {
-        "device": "iPhone 16",
+        "device": "iPhone 15",
         "platform": "ios",
-        "osVersion": "18.6.2",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
-        "status": "ingame",
-        "perf": "poor",
-        "date": "2026-04-06",
-        "notes": "Graphical glitches in cutscenes and the menu is ok but can't play a footbal' game",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-06",
+        "notes": "Stable 60+ fps im having fun playing it",
         "screenshots": [],
         "source": "app",
         "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
-        }
-      },
-      {
-        "device": "iPhone11,2",
-        "platform": "ios",
-        "osVersion": "18.7.6",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "ingame",
-        "perf": "ok",
-        "date": "2026-03-23",
-        "notes": "Football",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "ingame",
-        "perf": "poor",
-        "notes": "Graphical glitches in cutscenes and the menu is ok but can't play a footbal' game",
-        "updatedAt": "2026-04-06",
-        "reportCount": 2,
+        "status": "playable",
+        "perf": "great",
+        "notes": "Stable 60+ fps im having fun playing it",
+        "updatedAt": "2026-12-06",
+        "reportCount": 1,
         "latestReport": {
-          "device": "iPhone 16",
+          "device": "iPhone 15",
           "platform": "ios",
-          "osVersion": "18.6.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-04-06",
-          "notes": "Graphical glitches in cutscenes and the menu is ok but can't play a footbal' game",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-06",
+          "notes": "Stable 60+ fps im having fun playing it",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 16",
+          "device": "iPhone 15",
           "platform": "ios",
-          "osVersion": "18.6.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-04-06",
-          "notes": "Graphical glitches in cutscenes and the menu is ok but can't play a footbal' game",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-06",
+          "notes": "Stable 60+ fps im having fun playing it",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 16",
+        "device": "iPhone 15",
         "platform": "ios",
-        "osVersion": "18.6.2",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
@@ -144435,40 +144435,40 @@
     "titleIds": [
       "53510823"
     ],
-    "status": "intro",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16 Pro Max",
+      "device": "iPad (A16)",
       "platform": "ios",
-      "osVersion": "18.6",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-03-12",
+    "updatedAt": "2026-12-06",
     "issueNumber": 119,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/119",
-    "notes": "With default settings, crashes immediately on launch. \n\nWith “AR64 Stack Synchronization” setting turned on it goes till the menu, crashes a few seconds after the intro starts. Graphics are glitched, though the audio is clear.",
+    "notes": "Ran 30 fps with me with very small black blocks appearing (small shader problems) over all it ran good on xenios 2.3.5",
     "reports": [
       {
-        "device": "iPhone 16 Pro Max",
+        "device": "iPad (A16)",
         "platform": "ios",
-        "osVersion": "18.6",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
-        "status": "intro",
-        "perf": "poor",
-        "date": "2026-03-12",
-        "notes": "With default settings, crashes immediately on launch. \n\nWith “AR64 Stack Synchronization” setting turned on it goes till the menu, crashes a few seconds after the intro starts. Graphics are glitched, though the audio is clear.",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-06",
+        "notes": "Ran 30 fps with me with very small black blocks appearing (small shader problems) over all it ran good on xenios 2.3.5",
         "screenshots": [],
         "source": "app",
         "build": {
-          "appVersion": "1.0.0",
-          "buildNumber": "9296",
-          "commitShort": "ab2ca341a"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       },
       {
@@ -144493,62 +144493,64 @@
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/53510823/1796561967211-1.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/53510823/1796561967211-2.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/53510823/1773281650689-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/53510823/1773281650689-2.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/53510823/1773281650689-3.jpg"
     ],
     "summaries": {
       "all": {
-        "status": "intro",
-        "perf": "poor",
-        "notes": "With default settings, crashes immediately on launch. \n\nWith “AR64 Stack Synchronization” setting turned on it goes till the menu, crashes a few seconds after the intro starts. Graphics are glitched, though the audio is clear.",
-        "updatedAt": "2026-03-12",
+        "status": "playable",
+        "perf": "great",
+        "notes": "Ran 30 fps with me with very small black blocks appearing (small shader problems) over all it ran good on xenios 2.3.5",
+        "updatedAt": "2026-12-06",
         "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPad (A16)",
           "platform": "ios",
-          "osVersion": "18.6",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "intro",
-          "perf": "poor",
-          "date": "2026-03-12",
-          "notes": "With default settings, crashes immediately on launch. \n\nWith “AR64 Stack Synchronization” setting turned on it goes till the menu, crashes a few seconds after the intro starts. Graphics are glitched, though the audio is clear.",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-06",
+          "notes": "Ran 30 fps with me with very small black blocks appearing (small shader problems) over all it ran good on xenios 2.3.5",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "9296",
-            "commitShort": "ab2ca341a"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPad (A16)",
           "platform": "ios",
-          "osVersion": "18.6",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "intro",
-          "perf": "poor",
-          "date": "2026-03-12",
-          "notes": "With default settings, crashes immediately on launch. \n\nWith “AR64 Stack Synchronization” setting turned on it goes till the menu, crashes a few seconds after the intro starts. Graphics are glitched, though the audio is clear.",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-06",
+          "notes": "Ran 30 fps with me with very small black blocks appearing (small shader problems) over all it ran good on xenios 2.3.5",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "9296",
-            "commitShort": "ab2ca341a"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 16 Pro Max",
+        "device": "iPad (A16)",
         "platform": "ios",
-        "osVersion": "18.6",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.0",
-          "buildNumber": "9296",
-          "commitShort": "ab2ca341a"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
@@ -153783,23 +153785,23 @@
     "titleIds": [
       "454108E6"
     ],
-    "status": "playable",
-    "perf": "great",
+    "status": "ingame",
+    "perf": "ok",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17 Pro Max",
+      "device": "iPhone 13",
       "platform": "ios",
-      "osVersion": "26.3",
+      "osVersion": "26.6",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-05",
     "issueNumber": 30,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/30",
-    "notes": "Works perfectly",
+    "notes": "Lags when pushing on board or doing flips. Stutters quite a bit.",
     "reports": [
       {
         "device": "iPhone 13",
@@ -153817,60 +153819,6 @@
           "appVersion": "2.3.5",
           "buildNumber": "12326",
           "commitShort": "0761cac73"
-        }
-      },
-      {
-        "device": "iPhone 17 Pro Max",
-        "platform": "ios",
-        "osVersion": "26.3",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "great",
-        "date": "2026-06-12",
-        "notes": "Works perfectly",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
-        }
-      },
-      {
-        "device": "iPhone 16",
-        "platform": "ios",
-        "osVersion": "26.4.2",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "ok",
-        "date": "2026-06-10",
-        "notes": "some hiccups and sometimes low fps, game is playable",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
-        }
-      },
-      {
-        "device": "iPhone 17 Pro Max",
-        "platform": "ios",
-        "osVersion": "26.3",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "great",
-        "date": "2026-06-09",
-        "notes": "Works perfectly",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9729",
-          "commitShort": "d1afdc63d"
         }
       },
       {
@@ -153978,11 +153926,11 @@
     ],
     "summaries": {
       "all": {
-        "status": "playable",
-        "perf": "great",
-        "notes": "Works perfectly",
+        "status": "ingame",
+        "perf": "ok",
+        "notes": "Lags when pushing on board or doing flips. Stutters quite a bit.",
         "updatedAt": "2026-12-05",
-        "reportCount": 9,
+        "reportCount": 6,
         "latestReport": {
           "device": "iPhone 13",
           "platform": "ios",
@@ -154002,32 +153950,32 @@
           }
         },
         "bestReport": {
-          "device": "iPhone 17 Pro Max",
+          "device": "iPhone 13",
           "platform": "ios",
-          "osVersion": "26.3",
+          "osVersion": "26.6",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "playable",
-          "perf": "great",
-          "date": "2026-06-12",
-          "notes": "Works perfectly",
+          "status": "ingame",
+          "perf": "ok",
+          "date": "2026-12-05",
+          "notes": "Lags when pushing on board or doing flips. Stutters quite a bit.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 17 Pro Max",
+        "device": "iPhone 13",
         "platform": "ios",
-        "osVersion": "26.3",
+        "osVersion": "26.6",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
