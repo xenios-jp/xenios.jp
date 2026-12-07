@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **445 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **446 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **258** · 🔵 In-Game: **66** · 🟡 Intro: **21** · 🟠 Loads: **48** · 🔴 Doesn't Boot: **52**
+> 🟢 Playable: **259** · 🔵 In-Game: **66** · 🟡 Intro: **21** · 🟠 Loads: **48** · 🔴 Doesn't Boot: **52**
 >
-> 📱 iOS: **411** · 🖥️ macOS: **55**
+> 📱 iOS: **412** · 🖥️ macOS: **55**
 
 ## Legend
 
@@ -43,6 +43,7 @@
 | 🟢 | Batman: Arkham Origins | `57520828` | 📱 iOS | Playable | 👌 OK | iPhone 13 Pro Max | 2026-11-26 |
 | 🟢 | BattleBlock Theater | `58410A30` | 📱 iOS | Playable | 🚀 Great | iPhone 13 | 2026-03-10 |
 | 🟢 | Ben 10 Ultimate Alien Cosmic Destruction | `445007F7` | 📱 iOS | Playable | 🚀 Great | iPhone 17 | 2026-07-16 |
+| 🟢 | Ben 10: Vilgax Attacks | `445007F1` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Pro | 2026-12-07 |
 | 🟢 | Bionic Commando | `434307DD` | 📱 iOS | Playable | 🚀 Great | iPad Pro 12.9-inch (M2) | 2026-10-11 |
 | 🟢 | Bioshock | `545407D8` | 📱 iOS | Playable | 🚀 Great | iPad Pro 13-inch (M4) | 2026-06-22 |
 | 🟢 | Blur | `41560845` | 📱 iOS | Playable | 🚀 Great | iPhone 17 | 2026-11-11 |
@@ -129,7 +130,7 @@
 | 🟢 | Guitar Hero III Legends of Rock | `415607F7` | 📱 iOS | Playable | 👌 OK | iPhone 13 mini | 2026-03-22 |
 | 🟢 | Halo - Combat Evolved (USA).xiso | `4D530004` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro | 2026-11-16 |
 | 🟢 | Halo 2 | `4D530064` | 📱 iOS | Playable | 👌 OK | iPhone 17 Pro | 2026-11-30 |
-| 🟢 | Halo 3 | `4D5307E6` | 🖥️ macOS, 📱 iOS | Playable | 👌 OK | iPad Air 11-inch (M2) | 2026-11-16 |
+| 🟢 | Halo 3 | `4D5307E6` | 🖥️ macOS, 📱 iOS | Playable | 👌 OK | iPad Air 11-inch (M2) | 2026-12-07 |
 | 🟢 | Halo 3: ODST | `4D530877` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro | 2026-11-19 |
 | 🟢 | Halo 4 | `4D530919` | 📱 iOS | Playable | 🚀 Great | iPad19,1 | 2026-11-07 |
 | 🟢 | Halo Wars | `4D530808` | 📱 iOS | Playable | 👌 OK | iPad19,1 | 2026-11-08 |
@@ -267,7 +268,7 @@
 | 🟢 | Transformers: War for Cybertron | `4156084C` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-06-24 |
 | 🟢 | UFC Undisputed 3 | `5451087D` | 📱 iOS | Playable | 👌 OK | iPhone 17 Pro | 2026-12-03 |
 | 🟢 | Ultimate Marvel vs. Capcom 3 | `43430821` | 📱 iOS | Playable | 🐢 Poor | iPhone 17 Pro Max | 2026-06-24 |
-| 🟢 | Ultra Street Fighter IV | `434307FC` | 📱 iOS | Playable | 👌 OK | iPhone 16 Pro Max | 2026-03-09 |
+| 🟢 | Ultra Street Fighter IV | `434307FC` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-12-06 |
 | 🟢 | Virtua Fighter 5: Final Showdown | `534507EE` | 📱 iOS | Playable | 👌 OK | iPhone 17 Pro Max | 2026-03-03 |
 | 🟢 | WRC 5: FIA WORLD RALLY CHAMPIONSHIP | `573607E2` | 📱 iOS | Playable | 🐢 Poor | iPhone 17 Pro Max | 2026-03-17 |
 | 🟢 | WWE 2k14 | `545408B2` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Plus | 2026-11-30 |

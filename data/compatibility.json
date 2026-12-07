@@ -24657,24 +24657,95 @@
     "titleIds": [
       "445007F1"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 14 Pro",
+      "platform": "ios",
+      "osVersion": "27.2.1",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-07",
+    "notes": "I think i choose hard settings and still stable good quality",
+    "reports": [
+      {
+        "device": "iPhone 14 Pro",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-07",
+        "notes": "I think i choose hard settings and still stable good quality",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "I think i choose hard settings and still stable good quality",
+        "updatedAt": "2026-12-07",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 14 Pro",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-07",
+          "notes": "I think i choose hard settings and still stable good quality",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 14 Pro",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-07",
+          "notes": "I think i choose hard settings and still stable good quality",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "device": "iPhone 14 Pro",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
       }
     }
   },
@@ -81677,11 +81748,29 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-16",
+    "updatedAt": "2026-12-07",
     "issueNumber": 42,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/42",
     "notes": "Runs at about 30 FPS, shader caching makes it stutter sometimes",
     "reports": [
+      {
+        "device": "iPhone 13",
+        "platform": "ios",
+        "osVersion": "27.0.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "loads",
+        "perf": "ok",
+        "date": "2026-12-07",
+        "notes": "Crashes during shader compiling or a short while after loading into campaign",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 17 Pro",
         "platform": "ios",
@@ -82010,24 +82099,24 @@
         "status": "playable",
         "perf": "ok",
         "notes": "Runs at about 30 FPS, shader caching makes it stutter sometimes",
-        "updatedAt": "2026-11-16",
-        "reportCount": 18,
+        "updatedAt": "2026-12-07",
+        "reportCount": 19,
         "latestReport": {
-          "device": "iPhone 17 Pro",
+          "device": "iPhone 13",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.0.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "great",
-          "date": "2026-11-16",
-          "notes": "Only issue is the beginning cutscene loops over and over. it plays up until right before arbiter and just restarts",
+          "status": "loads",
+          "perf": "ok",
+          "date": "2026-12-07",
+          "notes": "Crashes during shader compiling or a short while after loading into campaign",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
@@ -185790,23 +185879,41 @@
       "434307FC"
     ],
     "status": "playable",
-    "perf": "ok",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16 Pro Max",
+      "device": "iPhone 17 Pro Max",
       "platform": "ios",
-      "osVersion": "26.2",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-03-09",
+    "updatedAt": "2026-12-06",
     "issueNumber": 106,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/106",
-    "notes": "Some graphic glitches at opening/title screen. After getting in game runs around 20-30 fps not quite full speed yet.",
+    "notes": "Zero glitches of any Kind! Gameplay performance completely indistinguishable from the console. The only issue is heat. I live in a tropical island so it’s warm here right throughout the year. I normally play with the GameSir G8 + MFI controller. Heat goes nowhere. I got a, ‘Device is warm…’ notification just now. I have RedMagic Heat sink 6 Pro peltier thermoelectric cooler and a bluetooth controller which works for extended gameplay.",
     "reports": [
+      {
+        "device": "iPhone 17 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-06",
+        "notes": "Zero glitches of any Kind! Gameplay performance completely indistinguishable from the console. The only issue is heat. I live in a tropical island so it’s warm here right throughout the year. I normally play with the GameSir G8 + MFI controller. Heat goes nowhere. I got a, ‘Device is warm…’ notification just now. I have RedMagic Heat sink 6 Pro peltier thermoelectric cooler and a bluetooth controller which works for extended gameplay.",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 16 Pro Max",
         "platform": "ios",
@@ -185835,59 +185942,55 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "ok",
-        "notes": "Some graphic glitches at opening/title screen. After getting in game runs around 20-30 fps not quite full speed yet.",
-        "updatedAt": "2026-03-09",
-        "reportCount": 1,
+        "perf": "great",
+        "notes": "Zero glitches of any Kind! Gameplay performance completely indistinguishable from the console. The only issue is heat. I live in a tropical island so it’s warm here right throughout the year. I normally play with the GameSir G8 + MFI controller. Heat goes nowhere. I got a, ‘Device is warm…’ notification just now. I have RedMagic Heat sink 6 Pro peltier thermoelectric cooler and a bluetooth controller which works for extended gameplay.",
+        "updatedAt": "2026-12-06",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone 17 Pro Max",
           "platform": "ios",
-          "osVersion": "26.2",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-03-09",
-          "notes": "Some graphic glitches at opening/title screen. After getting in game runs around 20-30 fps not quite full speed yet.",
-          "reportedTitleId": "434307FC",
-          "reportedTitle": "StreetFighter IV",
+          "perf": "great",
+          "date": "2026-12-06",
+          "notes": "Zero glitches of any Kind! Gameplay performance completely indistinguishable from the console. The only issue is heat. I live in a tropical island so it’s warm here right throughout the year. I normally play with the GameSir G8 + MFI controller. Heat goes nowhere. I got a, ‘Device is warm…’ notification just now. I have RedMagic Heat sink 6 Pro peltier thermoelectric cooler and a bluetooth controller which works for extended gameplay.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "9280",
-            "commitShort": "2633e8177"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone 17 Pro Max",
           "platform": "ios",
-          "osVersion": "26.2",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-03-09",
-          "notes": "Some graphic glitches at opening/title screen. After getting in game runs around 20-30 fps not quite full speed yet.",
-          "reportedTitleId": "434307FC",
-          "reportedTitle": "StreetFighter IV",
+          "perf": "great",
+          "date": "2026-12-06",
+          "notes": "Zero glitches of any Kind! Gameplay performance completely indistinguishable from the console. The only issue is heat. I live in a tropical island so it’s warm here right throughout the year. I normally play with the GameSir G8 + MFI controller. Heat goes nowhere. I got a, ‘Device is warm…’ notification just now. I have RedMagic Heat sink 6 Pro peltier thermoelectric cooler and a bluetooth controller which works for extended gameplay.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "9280",
-            "commitShort": "2633e8177"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 16 Pro Max",
+        "device": "iPhone 17 Pro Max",
         "platform": "ios",
-        "osVersion": "26.2",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.0",
-          "buildNumber": "9280",
-          "commitShort": "2633e8177"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
