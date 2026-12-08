@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:56:38.115Z",
+  "generatedAt": "2026-12-08T22:22:53.155Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -4866,6 +4866,111 @@
         }
       ]
     },
+    "425307D1": {
+      "titleId": "425307D1",
+      "issueNumber": 880,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/880",
+      "updatedAt": "2026-12-08",
+      "entries": [
+        {
+          "id": "issue-880",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/880",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-08",
+          "createdAtMs": 1796766962000,
+          "issueNumber": 880,
+          "excerpt": "Crashes in tutorial before first rat appeared. Perhaps due to low memory. Performance is good though",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "ok",
+            "device": "iPhone 17",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        },
+        {
+          "id": "comment-5259591029",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/314#issuecomment-5259591029",
+          "author": "udance4ever",
+          "createdAt": "2026-08-11",
+          "createdAtMs": 1786487341000,
+          "issueNumber": 314,
+          "excerpt": "Preview 2.0.1-9849 gets in-game on 2020 M1 MacBookPro (26.6.1) and rendering issue for HUD overlay (eg. buttons)\n\n<img width=\"1920\" height=\"1124\" alt=\"Image\" src=\" />",
+          "images": [],
+          "meta": {}
+        },
+        {
+          "id": "issue-314",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/314",
+          "author": "xenios-jp",
+          "createdAt": "2026-03-22",
+          "createdAtMs": 1774185979000,
+          "issueNumber": 314,
+          "excerpt": "Graphical issues are very common, otherwise it is playable.",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/425307D1/1774185975510-1.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/425307D1/1774185975510-2.jpg"
+          ],
+          "meta": {
+            "status": "playable",
+            "perf": "ok",
+            "device": "iPhone 14 Plus",
+            "platform": "iOS",
+            "osVersion": "iOS 26.2",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "1.0.1",
+            "buildNumber": "9288",
+            "buildStage": "stable",
+            "commitShort": "`056d2f64d`"
+          }
+        },
+        {
+          "id": "issue-68",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/68",
+          "author": "xenios-jp",
+          "createdAt": "2026-03-08",
+          "createdAtMs": 1772998875000,
+          "issueNumber": 68,
+          "excerpt": "After start new game crash in loading.",
+          "images": [],
+          "meta": {
+            "status": "intro",
+            "perf": "poor",
+            "device": "iPhone 16 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 26.3.1",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "1.0.0",
+            "buildNumber": "9280",
+            "buildStage": "stable",
+            "commitShort": "`2633e8177`"
+          }
+        },
+        {
+          "id": "issue-46",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/46",
+          "author": "TarbleFR",
+          "createdAt": "2026-03-08",
+          "createdAtMs": 1772990762000,
+          "issueNumber": 46,
+          "excerpt": "The game launches but crashes when you start a game.",
+          "images": [],
+          "meta": {}
+        }
+      ]
+    },
     "4D5707E9": {
       "titleId": "4D5707E9",
       "issueNumber": 878,
@@ -8011,8 +8116,42 @@
       "titleId": "454108E4",
       "issueNumber": 803,
       "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/803",
-      "updatedAt": "2026-12-07",
+      "updatedAt": "2026-12-08",
       "entries": [
+        {
+          "id": "comment-7533088318",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/803#issuecomment-7533088318",
+          "author": "g9y7c874ty-svg",
+          "createdAt": "2026-12-08",
+          "createdAtMs": 1796768417000,
+          "issueNumber": 803,
+          "excerpt": "XeniOS recovery code: SXNW-A4HA-CMYE-57DN-P616\nKeep it private. Anyone with it can take over your account.",
+          "images": [],
+          "meta": {}
+        },
+        {
+          "id": "comment-7533044618",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/803#issuecomment-7533044618",
+          "author": "g9y7c874ty-svg",
+          "createdAt": "2026-12-08",
+          "createdAtMs": 1796768306000,
+          "issueNumber": 803,
+          "excerpt": "It lags a little bit, I have my phone on full battery and with a cooling fan attached to the back. I played for a good 2 hours with 2 controllers and the game actually saved.",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone 16 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.2",
+            "buildNumber": "11934",
+            "commitShort": "`5533fbfd1`"
+          }
+        },
         {
           "id": "comment-7498512257",
           "type": "comment",
@@ -19781,89 +19920,6 @@
             "buildStage": "stable",
             "commitShort": "`056d2f64d`"
           }
-        }
-      ]
-    },
-    "425307D1": {
-      "titleId": "425307D1",
-      "issueNumber": 314,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/314",
-      "updatedAt": "2026-08-11",
-      "entries": [
-        {
-          "id": "comment-5259591029",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/314#issuecomment-5259591029",
-          "author": "udance4ever",
-          "createdAt": "2026-08-11",
-          "createdAtMs": 1786487341000,
-          "issueNumber": 314,
-          "excerpt": "Preview 2.0.1-9849 gets in-game on 2020 M1 MacBookPro (26.6.1) and rendering issue for HUD overlay (eg. buttons)\n\n<img width=\"1920\" height=\"1124\" alt=\"Image\" src=\" />",
-          "images": [],
-          "meta": {}
-        },
-        {
-          "id": "issue-314",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/314",
-          "author": "xenios-jp",
-          "createdAt": "2026-03-22",
-          "createdAtMs": 1774185979000,
-          "issueNumber": 314,
-          "excerpt": "Graphical issues are very common, otherwise it is playable.",
-          "images": [
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/425307D1/1774185975510-1.jpg",
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/425307D1/1774185975510-2.jpg"
-          ],
-          "meta": {
-            "status": "playable",
-            "perf": "ok",
-            "device": "iPhone 14 Plus",
-            "platform": "iOS",
-            "osVersion": "iOS 26.2",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "buildStage": "stable",
-            "commitShort": "`056d2f64d`"
-          }
-        },
-        {
-          "id": "issue-68",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/68",
-          "author": "xenios-jp",
-          "createdAt": "2026-03-08",
-          "createdAtMs": 1772998875000,
-          "issueNumber": 68,
-          "excerpt": "After start new game crash in loading.",
-          "images": [],
-          "meta": {
-            "status": "intro",
-            "perf": "poor",
-            "device": "iPhone 16 Pro Max",
-            "platform": "iOS",
-            "osVersion": "iOS 26.3.1",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "1.0.0",
-            "buildNumber": "9280",
-            "buildStage": "stable",
-            "commitShort": "`2633e8177`"
-          }
-        },
-        {
-          "id": "issue-46",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/46",
-          "author": "TarbleFR",
-          "createdAt": "2026-03-08",
-          "createdAtMs": 1772990762000,
-          "issueNumber": 46,
-          "excerpt": "The game launches but crashes when you start a game.",
-          "images": [],
-          "meta": {}
         }
       ]
     },

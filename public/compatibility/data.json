@@ -624,11 +624,29 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-08",
     "issueNumber": 803,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/803",
     "notes": "It lags a little bit, I have my phone on full battery and with a cooling fan attached to the back. I played for a good 2 hours with 2 controllers and the game actually saved.",
     "reports": [
+      {
+        "device": "iPhone 16 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-08",
+        "notes": "It lags a little bit, I have my phone on full battery and with a cooling fan attached to the back. I played for a good 2 hours with 2 controllers and the game actually saved.",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.2",
+          "buildNumber": "11934",
+          "commitShort": "5533fbfd1"
+        }
+      },
       {
         "device": "iPhone 16 Pro Max",
         "platform": "ios",
@@ -672,8 +690,8 @@
         "status": "playable",
         "perf": "great",
         "notes": "It lags a little bit, I have my phone on full battery and with a cooling fan attached to the back. I played for a good 2 hours with 2 controllers and the game actually saved.",
-        "updatedAt": "2026-12-07",
-        "reportCount": 2,
+        "updatedAt": "2026-12-08",
+        "reportCount": 3,
         "latestReport": {
           "device": "iPhone 16 Pro Max",
           "platform": "ios",
@@ -682,7 +700,7 @@
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "notes": "It lags a little bit, I have my phone on full battery and with a cooling fan attached to the back. I played for a good 2 hours with 2 controllers and the game actually saved.",
           "screenshots": [],
           "source": "app",
@@ -700,7 +718,7 @@
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "notes": "It lags a little bit, I have my phone on full battery and with a cooling fan attached to the back. I played for a good 2 hours with 2 controllers and the game actually saved.",
           "screenshots": [],
           "source": "app",
@@ -173196,33 +173214,33 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 14 Plus",
+      "device": "iPhone 17",
       "platform": "ios",
-      "osVersion": "26.2",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-03-22",
+    "updatedAt": "2026-12-08",
     "issueNumber": 68,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/68",
-    "notes": "Graphical issues are very common, otherwise it is playable.",
+    "notes": "Crashes in tutorial before first rat appeared. Perhaps due to low memory. Performance is good though",
     "reports": [
       {
-        "device": "iPhone 14 Plus",
+        "device": "iPhone 17",
         "platform": "ios",
-        "osVersion": "26.2",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "status": "playable",
         "perf": "ok",
-        "date": "2026-03-22",
-        "notes": "Graphical issues are very common, otherwise it is playable.",
+        "date": "2026-12-08",
+        "notes": "Crashes in tutorial before first rat appeared. Perhaps due to low memory. Performance is good though",
         "screenshots": [],
         "source": "app",
         "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       },
       {
@@ -173254,54 +173272,54 @@
       "all": {
         "status": "playable",
         "perf": "ok",
-        "notes": "Graphical issues are very common, otherwise it is playable.",
-        "updatedAt": "2026-03-22",
+        "notes": "Crashes in tutorial before first rat appeared. Perhaps due to low memory. Performance is good though",
+        "updatedAt": "2026-12-08",
         "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 14 Plus",
+          "device": "iPhone 17",
           "platform": "ios",
-          "osVersion": "26.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "ok",
-          "date": "2026-03-22",
-          "notes": "Graphical issues are very common, otherwise it is playable.",
+          "date": "2026-12-08",
+          "notes": "Crashes in tutorial before first rat appeared. Perhaps due to low memory. Performance is good though",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 14 Plus",
+          "device": "iPhone 17",
           "platform": "ios",
-          "osVersion": "26.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "ok",
-          "date": "2026-03-22",
-          "notes": "Graphical issues are very common, otherwise it is playable.",
+          "date": "2026-12-08",
+          "notes": "Crashes in tutorial before first rat appeared. Perhaps due to low memory. Performance is good though",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 14 Plus",
+        "device": "iPhone 17",
         "platform": "ios",
-        "osVersion": "26.2",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
