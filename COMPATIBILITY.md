@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **446 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **449 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **259** · 🔵 In-Game: **66** · 🟡 Intro: **21** · 🟠 Loads: **48** · 🔴 Doesn't Boot: **52**
+> 🟢 Playable: **261** · 🔵 In-Game: **68** · 🟡 Intro: **20** · 🟠 Loads: **48** · 🔴 Doesn't Boot: **52**
 >
-> 📱 iOS: **412** · 🖥️ macOS: **55**
+> 📱 iOS: **415** · 🖥️ macOS: **55**
 
 ## Legend
 
@@ -20,7 +20,7 @@
 
 | | Title | Title ID | Platform | Status | Perf | Last Device | Updated |
 |-|-------|----------|----------|--------|------|-------------|---------|
-| 🟢 | 2010 FIFA World Cup South Africa | `454108E4` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-14 |
+| 🟢 | 2010 FIFA World Cup South Africa | `454108E4` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-12-07 |
 | 🟢 | 3 | `4D5307E7` | 📱 iOS | Playable | 🚀 Great | iPhone 11bro mix | 2026-08-14 |
 | 🟢 | 50 Cent: Blood on the Sand | `5451083B` | 🖥️ macOS, 📱 iOS | Playable | 👌 OK | iPhone 16e | 2026-04-11 |
 | 🟢 | A Kingdom for Keflings | `584108DB` | 📱 iOS | Playable | 👌 OK | iPhone 14 Pro | 2026-09-10 |
@@ -60,7 +60,7 @@
 | 🟢 | Call of Duty 4: Modern Warfare | `415607E6` | 📱 iOS | Playable | 🚀 Great | iPad Air 11-inch (M2) | 2026-11-07 |
 | 🟢 | Call of Duty Classic | `58410957` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-09-27 |
 | 🟢 | Call of Duty: Black Ops | `41560855` | 📱 iOS | Playable | 👌 OK | iPhone 17 Pro Max | 2026-11-16 |
-| 🟢 | Call of Duty: Black Ops II | `415608C3` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-24 |
+| 🟢 | Call of Duty: Black Ops II | `415608C3` | 📱 iOS | Playable | 🚀 Great | iPhone 15 Pro Max | 2026-12-08 |
 | 🟢 | Call of Duty: Black Ops III | `4156091D` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-19 |
 | 🟢 | Call Of Duty: Modern Warfare 3 | `415608CB` | 📱 iOS | Playable | 👌 OK | iPhone 16 | 2026-07-07 |
 | 🟢 | Castle Crashers | `584108B7` | 📱 iOS | Playable | 🚀 Great | iPhone 16 | 2026-07-15 |
@@ -130,7 +130,7 @@
 | 🟢 | Guitar Hero III Legends of Rock | `415607F7` | 📱 iOS | Playable | 👌 OK | iPhone 13 mini | 2026-03-22 |
 | 🟢 | Halo - Combat Evolved (USA).xiso | `4D530004` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro | 2026-11-16 |
 | 🟢 | Halo 2 | `4D530064` | 📱 iOS | Playable | 👌 OK | iPhone 17 Pro | 2026-11-30 |
-| 🟢 | Halo 3 | `4D5307E6` | 🖥️ macOS, 📱 iOS | Playable | 👌 OK | iPad Air 11-inch (M2) | 2026-12-07 |
+| 🟢 | Halo 3 | `4D5307E6` | 🖥️ macOS, 📱 iOS | Playable | 🐢 Poor | iPhone 16 Pro | 2026-12-07 |
 | 🟢 | Halo 3: ODST | `4D530877` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro | 2026-11-19 |
 | 🟢 | Halo 4 | `4D530919` | 📱 iOS | Playable | 🚀 Great | iPad19,1 | 2026-11-07 |
 | 🟢 | Halo Wars | `4D530808` | 📱 iOS | Playable | 👌 OK | iPad19,1 | 2026-11-08 |
@@ -166,6 +166,7 @@
 | 🟢 | Mirror's Edge | `45410850` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro | 2026-07-03 |
 | 🟢 | Mortal Kombat Arcade Kollection | `58410B62` | 📱 iOS | Playable | 🐢 Poor | iPhone 17 Pro Max | 2026-06-24 |
 | 🟢 | Mortal Kombat Komplete Edition | `575207FD` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-11-09 |
+| 🟢 | Mortal Kombat vs. DC Universe | `4D5707E9` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro | 2026-12-08 |
 | 🟢 | N+ | `5841085C` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Pro Max | 2026-03-25 |
 | 🟢 | NAMCO MUSEUM V.A. | `4E4D87F3` | 📱 iOS | Playable | 🚀 Great | iPad Pro 13-inch (M5) | 2026-11-07 |
 | 🟢 | Naruto Shippuden: Ultimate Ninja Storm Generations | `4E4D0842` | 📱 iOS | Playable | 🐢 Poor | iPhone 16 Pro Max | 2026-03-19 |
@@ -184,6 +185,7 @@
 | 🟢 | Need for Speed: The Run | `4541094A` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro | 2026-11-15 |
 | 🟢 | Need for Speed: Undercover | `45410876` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-03-09 |
 | 🟢 | NHL 16: Legacy Edition | `454109EC` | 🖥️ macOS | Playable | 🚀 Great | MacBook Neo 8/512 | 2026-11-04 |
+| 🟢 | Nier Gestalt | `535107E8` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-12-07 |
 | 🟢 | NiGHTS into dreams... | `58411268` | 📱 iOS | Playable | 🚀 Great | iPad Pro 13-inch (M5) | 2026-11-07 |
 | 🟢 | Ninja Gaiden II | `544307D5` | 📱 iOS | Playable | 🚀 Great | iPhone 15 Pro Max | 2026-11-27 |
 | 🟢 | OPERATION DARKNESS | `535507D1` | 📱 iOS | Playable | 🚀 Great | iPad Pro 11 inch 5th Gen | 2026-03-18 |
@@ -209,7 +211,7 @@
 | 🟢 | RAYSTORM HD | `584109BC` | 🖥️ macOS | Playable | 🚀 Great | MacBook Pro (M1) | 2026-08-11 |
 | 🟢 | Red Dead Redemption GOTY Edition | `5454082B` | 📱 iOS | Playable | 👌 OK | iPhone 17 Pro Max | 2026-11-13 |
 | 🟢 | Resident Evil 4 | `4343081C` | 📱 iOS | Playable | 🚀 Great | iPad Pro 11-inch (M2) | 2026-11-15 |
-| 🟢 | Resident Evil 5 | `434307D4` | 📱 iOS | Playable | 🐢 Poor | iPhone 15 Pro | 2026-06-15 |
+| 🟢 | Resident Evil 5 | `434307D4` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-12-07 |
 | 🟢 | Resident Evil HD Remastered | `43430841` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-11-21 |
 | 🟢 | Resident Evil: Operation Raccoon City | `4343081D` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-14 |
 | 🟢 | Ridge Racer 6 | `4E4D07D3` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-03-08 |
@@ -294,6 +296,7 @@
 | 🔵 | Deus Ex: Human Revolution - Director's Cut | `535107FA` | 🖥️ macOS | In-Game | 👌 OK | MacBook Pro (M1) | 2026-08-11 |
 | 🔵 | Diablo III | `394F07D1` | 📱 iOS | In-Game | 🐢 Poor | iPhone Air | 2026-10-30 |
 | 🔵 | Dishonored | `425307E3` | 📱 iOS | In-Game | 👌 OK | iPhone 15 | 2026-11-08 |
+| 🔵 | Dragon Ball Xenoverse | `4E4D0862` | 📱 iOS | In-Game | 👌 OK | iPhone 14 | 2026-12-07 |
 | 🔵 | El Shaddai | `494F07D1` | 📱 iOS | In-Game | 🐢 Poor | iPhone 17 Pro Max | 2026-06-18 |
 | 🔵 | Fable 3 | `4D5308D6` | 📱 iOS | In-Game | 🐢 Poor | iPhone 15 Pro Max | 2026-03-09 |
 | 🔵 | Fable Anniversary | `4D530A87` | 📱 iOS | In-Game | 🐢 Poor | iPhone 16 Pro Max | 2026-03-09 |
@@ -315,6 +318,7 @@
 | 🔵 | Inversion | `4E4D0801` | 📱 iOS | In-Game | 👌 OK | iPhone 13 Pro Max | 2026-11-22 |
 | 🔵 | Iron Man | `534507F2` | 📱 iOS | In-Game | 🐢 Poor | iPhone 17 Pro Max | 2026-03-28 |
 | 🔵 | Lost Odyssey | `4D5307FA` | 📱 iOS, 🖥️ macOS | In-Game | 🚀 Great | Mac mini (M2) | 2026-03-11 |
+| 🔵 | Madden NFL 11 | `454108FE` | 📱 iOS | In-Game | 👌 OK | iPhone 13 | 2026-12-07 |
 | 🔵 | Madden NFL 16 | `454109EB` | 🖥️ macOS | In-Game | 👌 OK | Macbook Neo A18 Pro | 2026-10-08 |
 | 🔵 | Mercenaries 2: World in Flames | `45410828` | 📱 iOS | In-Game | 🐢 Poor | iPhone 17 Pro | 2026-03-09 |
 | 🔵 | Middle Earth: Shadow of Mordor | `5752082C` | 📱 iOS | In-Game | 🐢 Poor | iPhone 17 Pro Max | 2026-06-12 |
@@ -355,7 +359,6 @@
 | 🟡 | Left 4 Dead | `45410830` | 📱 iOS | Intro | 🐢 Poor | iPhone 14 Pro Max | 2026-07-30 |
 | 🟡 | Lego Lord of the Rings | `5752081D` | 📱 iOS | Intro | 🐢 Poor | iPhone 16e | 2026-06-15 |
 | 🟡 | Madden NFL 17 | `454109F2` | 📱 iOS | Intro | 🐢 Poor | iPad Air 11-inch (M3) | 2026-04-04 |
-| 🟡 | Mortal Kombat vs. DC Universe | `4D5707E9` | 📱 iOS | Intro | 🐢 Poor | iPhone 16 Plus | 2026-03-12 |
 | 🟡 | Naruto Shippuden: UNS 3 Full Burst | `4E4D085C` | 📱 iOS | Intro | 🐢 Poor | iPhone 15 Pro Max | 2026-03-13 |
 | 🟡 | PopCap Collection | `504787D8` | 📱 iOS | Intro | 🚀 Great | iPhone 13 Pro | 2026-09-10 |
 | 🟡 | Silent Hill: HD Collection | `4B4E0845` | 📱 iOS | Intro | 🚀 Great | iPad Pro 11-inch (M5) | 2026-03-31 |
