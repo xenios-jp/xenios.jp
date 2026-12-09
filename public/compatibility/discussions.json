@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T10:26:11.246Z",
+  "generatedAt": "2026-12-09T21:03:57.733Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -4688,10 +4688,32 @@
     },
     "58411247": {
       "titleId": "58411247",
-      "issueNumber": 639,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/639",
-      "updatedAt": "2026-08-09",
+      "issueNumber": 885,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/885",
+      "updatedAt": "2026-12-09",
       "entries": [
+        {
+          "id": "issue-885",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/885",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-09",
+          "createdAtMs": 1796818553000,
+          "issueNumber": 885,
+          "excerpt": "Fully playable!",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone 13",
+            "platform": "iOS",
+            "osVersion": "iOS 27.0.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        },
         {
           "id": "issue-639",
           "type": "issue",
@@ -4845,6 +4867,36 @@
           "excerpt": "Boot it 5-7 times so it stops crashing/plays audio. Audio is inconsistent throughout.",
           "images": [],
           "meta": {}
+        }
+      ]
+    },
+    "443607D2": {
+      "titleId": "443607D2",
+      "issueNumber": 884,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/884",
+      "updatedAt": "2026-12-09",
+      "entries": [
+        {
+          "id": "issue-884",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/884",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-09",
+          "createdAtMs": 1796815288000,
+          "issueNumber": 884,
+          "excerpt": "Occasional crash but playable",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone 13",
+            "platform": "iOS",
+            "osVersion": "iOS 27.0.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
         }
       ]
     },
