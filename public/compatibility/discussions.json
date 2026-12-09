@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:53:04.262Z",
+  "generatedAt": "2026-12-09T00:59:48.703Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -2164,10 +2164,44 @@
     },
     "45410912": {
       "titleId": "45410912",
-      "issueNumber": 101,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/101",
-      "updatedAt": "2026-11-29",
+      "issueNumber": 881,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/881",
+      "updatedAt": "2026-12-09",
       "entries": [
+        {
+          "id": "comment-7536415499",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/881#issuecomment-7536415499",
+          "author": "g9y7c874ty-svg",
+          "createdAt": "2026-12-09",
+          "createdAtMs": 1796777731000,
+          "issueNumber": 881,
+          "excerpt": "> \n> It works very well. Everything is ok but I think the audio is a little glitched since some things are louder than they should be.\n> \n> _Submitted via XeniOS in-app reporter_",
+          "images": [],
+          "meta": {}
+        },
+        {
+          "id": "issue-881",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/881",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-09",
+          "createdAtMs": 1796774505000,
+          "issueNumber": 881,
+          "excerpt": "It works very well. Everything is ok but I think the audio is a little glitched since some things are louder than they should be.",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone 15 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 26.6.2",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        },
         {
           "id": "comment-5653444538",
           "type": "comment",
@@ -2250,58 +2284,6 @@
             "status": "ingame",
             "perf": "poor",
             "device": "iPhone 13 mini",
-            "platform": "iOS",
-            "osVersion": "iOS 26.3.1",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "buildStage": "stable",
-            "commitShort": "`056d2f64d`"
-          }
-        },
-        {
-          "id": "comment-4116927561",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/252#issuecomment-4116927561",
-          "author": "xenios-jp",
-          "createdAt": "2026-03-24",
-          "createdAtMs": 1774346854000,
-          "issueNumber": 252,
-          "excerpt": "Well, uh. Guessing this fork is still in Alpha, and I do not have an iPhone 14. So, I guess I’ll wait.",
-          "images": [],
-          "meta": {
-            "status": "nothing",
-            "perf": "n/a",
-            "device": "iPhone12,1",
-            "platform": "iOS",
-            "osVersion": "iOS 17.5.1",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "buildStage": "stable",
-            "commitShort": "`056d2f64d`"
-          }
-        },
-        {
-          "id": "comment-4060692488",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/252#issuecomment-4060692488",
-          "author": "xenios-jp",
-          "createdAt": "2026-03-14",
-          "createdAtMs": 1773500931000,
-          "issueNumber": 252,
-          "excerpt": "No audio or text.",
-          "images": [
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410912/1773500928011-1.jpg",
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410912/1773500928011-2.jpg",
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410912/1773500928011-3.jpg"
-          ],
-          "meta": {
-            "status": "playable",
-            "perf": "poor",
-            "device": "iPhone 17 Pro Max",
             "platform": "iOS",
             "osVersion": "iOS 26.3.1",
             "gpuBackend": "MSL",

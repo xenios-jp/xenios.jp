@@ -133199,58 +133199,40 @@
     "titleIds": [
       "45410912"
     ],
-    "status": "ingame",
+    "status": "playable",
     "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone18,5",
+      "device": "iPhone 15 Pro Max",
       "platform": "ios",
-      "osVersion": "26.3",
+      "osVersion": "26.6.2",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-09-13",
+    "updatedAt": "2026-12-09",
     "issueNumber": 101,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/101",
-    "notes": "No text and audio at all, but if you remember how to navigate to start a new game, in game performance is very good ( fps above 45",
+    "notes": "It works very well. Everything is ok but I think the audio is a little glitched since some things are louder than they should be.",
     "reports": [
       {
-        "device": "iPhone18,5",
+        "device": "iPhone 15 Pro Max",
         "platform": "ios",
-        "osVersion": "26.3",
+        "osVersion": "26.6.2",
         "arch": "arm64",
         "gpuBackend": "msl",
-        "status": "ingame",
+        "status": "playable",
         "perf": "great",
-        "date": "2026-09-13",
-        "notes": "No text and audio at all, but if you remember how to navigate to start a new game, in game performance is very good ( fps above 45",
+        "date": "2026-12-09",
+        "notes": "It works very well. Everything is ok but I think the audio is a little glitched since some things are louder than they should be.",
         "screenshots": [],
         "source": "app",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
-        }
-      },
-      {
-        "device": "iPhone 15",
-        "platform": "ios",
-        "osVersion": "26.5.2",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "nothing",
-        "perf": "n/a",
-        "date": "2026-08-05",
-        "notes": "Instantly crashes with “0x0000000” (idk a bunch of 0’s)",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       },
       {
@@ -133288,56 +133270,56 @@
     ],
     "summaries": {
       "all": {
-        "status": "ingame",
+        "status": "playable",
         "perf": "great",
-        "notes": "No text and audio at all, but if you remember how to navigate to start a new game, in game performance is very good ( fps above 45",
-        "updatedAt": "2026-09-13",
-        "reportCount": 3,
+        "notes": "It works very well. Everything is ok but I think the audio is a little glitched since some things are louder than they should be.",
+        "updatedAt": "2026-12-09",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone18,5",
+          "device": "iPhone 15 Pro Max",
           "platform": "ios",
-          "osVersion": "26.3",
+          "osVersion": "26.6.2",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
+          "status": "playable",
           "perf": "great",
-          "date": "2026-09-13",
-          "notes": "No text and audio at all, but if you remember how to navigate to start a new game, in game performance is very good ( fps above 45",
+          "date": "2026-12-09",
+          "notes": "It works very well. Everything is ok but I think the audio is a little glitched since some things are louder than they should be.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone18,5",
+          "device": "iPhone 15 Pro Max",
           "platform": "ios",
-          "osVersion": "26.3",
+          "osVersion": "26.6.2",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
+          "status": "playable",
           "perf": "great",
-          "date": "2026-09-13",
-          "notes": "No text and audio at all, but if you remember how to navigate to start a new game, in game performance is very good ( fps above 45",
+          "date": "2026-12-09",
+          "notes": "It works very well. Everything is ok but I think the audio is a little glitched since some things are louder than they should be.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone18,5",
+        "device": "iPhone 15 Pro Max",
         "platform": "ios",
-        "osVersion": "26.3",
+        "osVersion": "26.6.2",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
