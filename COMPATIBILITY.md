@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **450 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **451 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **263** · 🔵 In-Game: **67** · 🟡 Intro: **20** · 🟠 Loads: **48** · 🔴 Doesn't Boot: **52**
+> 🟢 Playable: **265** · 🔵 In-Game: **67** · 🟡 Intro: **20** · 🟠 Loads: **48** · 🔴 Doesn't Boot: **51**
 >
-> 📱 iOS: **416** · 🖥️ macOS: **55**
+> 📱 iOS: **417** · 🖥️ macOS: **55**
 
 ## Legend
 
@@ -139,6 +139,7 @@
 | 🟢 | Hdd_compat_partition_fixer_v1 Folder Folder Folder | `FFFF011D` | 📱 iOS | Playable | 🚀 Great | iPhone 15 Pro Max | 2026-12-09 |
 | 🟢 | Hitman: Absolution | `53510804` | 📱 iOS | Playable | 🚀 Great | iPad Pro 12.9-inch (M2) | 2026-03-18 |
 | 🟢 | Injustice: Gods Among Us | `57520829` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-08-11 |
+| 🟢 | Jet Set Radio XBLA | `58411247` | 📱 iOS | Playable | 🚀 Great | iPhone 13 | 2026-12-09 |
 | 🟢 | Just Cause 2 | `534307E7` | 📱 iOS | Playable | 🐢 Poor | iPhone 17 Pro | 2026-03-09 |
 | 🟢 | L.A. Noire | `5454086C` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-27 |
 | 🟢 | Left 4 Dead 2 | `454108D4` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-10-25 |
@@ -256,6 +257,7 @@
 | 🟢 | The Outfit | `545107D2` | 📱 iOS | Playable | 🐢 Poor | iPhone 15 Pro Max | 2026-03-13 |
 | 🟢 | The Simpsons Game | `45410809` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-11-09 |
 | 🟢 | The Sims 3 | `454108E2` | 📱 iOS | Playable | 👌 OK | iPhone 15 Pro Max | 2026-11-07 |
+| 🟢 | The Walking Dead | `443607D2` | 📱 iOS | Playable | 🚀 Great | iPhone 13 | 2026-12-09 |
 | 🟢 | TimeShift | `565507DA` | 📱 iOS | Playable | 👌 OK | iPhone 16 Pro | 2026-03-13 |
 | 🟢 | TMNT | `555307F8` | 📱 iOS | Playable | 👌 OK | iPhone 13 Pro | 2026-04-10 |
 | 🟢 | Tom Clancy's Ghost Recon: Future Soldier | `55530833` | 📱 iOS | Playable | 🚀 Great | iPhone 13 Pro Max | 2026-11-14 |
@@ -436,7 +438,6 @@
 | 🔴 | GRID 2 | `434D0844` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16e | 2026-06-09 |
 | 🔴 | Harry Potter and the Deathly Hallows: Part 1 | `454108F9` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16 | 2026-04-16 |
 | 🔴 | Harry Potter and the Half-Blood Prince | `454107FA` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16 | 2026-04-16 |
-| 🔴 | Jet Set Radio XBLA | `58411247` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 15 Pro | 2026-08-09 |
 | 🔴 | Joy Ride Turbo | `5841125E` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16 | 2026-07-15 |
 | 🔴 | Kane & Lynch 2: Dog Days | `534307F8` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 13 Pro Max | 2026-08-04 |
 | 🔴 | Lego Batman | `575207D7` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone Air | 2026-09-14 |
