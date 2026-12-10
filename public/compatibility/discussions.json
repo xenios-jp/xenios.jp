@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T02:46:26.866Z",
+  "generatedAt": "2026-12-10T18:51:48.653Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -4870,6 +4870,78 @@
         }
       ]
     },
+    "425307E6": {
+      "titleId": "425307E6",
+      "issueNumber": 886,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/886",
+      "updatedAt": "2026-12-10",
+      "entries": [
+        {
+          "id": "issue-886",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/886",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-10",
+          "createdAtMs": 1796886366000,
+          "issueNumber": 886,
+          "excerpt": "Frequently crashes on iphone 13",
+          "images": [],
+          "meta": {
+            "status": "ingame",
+            "perf": "poor",
+            "device": "iPhone 13",
+            "platform": "iOS",
+            "osVersion": "iOS 27.0.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        },
+        {
+          "id": "comment-5259646675",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/265#issuecomment-5259646675",
+          "author": "udance4ever",
+          "createdAt": "2026-08-11",
+          "createdAtMs": 1786487700000,
+          "issueNumber": 265,
+          "excerpt": "Preview 2.0.1-9849 has severe rendering issues (2020 M1 MacBookPro)\n\n# intro\n<img width=\"1920\" height=\"1080\" alt=\"Image\" src=\" />\n\n# in-game\n<img width=\"1920\" height=\"1080\" alt=\"Image\" src=\" />",
+          "images": [],
+          "meta": {}
+        },
+        {
+          "id": "issue-265",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/265",
+          "author": "xenios-jp",
+          "createdAt": "2026-03-14",
+          "createdAtMs": 1773520865000,
+          "issueNumber": 265,
+          "excerpt": "no sound\nunplayable",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/425307E6/1773520858304-1.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/425307E6/1773520858304-2.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/425307E6/1773520858304-3.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/425307E6/1773520858304-4.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/425307E6/1773520858304-5.jpg"
+          ],
+          "meta": {
+            "status": "loads",
+            "perf": "poor",
+            "device": "iPhone 17 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 26.3.1",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "1.0.1",
+            "buildNumber": "9288",
+            "buildStage": "stable",
+            "commitShort": "`056d2f64d`"
+          }
+        }
+      ]
+    },
     "443607D2": {
       "titleId": "443607D2",
       "issueNumber": 884,
@@ -7760,6 +7832,30 @@
       "updatedAt": "2026-12-10",
       "entries": [
         {
+          "id": "comment-7596741326",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/818#issuecomment-7596741326",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-10",
+          "createdAtMs": 1796928426000,
+          "issueNumber": 818,
+          "excerpt": "Smooth in ip 18 pro max",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1796928418162-1.jpg"
+          ],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone19,7",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        },
+        {
           "id": "comment-7570543470",
           "type": "comment",
           "url": "https://github.com/xenios-jp/game-compatibility/issues/818#issuecomment-7570543470",
@@ -7819,18 +7915,6 @@
           "images": [
             "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1796582200860-1.jpg"
           ],
-          "meta": {}
-        },
-        {
-          "id": "comment-7525896399",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/818#issuecomment-7525896399",
-          "author": "supardididi549-droid",
-          "createdAt": "2026-12-08",
-          "createdAtMs": 1796752323000,
-          "issueNumber": 818,
-          "excerpt": "remi",
-          "images": [],
           "meta": {}
         }
       ]
@@ -20705,56 +20789,6 @@
           "excerpt": "Black screen of death",
           "images": [],
           "meta": {}
-        }
-      ]
-    },
-    "425307E6": {
-      "titleId": "425307E6",
-      "issueNumber": 265,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/265",
-      "updatedAt": "2026-08-11",
-      "entries": [
-        {
-          "id": "comment-5259646675",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/265#issuecomment-5259646675",
-          "author": "udance4ever",
-          "createdAt": "2026-08-11",
-          "createdAtMs": 1786487700000,
-          "issueNumber": 265,
-          "excerpt": "Preview 2.0.1-9849 has severe rendering issues (2020 M1 MacBookPro)\n\n# intro\n<img width=\"1920\" height=\"1080\" alt=\"Image\" src=\" />\n\n# in-game\n<img width=\"1920\" height=\"1080\" alt=\"Image\" src=\" />",
-          "images": [],
-          "meta": {}
-        },
-        {
-          "id": "issue-265",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/265",
-          "author": "xenios-jp",
-          "createdAt": "2026-03-14",
-          "createdAtMs": 1773520865000,
-          "issueNumber": 265,
-          "excerpt": "no sound\nunplayable",
-          "images": [
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/425307E6/1773520858304-1.jpg",
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/425307E6/1773520858304-2.jpg",
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/425307E6/1773520858304-3.jpg",
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/425307E6/1773520858304-4.jpg",
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/425307E6/1773520858304-5.jpg"
-          ],
-          "meta": {
-            "status": "loads",
-            "perf": "poor",
-            "device": "iPhone 17 Pro Max",
-            "platform": "iOS",
-            "osVersion": "iOS 26.3.1",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "buildStage": "stable",
-            "commitShort": "`056d2f64d`"
-          }
         }
       ]
     },

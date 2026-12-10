@@ -77983,17 +77983,35 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17 Pro Max",
+      "device": "iPhone19,7",
       "platform": "ios",
-      "osVersion": "27.2.1",
+      "osVersion": "27.2",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-10",
     "issueNumber": 62,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/62",
-    "notes": "Now and then a small graphic glitch. Mostly in sky. Runs smooth",
+    "notes": "Smooth in ip 18 pro max",
     "reports": [
+      {
+        "device": "iPhone19,7",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-10",
+        "notes": "Smooth in ip 18 pro max",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 16 Pro Max",
         "platform": "ios",
@@ -78126,6 +78144,7 @@
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1796928418162-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1796582200860-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1796371002170-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1796371002170-2.jpg",
@@ -78144,26 +78163,25 @@
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774665519540-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774665519540-2.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774665519540-3.jpg",
-      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774665519540-4.jpg",
-      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774090937401-1.jpg"
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774665519540-4.jpg"
     ],
     "summaries": {
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Now and then a small graphic glitch. Mostly in sky. Runs smooth",
-        "updatedAt": "2026-12-06",
-        "reportCount": 7,
+        "notes": "Smooth in ip 18 pro max",
+        "updatedAt": "2026-12-10",
+        "reportCount": 8,
         "latestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone19,7",
           "platform": "ios",
-          "osVersion": "27.0",
+          "osVersion": "27.2",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "loads",
-          "perf": "ok",
-          "date": "2026-12-06",
-          "notes": "It take forever to load",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-10",
+          "notes": "Smooth in ip 18 pro max",
           "screenshots": [],
           "source": "app",
           "build": {
@@ -78173,32 +78191,32 @@
           }
         },
         "bestReport": {
-          "device": "iPhone 17 Pro Max",
+          "device": "iPhone19,7",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.2",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-11-18",
-          "notes": "Now and then a small graphic glitch. Mostly in sky. Runs smooth",
+          "date": "2026-12-10",
+          "notes": "Smooth in ip 18 pro max",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 17 Pro Max",
+        "device": "iPhone19,7",
         "platform": "ios",
-        "osVersion": "27.2.1",
+        "osVersion": "27.2",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.3",
-          "buildNumber": "11940",
-          "commitShort": "77cc1358b"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
@@ -173356,8 +173374,8 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-10",
-    "issueNumber": 265,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/265",
+    "issueNumber": 886,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/886",
     "notes": "Frequently crashes on iphone 13",
     "reports": [
       {
@@ -173377,24 +173395,6 @@
           "buildNumber": "12326",
           "commitShort": "0761cac73"
         }
-      },
-      {
-        "device": "iPhone 17 Pro Max",
-        "platform": "ios",
-        "osVersion": "26.3.1",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "loads",
-        "perf": "poor",
-        "date": "2026-03-14",
-        "notes": "no sound\nunplayable",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
-        }
       }
     ],
     "screenshots": [
@@ -173410,7 +173410,7 @@
         "perf": "poor",
         "notes": "Frequently crashes on iphone 13",
         "updatedAt": "2026-12-10",
-        "reportCount": 2,
+        "reportCount": 1,
         "latestReport": {
           "device": "iPhone 13",
           "platform": "ios",
