@@ -2,7 +2,7 @@
 
 > **451 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **265** · 🔵 In-Game: **67** · 🟡 Intro: **20** · 🟠 Loads: **48** · 🔴 Doesn't Boot: **51**
+> 🟢 Playable: **265** · 🔵 In-Game: **68** · 🟡 Intro: **20** · 🟠 Loads: **47** · 🔴 Doesn't Boot: **51**
 >
 > 📱 iOS: **417** · 🖥️ macOS: **55**
 
@@ -346,6 +346,7 @@
 | 🔵 | Skate 3 | `454108E6` | 📱 iOS | In-Game | 👌 OK | iPhone 13 | 2026-12-05 |
 | 🔵 | skate. | `45410813` | 📱 iOS | In-Game | 🐢 Poor | iPad Pro (M2) | 2026-03-03 |
 | 🔵 | Stranglehold | `4D5707D2` | 🖥️ macOS | In-Game | 🚀 Great | MacBook Pro (M1) | 2026-04-12 |
+| 🔵 | The Elder Scrolls V: Skyrim | `425307E6` | 📱 iOS | In-Game | 🐢 Poor | iPhone 13 | 2026-12-10 |
 | 🔵 | Tom Clancy's Rainbow Six Vegas 2 | `55530807` | 📱 iOS | In-Game | 🐢 Poor | iPhone 17 Pro Max | 2026-11-06 |
 | 🔵 | Tomb Raider Underworld | `534307EC` | 📱 iOS | In-Game | 🐢 Poor | iPad16,8 | 2026-07-16 |
 | 🔵 | UFC Undisputed 2010 | `54510851` | 📱 iOS | In-Game | 🐢 Poor | iPhone 16 | 2026-06-05 |
@@ -414,7 +415,6 @@
 | 🟠 | Teenage Mutant Ninja Turtles: Mutants in Manhattan | `4156091E` | 📱 iOS | Loads | 🐢 Poor | iPhone 17 | 2026-07-22 |
 | 🟠 | The Amazing Spider-Man | `415608B5` | 📱 iOS | Loads | 🐢 Poor | iPad Pro 11-inch (M4) | 2026-06-09 |
 | 🟠 | The Darkness | `545407EE` | 📱 iOS | Loads | 👌 OK | iPhone 17 Pro Max | 2026-03-16 |
-| 🟠 | The Elder Scrolls V: Skyrim | `425307E6` | 📱 iOS | Loads | 🐢 Poor | iPhone 17 Pro Max | 2026-03-14 |
 | 🟠 | The Evil Within | `425307F4` | 📱 iOS | Loads | 🐢 Poor | iPhone 16 Pro Max | 2026-11-06 |
 | 🟠 | Transformers: Devastation | `41560923` | 📱 iOS | Loads | 🐢 Poor | iPhone 17 Pro Max | 2026-06-25 |
 | 🟠 | Tron: Evolution | `425607ED` | 📱 iOS | Loads | 👌 OK | iPhone 15 Pro Max | 2026-03-09 |

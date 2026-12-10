@@ -173342,24 +173342,42 @@
       "425307E6",
       "425307F2"
     ],
-    "status": "loads",
+    "status": "ingame",
     "perf": "poor",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17 Pro Max",
+      "device": "iPhone 13",
       "platform": "ios",
-      "osVersion": "26.3.1",
+      "osVersion": "27.0.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-03-14",
+    "updatedAt": "2026-12-10",
     "issueNumber": 265,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/265",
-    "notes": "no sound\nunplayable",
+    "notes": "Frequently crashes on iphone 13",
     "reports": [
+      {
+        "device": "iPhone 13",
+        "platform": "ios",
+        "osVersion": "27.0.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "poor",
+        "date": "2026-12-10",
+        "notes": "Frequently crashes on iphone 13",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 17 Pro Max",
         "platform": "ios",
@@ -173388,56 +173406,56 @@
     ],
     "summaries": {
       "all": {
-        "status": "loads",
+        "status": "ingame",
         "perf": "poor",
-        "notes": "no sound\nunplayable",
-        "updatedAt": "2026-03-14",
-        "reportCount": 1,
+        "notes": "Frequently crashes on iphone 13",
+        "updatedAt": "2026-12-10",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 17 Pro Max",
+          "device": "iPhone 13",
           "platform": "ios",
-          "osVersion": "26.3.1",
+          "osVersion": "27.0.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "loads",
+          "status": "ingame",
           "perf": "poor",
-          "date": "2026-03-14",
-          "notes": "no sound\nunplayable",
+          "date": "2026-12-10",
+          "notes": "Frequently crashes on iphone 13",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 17 Pro Max",
+          "device": "iPhone 13",
           "platform": "ios",
-          "osVersion": "26.3.1",
+          "osVersion": "27.0.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "loads",
+          "status": "ingame",
           "perf": "poor",
-          "date": "2026-03-14",
-          "notes": "no sound\nunplayable",
+          "date": "2026-12-10",
+          "notes": "Frequently crashes on iphone 13",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 17 Pro Max",
+        "device": "iPhone 13",
         "platform": "ios",
-        "osVersion": "26.3.1",
+        "osVersion": "27.0.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
