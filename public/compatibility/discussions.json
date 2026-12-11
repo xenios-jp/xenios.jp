@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:33:29.128Z",
+  "generatedAt": "2026-12-11T16:44:13.845Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -2334,8 +2334,30 @@
       "titleId": "45410915",
       "issueNumber": 793,
       "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/793",
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-11",
       "entries": [
+        {
+          "id": "comment-7627506019",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/793#issuecomment-7627506019",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-11",
+          "createdAtMs": 1797007210000,
+          "issueNumber": 793,
+          "excerpt": "Perfect and it’s good",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone18,5",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        },
         {
           "id": "issue-793",
           "type": "issue",
@@ -4867,6 +4889,63 @@
           "excerpt": "Boot it 5-7 times so it stops crashing/plays audio. Audio is inconsistent throughout.",
           "images": [],
           "meta": {}
+        }
+      ]
+    },
+    "4541080F": {
+      "titleId": "4541080F",
+      "issueNumber": 887,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/887",
+      "updatedAt": "2026-12-11",
+      "entries": [
+        {
+          "id": "issue-887",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/887",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-11",
+          "createdAtMs": 1796964733000,
+          "issueNumber": 887,
+          "excerpt": "Loaded into and played Half Life 2 without issues, running smoothly, only a frame skip every once in a while if device is hot",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone 16 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 27.3",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        },
+        {
+          "id": "issue-600",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/600",
+          "author": "xenios-jp",
+          "createdAt": "2026-07-16",
+          "createdAtMs": 1784220333000,
+          "issueNumber": 600,
+          "excerpt": "The game loads, but you can’t start the games",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4541080F/1784220325556-1.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4541080F/1784220325556-2.jpg"
+          ],
+          "meta": {
+            "status": "intro",
+            "perf": "poor",
+            "device": "iPad16,8",
+            "platform": "iOS",
+            "osVersion": "iOS 26.5.2",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "2.0.1",
+            "buildNumber": "9730",
+            "buildStage": "stable",
+            "commitShort": "`57c3ca140`"
+          }
         }
       ]
     },
@@ -14832,41 +14911,6 @@
             "buildNumber": "9296",
             "buildStage": "stable",
             "commitShort": "`ab2ca341a`"
-          }
-        }
-      ]
-    },
-    "4541080F": {
-      "titleId": "4541080F",
-      "issueNumber": 600,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/600",
-      "updatedAt": "2026-07-16",
-      "entries": [
-        {
-          "id": "issue-600",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/600",
-          "author": "xenios-jp",
-          "createdAt": "2026-07-16",
-          "createdAtMs": 1784220333000,
-          "issueNumber": 600,
-          "excerpt": "The game loads, but you can’t start the games",
-          "images": [
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4541080F/1784220325556-1.jpg",
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4541080F/1784220325556-2.jpg"
-          ],
-          "meta": {
-            "status": "intro",
-            "perf": "poor",
-            "device": "iPad16,8",
-            "platform": "iOS",
-            "osVersion": "iOS 26.5.2",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "buildStage": "stable",
-            "commitShort": "`57c3ca140`"
           }
         }
       ]
