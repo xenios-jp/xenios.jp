@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T10:34:38.965Z",
+  "generatedAt": "2026-12-12T19:08:56.956Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -6148,8 +6148,30 @@
       "titleId": "4D530AA4",
       "issueNumber": 862,
       "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/862",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-12",
       "entries": [
+        {
+          "id": "comment-7657963939",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/862#issuecomment-7657963939",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-12",
+          "createdAtMs": 1797102220000,
+          "issueNumber": 862,
+          "excerpt": "Good",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone 14",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        },
         {
           "id": "issue-862",
           "type": "issue",
@@ -6273,18 +6295,6 @@
             "buildStage": "stable",
             "commitShort": "`056d2f64d`"
           }
-        },
-        {
-          "id": "issue-95",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/95",
-          "author": "QualityControled",
-          "createdAt": "2026-03-08",
-          "createdAtMs": 1773005611000,
-          "issueNumber": 95,
-          "excerpt": "Game boots on first try. Menu's work as intended, pre-rendered scenes behind the menus have graphical issues. \nUpon prompting the game to load into first area, the game will load indefinitely.",
-          "images": [],
-          "meta": {}
         }
       ]
     },

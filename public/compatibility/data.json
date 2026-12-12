@@ -70993,17 +70993,35 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPad Pro 11-inch (M4)",
+      "device": "iPhone 14",
       "platform": "ios",
-      "osVersion": "27.0",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-12",
     "issueNumber": 95,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/95",
-    "notes": "Runs smoothly with FPS mostly locked at a stable 30. Only minor rendering glitches with vehicle shadows, otherwise completely playable.",
+    "notes": "Good",
     "reports": [
+      {
+        "device": "iPhone 14",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-12",
+        "notes": "Good",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPad Pro 11-inch (M4)",
         "platform": "ios",
@@ -71053,19 +71071,19 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Runs smoothly with FPS mostly locked at a stable 30. Only minor rendering glitches with vehicle shadows, otherwise completely playable.",
-        "updatedAt": "2026-12-01",
-        "reportCount": 2,
+        "notes": "Good",
+        "updatedAt": "2026-12-12",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPad Pro 11-inch (M4)",
+          "device": "iPhone 14",
           "platform": "ios",
-          "osVersion": "27.0",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-01",
-          "notes": "Runs smoothly with FPS mostly locked at a stable 30. Only minor rendering glitches with vehicle shadows, otherwise completely playable.",
+          "date": "2026-12-12",
+          "notes": "Good",
           "screenshots": [],
           "source": "app",
           "build": {
@@ -71075,15 +71093,15 @@
           }
         },
         "bestReport": {
-          "device": "iPad Pro 11-inch (M4)",
+          "device": "iPhone 14",
           "platform": "ios",
-          "osVersion": "27.0",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-01",
-          "notes": "Runs smoothly with FPS mostly locked at a stable 30. Only minor rendering glitches with vehicle shadows, otherwise completely playable.",
+          "date": "2026-12-12",
+          "notes": "Good",
           "screenshots": [],
           "source": "app",
           "build": {
@@ -71092,9 +71110,9 @@
             "commitShort": "0761cac73"
           }
         },
-        "device": "iPad Pro 11-inch (M4)",
+        "device": "iPhone 14",
         "platform": "ios",
-        "osVersion": "27.0",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
