@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:44:13.845Z",
+  "generatedAt": "2026-12-12T04:42:36.714Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -4889,6 +4889,56 @@
           "excerpt": "Boot it 5-7 times so it stops crashing/plays audio. Audio is inconsistent throughout.",
           "images": [],
           "meta": {}
+        }
+      ]
+    },
+    "58411498": {
+      "titleId": "58411498",
+      "issueNumber": 889,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/889",
+      "updatedAt": "2026-12-12",
+      "entries": [
+        {
+          "id": "issue-889",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/889",
+          "author": "supermariofan3720",
+          "createdAt": "2026-12-12",
+          "createdAtMs": 1797050356000,
+          "issueNumber": 889,
+          "excerpt": "Slight frame drops when explosions or other intense things happen",
+          "images": [],
+          "meta": {}
+        }
+      ]
+    },
+    "4D5707D4": {
+      "titleId": "4D5707D4",
+      "issueNumber": 888,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/888",
+      "updatedAt": "2026-12-12",
+      "entries": [
+        {
+          "id": "issue-888",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/888",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-12",
+          "createdAtMs": 1797036547000,
+          "issueNumber": 888,
+          "excerpt": "Movement is slow but everything else runs ok not playable though",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "poor",
+            "device": "iPhone 16e",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
         }
       ]
     },
