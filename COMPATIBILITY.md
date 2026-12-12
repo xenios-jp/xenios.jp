@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **453 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **454 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **268** · 🔵 In-Game: **68** · 🟡 Intro: **19** · 🟠 Loads: **47** · 🔴 Doesn't Boot: **51**
+> 🟢 Playable: **269** · 🔵 In-Game: **68** · 🟡 Intro: **19** · 🟠 Loads: **47** · 🔴 Doesn't Boot: **51**
 >
-> 📱 iOS: **419** · 🖥️ macOS: **55**
+> 📱 iOS: **420** · 🖥️ macOS: **55**
 
 ## Legend
 
@@ -65,6 +65,7 @@
 | 🟢 | Call of Duty: Black Ops III | `4156091D` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-19 |
 | 🟢 | Call Of Duty: Modern Warfare 3 | `415608CB` | 📱 iOS | Playable | 👌 OK | iPhone 16 | 2026-07-07 |
 | 🟢 | Castle Crashers | `584108B7` | 📱 iOS | Playable | 🚀 Great | iPhone 16 | 2026-07-15 |
+| 🟢 | Catherine | `415407D7` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-12-12 |
 | 🟢 | Civilization Revolution | `545407E5` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro | 2026-03-14 |
 | 🟢 | Condemned: Criminal Origins | `534507D2` | 📱 iOS | Playable | 👌 OK | iPhone 17 | 2026-04-22 |
 | 🟢 | Contra | `58410818` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-06-07 |

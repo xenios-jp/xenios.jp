@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T04:42:36.714Z",
+  "generatedAt": "2026-12-12T10:34:38.965Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -4894,21 +4894,65 @@
     },
     "58411498": {
       "titleId": "58411498",
-      "issueNumber": 889,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/889",
+      "issueNumber": 890,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/890",
       "updatedAt": "2026-12-12",
       "entries": [
         {
-          "id": "issue-889",
+          "id": "issue-890",
           "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/889",
-          "author": "supermariofan3720",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/890",
+          "author": "xenios-jp",
           "createdAt": "2026-12-12",
-          "createdAtMs": 1797050356000,
-          "issueNumber": 889,
-          "excerpt": "Slight frame drops when explosions or other intense things happen",
+          "createdAtMs": 1797050709000,
+          "issueNumber": 890,
+          "excerpt": "Frame drops occur when explosions or other intense things happen",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/58411498/1797050701184-1.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/58411498/1797050701184-2.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/58411498/1797050701184-3.jpg"
+          ],
+          "meta": {
+            "status": "playable",
+            "perf": "ok",
+            "device": "iPad Mini (A17 Pro)",
+            "platform": "iOS",
+            "osVersion": "iOS 26.6.2",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        }
+      ]
+    },
+    "415407D5": {
+      "titleId": "415407D5",
+      "issueNumber": 891,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/891",
+      "updatedAt": "2026-12-12",
+      "entries": [
+        {
+          "id": "issue-891",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/891",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-12",
+          "createdAtMs": 1797058374000,
+          "issueNumber": 891,
+          "excerpt": "Appears to be running flawlessly from what I’ve come across, though I have to admit, I didn’t get very far into the game primarily due to its language barrier.\n\nThe game’s title in English is called ‘Catherine’ by ATLUS just in case you were wondering.",
           "images": [],
-          "meta": {}
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone 16 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
         }
       ]
     },
@@ -7946,8 +7990,20 @@
       "titleId": "545408A7",
       "issueNumber": 818,
       "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/818",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-12",
       "entries": [
+        {
+          "id": "comment-7649976729",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/818#issuecomment-7649976729",
+          "author": "t15303545-coder",
+          "createdAt": "2026-12-12",
+          "createdAtMs": 1797071444000,
+          "issueNumber": 818,
+          "excerpt": "Am",
+          "images": [],
+          "meta": {}
+        },
         {
           "id": "comment-7596741326",
           "type": "comment",
@@ -8018,20 +8074,6 @@
           "issueNumber": 818,
           "excerpt": "XeniOS Recovery Code.txt",
           "images": [],
-          "meta": {}
-        },
-        {
-          "id": "comment-7544573238",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/818#issuecomment-7544573238",
-          "author": "g9y7c874ty-svg",
-          "createdAt": "2026-12-09",
-          "createdAtMs": 1796803518000,
-          "issueNumber": 818,
-          "excerpt": "> \n> It take forever to load\n> \n> ### Screenshot\n> \n> \n> \n> _Submitted via XeniOS in-app reporter_\n\nxenia.previous.session.txt\n\n<img width=\"1280\" height=\"715\" alt=\"1794159177718-1\" src=\" />",
-          "images": [
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1796582200860-1.jpg"
-          ],
           "meta": {}
         }
       ]

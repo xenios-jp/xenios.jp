@@ -37712,24 +37712,97 @@
       "415407D5",
       "453987D0"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 16 Pro Max",
+      "platform": "ios",
+      "osVersion": "27.2",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-12",
+    "issueNumber": 891,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/891",
+    "notes": "Appears to be running flawlessly from what I’ve come across, though I have to admit, I didn’t get very far into the game primarily due to its language barrier.\n\nThe game’s title in English is called ‘Catherine’ by ATLUS just in case you were wondering.",
+    "reports": [
+      {
+        "device": "iPhone 16 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-12",
+        "notes": "Appears to be running flawlessly from what I’ve come across, though I have to admit, I didn’t get very far into the game primarily due to its language barrier.\n\nThe game’s title in English is called ‘Catherine’ by ATLUS just in case you were wondering.",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "Appears to be running flawlessly from what I’ve come across, though I have to admit, I didn’t get very far into the game primarily due to its language barrier.\n\nThe game’s title in English is called ‘Catherine’ by ATLUS just in case you were wondering.",
+        "updatedAt": "2026-12-12",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 16 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-12",
+          "notes": "Appears to be running flawlessly from what I’ve come across, though I have to admit, I didn’t get very far into the game primarily due to its language barrier.\n\nThe game’s title in English is called ‘Catherine’ by ATLUS just in case you were wondering.",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 16 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-12",
+          "notes": "Appears to be running flawlessly from what I’ve come across, though I have to admit, I didn’t get very far into the game primarily due to its language barrier.\n\nThe game’s title in English is called ‘Catherine’ by ATLUS just in case you were wondering.",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "device": "iPhone 16 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
       }
     }
   },
@@ -76932,9 +77005,9 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-12",
-    "issueNumber": 889,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/889",
-    "notes": "Slight frame drops when explosions or other intense things happen",
+    "issueNumber": 890,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/890",
+    "notes": "Frame drops occur when explosions or other intense things happen",
     "reports": [
       {
         "device": "iPad Mini (A17 Pro)",
@@ -76945,21 +77018,26 @@
         "status": "playable",
         "perf": "ok",
         "date": "2026-12-12",
-        "notes": "Slight frame drops when explosions or other intense things happen",
+        "notes": "Frame drops occur when explosions or other intense things happen",
         "screenshots": [],
-        "source": "github",
+        "source": "app",
         "build": {
           "appVersion": "2.3.5",
-          "buildNumber": "12326"
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/58411498/1797050701184-1.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/58411498/1797050701184-2.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/58411498/1797050701184-3.jpg"
+    ],
     "summaries": {
       "all": {
         "status": "playable",
         "perf": "ok",
-        "notes": "Slight frame drops when explosions or other intense things happen",
+        "notes": "Frame drops occur when explosions or other intense things happen",
         "updatedAt": "2026-12-12",
         "reportCount": 1,
         "latestReport": {
@@ -76971,12 +77049,13 @@
           "status": "playable",
           "perf": "ok",
           "date": "2026-12-12",
-          "notes": "Slight frame drops when explosions or other intense things happen",
+          "notes": "Frame drops occur when explosions or other intense things happen",
           "screenshots": [],
-          "source": "github",
+          "source": "app",
           "build": {
             "appVersion": "2.3.5",
-            "buildNumber": "12326"
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
@@ -76988,12 +77067,13 @@
           "status": "playable",
           "perf": "ok",
           "date": "2026-12-12",
-          "notes": "Slight frame drops when explosions or other intense things happen",
+          "notes": "Frame drops occur when explosions or other intense things happen",
           "screenshots": [],
-          "source": "github",
+          "source": "app",
           "build": {
             "appVersion": "2.3.5",
-            "buildNumber": "12326"
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "device": "iPad Mini (A17 Pro)",
@@ -77003,7 +77083,8 @@
         "gpuBackend": "msl",
         "build": {
           "appVersion": "2.3.5",
-          "buildNumber": "12326"
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
