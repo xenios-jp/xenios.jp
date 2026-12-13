@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **454 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **455 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **269** · 🔵 In-Game: **68** · 🟡 Intro: **19** · 🟠 Loads: **47** · 🔴 Doesn't Boot: **51**
+> 🟢 Playable: **270** · 🔵 In-Game: **68** · 🟡 Intro: **19** · 🟠 Loads: **47** · 🔴 Doesn't Boot: **51**
 >
-> 📱 iOS: **420** · 🖥️ macOS: **55**
+> 📱 iOS: **421** · 🖥️ macOS: **55**
 
 ## Legend
 
@@ -271,6 +271,7 @@
 | 🟢 | Tom Clancy's Splinter Cell: Double Agent | `555307D7` | 📱 iOS | Playable | 🚀 Great | iPhone 13 Pro Max | 2026-11-14 |
 | 🟢 | Tomb Raider | `53510802` | 📱 iOS | Playable | 👌 OK | iPad (A16) | 2026-11-07 |
 | 🟢 | Tony Hawk's American Wasteland | `415607D4` | 📱 iOS | Playable | 🐢 Poor | iPad Pro 13-inch (M4) | 2026-05-21 |
+| 🟢 | Tony Hawk's Proving Ground | `415607F0` | 📱 iOS | Playable | 👌 OK | iPhone 15 | 2026-12-13 |
 | 🟢 | Top Spin 3 | `545407FF` | 📱 iOS | Playable | 👌 OK | iPad Pro 12.9-inch (M2) | 2026-06-24 |
 | 🟢 | Top Spin 4 | `54540859` | 📱 iOS | Playable | 🚀 Great | iPhone 15 Plus | 2026-11-24 |
 | 🟢 | Toy Story 3 | `425607E5` | 📱 iOS | Playable | 👌 OK | iPhone 15 Pro | 2026-03-08 |
