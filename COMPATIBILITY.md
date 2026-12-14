@@ -2,7 +2,7 @@
 
 > **455 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **270** · 🔵 In-Game: **68** · 🟡 Intro: **19** · 🟠 Loads: **47** · 🔴 Doesn't Boot: **51**
+> 🟢 Playable: **272** · 🔵 In-Game: **67** · 🟡 Intro: **19** · 🟠 Loads: **46** · 🔴 Doesn't Boot: **51**
 >
 > 📱 iOS: **421** · 🖥️ macOS: **55**
 
@@ -239,6 +239,7 @@
 | 🟢 | Sonic The Hedgehog 3 | `584109A3` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-06-07 |
 | 🟢 | Sonic the Hedgehog 4: Episode II | `584111F2` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-05-15 |
 | 🟢 | Sonic Unleashed | `53450812` | 📱 iOS | Playable | 👌 OK | iPad 9 | 2026-04-30 |
+| 🟢 | Spider-Man: Shattered Dimensions | `41560881` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro | 2026-12-13 |
 | 🟢 | Spider-Man: Web of Shadows | `41560815` | 📱 iOS | Playable | 👌 OK | iPhone 16 Pro | 2026-11-08 |
 | 🟢 | SpongeBob HeroPants | `41560919` | 📱 iOS | Playable | 👌 OK | iPad Mini (A17 Pro) | 2026-03-08 |
 | 🟢 | SpongeBob: Truth-Sq. | `54510850` | 📱 iOS | Playable | 🚀 Great | iPad Mini (A17 Pro) | 2026-06-27 |
@@ -281,6 +282,7 @@
 | 🟢 | Ultimate Marvel vs. Capcom 3 | `43430821` | 📱 iOS | Playable | 🐢 Poor | iPhone 17 Pro Max | 2026-06-24 |
 | 🟢 | Ultra Street Fighter IV | `434307FC` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-12-06 |
 | 🟢 | Virtua Fighter 5: Final Showdown | `534507EE` | 📱 iOS | Playable | 👌 OK | iPhone 17 Pro Max | 2026-03-03 |
+| 🟢 | Watch Dogs | `555308B7` | 📱 iOS | Playable | 👌 OK | iPhone 16 Pro Max | 2026-12-14 |
 | 🟢 | WRC 5: FIA WORLD RALLY CHAMPIONSHIP | `573607E2` | 📱 iOS | Playable | 🐢 Poor | iPhone 17 Pro Max | 2026-03-17 |
 | 🟢 | WWE 2k14 | `545408B2` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Plus | 2026-11-30 |
 | 🟢 | WWE All Stars | `54510866` | 📱 iOS | Playable | 🚀 Great | iPad Pro 11-inch (M2) | 2026-11-08 |
@@ -356,7 +358,6 @@
 | 🔵 | Tomb Raider Underworld | `534307EC` | 📱 iOS | In-Game | 🐢 Poor | iPad16,8 | 2026-07-16 |
 | 🔵 | UFC Undisputed 2010 | `54510851` | 📱 iOS | In-Game | 🐢 Poor | iPhone 16 | 2026-06-05 |
 | 🔵 | Virtua Tennis 3 | `534507E1` | 📱 iOS | In-Game | 🚀 Great | iPhone 17 Pro Max | 2026-06-18 |
-| 🔵 | Watch Dogs | `555308B7` | 📱 iOS | In-Game | 👌 OK | iPad (A16) | 2026-11-28 |
 | 🔵 | WWE SmackDown! Vs Raw 2007 | `545107E0` | 📱 iOS | In-Game | 👌 OK | iPhone 17 | 2026-05-26 |
 | 🟡 | A World of Keflings | `584109DB` | 📱 iOS | Intro | 👌 OK | iPhone 14 Pro | 2026-09-10 |
 | 🟡 | Armored Core: For Answer | `465307DA` | 📱 iOS | Intro | 🐢 Poor | iPhone 16 Pro Max | 2026-10-30 |
@@ -415,7 +416,6 @@
 | 🟠 | Saw | `4B4E0802` | 📱 iOS | Loads | 👌 OK | iPhone 16 Pro | 2026-03-21 |
 | 🟠 | Sonic & All-Stars Racing Transformed | `5345085D` | 📱 iOS | Loads | 🐢 Poor | iPhone 17 Pro Max | 2026-03-24 |
 | 🟠 | Spider Man: Edge Of Time | `415608B2` | 📱 iOS | Loads | 🐢 Poor | iPhone 15 Pro Max | 2026-03-09 |
-| 🟠 | Spider-Man: Shattered Dimensions | `41560881` | 📱 iOS | Loads | 🐢 Poor | iPhone 15 Pro | 2026-03-25 |
 | 🟠 | Teenage Mutant Ninja Turtles: Mutants in Manhattan | `4156091E` | 📱 iOS | Loads | 🐢 Poor | iPhone 17 | 2026-07-22 |
 | 🟠 | The Amazing Spider-Man | `415608B5` | 📱 iOS | Loads | 🐢 Poor | iPad Pro 11-inch (M4) | 2026-06-09 |
 | 🟠 | The Darkness | `545407EE` | 📱 iOS | Loads | 👌 OK | iPhone 17 Pro Max | 2026-03-16 |

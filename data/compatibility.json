@@ -161623,44 +161623,45 @@
     "titleIds": [
       "41560881"
     ],
-    "status": "loads",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 15 Pro",
+      "device": "iPhone 16 Pro",
       "platform": "ios",
-      "osVersion": "26.3.1",
+      "osVersion": "26.4.2",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-03-25",
-    "issueNumber": 364,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/364",
-    "notes": "The game will allow you to log in and create a profile, and when you start the game, it will froze on the loading screen of the beginning of the game.",
+    "updatedAt": "2026-12-13",
+    "issueNumber": 893,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/893",
+    "notes": "Playable, runs smooth. AirPlay makes it laggy (to be expected because it’s AirPlay) minor graphical glitches that only happen for a second",
     "reports": [
       {
-        "device": "iPhone 15 Pro",
+        "device": "iPhone 16 Pro",
         "platform": "ios",
-        "osVersion": "26.3.1",
+        "osVersion": "26.4.2",
         "arch": "arm64",
         "gpuBackend": "msl",
-        "status": "loads",
-        "perf": "poor",
-        "date": "2026-03-25",
-        "notes": "The game will allow you to log in and create a profile, and when you start the game, it will froze on the loading screen of the beginning of the game.",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-13",
+        "notes": "Playable, runs smooth. AirPlay makes it laggy (to be expected because it’s AirPlay) minor graphical glitches that only happen for a second",
         "screenshots": [],
         "source": "app",
         "build": {
-          "appVersion": "1.0.0",
-          "buildNumber": "9280",
-          "commitShort": "2633e8177"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/41560881/1797192030361-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/41560881/1774458159292-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/41560881/1774458159292-2.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/41560881/1774458159292-3.jpg",
@@ -161669,56 +161670,56 @@
     ],
     "summaries": {
       "all": {
-        "status": "loads",
-        "perf": "poor",
-        "notes": "The game will allow you to log in and create a profile, and when you start the game, it will froze on the loading screen of the beginning of the game.",
-        "updatedAt": "2026-03-25",
+        "status": "playable",
+        "perf": "great",
+        "notes": "Playable, runs smooth. AirPlay makes it laggy (to be expected because it’s AirPlay) minor graphical glitches that only happen for a second",
+        "updatedAt": "2026-12-13",
         "reportCount": 1,
         "latestReport": {
-          "device": "iPhone 15 Pro",
+          "device": "iPhone 16 Pro",
           "platform": "ios",
-          "osVersion": "26.3.1",
+          "osVersion": "26.4.2",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "loads",
-          "perf": "poor",
-          "date": "2026-03-25",
-          "notes": "The game will allow you to log in and create a profile, and when you start the game, it will froze on the loading screen of the beginning of the game.",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-13",
+          "notes": "Playable, runs smooth. AirPlay makes it laggy (to be expected because it’s AirPlay) minor graphical glitches that only happen for a second",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "9280",
-            "commitShort": "2633e8177"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 15 Pro",
+          "device": "iPhone 16 Pro",
           "platform": "ios",
-          "osVersion": "26.3.1",
+          "osVersion": "26.4.2",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "loads",
-          "perf": "poor",
-          "date": "2026-03-25",
-          "notes": "The game will allow you to log in and create a profile, and when you start the game, it will froze on the loading screen of the beginning of the game.",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-13",
+          "notes": "Playable, runs smooth. AirPlay makes it laggy (to be expected because it’s AirPlay) minor graphical glitches that only happen for a second",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "9280",
-            "commitShort": "2633e8177"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 15 Pro",
+        "device": "iPhone 16 Pro",
         "platform": "ios",
-        "osVersion": "26.3.1",
+        "osVersion": "26.4.2",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.0",
-          "buildNumber": "9280",
-          "commitShort": "2633e8177"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
@@ -190792,109 +190793,96 @@
     "titleIds": [
       "555308B7"
     ],
-    "status": "ingame",
+    "status": "playable",
     "perf": "ok",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPad A16",
+      "device": "iPhone 16 Pro Max",
       "platform": "ios",
-      "osVersion": "27.3",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-14",
     "issueNumber": 853,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/853",
-    "notes": "Playable at 20 to 30fps but crashes due to OOM",
+    "notes": "Works but a bit laggy…",
     "reports": [
       {
-        "device": "iPad A16",
+        "device": "iPhone 16 Pro Max",
         "platform": "ios",
-        "osVersion": "27.3",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
-        "status": "ingame",
+        "status": "playable",
         "perf": "ok",
-        "date": "2026-11-28",
-        "notes": "Playable at 20 to 30fps but crashes due to OOM",
-        "reportedTitleId": "555308B7",
-        "reportedTitle": "Watchdogs",
-        "screenshots": [
-          "https://github.com/user-attachments/assets/d1f9467d-bd66-4cd4-9582-7e5fbe687412"
-        ],
-        "submittedBy": "kolayuvan-cmyk",
-        "source": "github",
+        "date": "2026-12-14",
+        "notes": "Works but a bit laggy…",
+        "screenshots": [],
+        "source": "app",
         "build": {
-          "appVersion": "2.33",
-          "buildNumber": "45"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     ],
-    "screenshots": [
-      "https://github.com/user-attachments/assets/d1f9467d-bd66-4cd4-9582-7e5fbe687412"
-    ],
+    "screenshots": [],
     "summaries": {
       "all": {
-        "status": "ingame",
+        "status": "playable",
         "perf": "ok",
-        "notes": "Playable at 20 to 30fps but crashes due to OOM",
-        "updatedAt": "2026-11-28",
+        "notes": "Works but a bit laggy…",
+        "updatedAt": "2026-12-14",
         "reportCount": 1,
         "latestReport": {
-          "device": "iPad A16",
+          "device": "iPhone 16 Pro Max",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
+          "status": "playable",
           "perf": "ok",
-          "date": "2026-11-28",
-          "notes": "Playable at 20 to 30fps but crashes due to OOM",
-          "reportedTitleId": "555308B7",
-          "reportedTitle": "Watchdogs",
-          "screenshots": [
-            "https://github.com/user-attachments/assets/d1f9467d-bd66-4cd4-9582-7e5fbe687412"
-          ],
-          "submittedBy": "kolayuvan-cmyk",
-          "source": "github",
+          "date": "2026-12-14",
+          "notes": "Works but a bit laggy…",
+          "screenshots": [],
+          "source": "app",
           "build": {
-            "appVersion": "2.33",
-            "buildNumber": "45"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPad A16",
+          "device": "iPhone 16 Pro Max",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
+          "status": "playable",
           "perf": "ok",
-          "date": "2026-11-28",
-          "notes": "Playable at 20 to 30fps but crashes due to OOM",
-          "reportedTitleId": "555308B7",
-          "reportedTitle": "Watchdogs",
-          "screenshots": [
-            "https://github.com/user-attachments/assets/d1f9467d-bd66-4cd4-9582-7e5fbe687412"
-          ],
-          "submittedBy": "kolayuvan-cmyk",
-          "source": "github",
+          "date": "2026-12-14",
+          "notes": "Works but a bit laggy…",
+          "screenshots": [],
+          "source": "app",
           "build": {
-            "appVersion": "2.33",
-            "buildNumber": "45"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPad A16",
+        "device": "iPhone 16 Pro Max",
         "platform": "ios",
-        "osVersion": "27.3",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.33",
-          "buildNumber": "45"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
