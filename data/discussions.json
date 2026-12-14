@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T15:46:39.682Z",
+  "generatedAt": "2026-12-14T16:52:57.037Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -5724,8 +5724,30 @@
       "titleId": "4D5307E6",
       "issueNumber": 871,
       "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/871",
-      "updatedAt": "2026-12-07",
+      "updatedAt": "2026-12-14",
       "entries": [
+        {
+          "id": "comment-7706627028",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/871#issuecomment-7706627028",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-14",
+          "createdAtMs": 1797266775000,
+          "issueNumber": 871,
+          "excerpt": "occasional lag and stutter but overall great",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone 17 Pro",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        },
         {
           "id": "issue-871",
           "type": "issue",
@@ -5830,30 +5852,6 @@
             "device": "iPhone19,2",
             "platform": "iOS",
             "osVersion": "iOS 27.0.1",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "buildStage": "stable",
-            "commitShort": "`57c3ca140`"
-          }
-        },
-        {
-          "id": "comment-5425484709",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/620#issuecomment-5425484709",
-          "author": "xenios-jp",
-          "createdAt": "2026-08-26",
-          "createdAtMs": 1787748304000,
-          "issueNumber": 620,
-          "excerpt": "Textures sometime seem slow to load in but once they do plays fine.",
-          "images": [],
-          "meta": {
-            "status": "playable",
-            "perf": "ok",
-            "device": "iPad Pro 13-inch (M5)",
-            "platform": "iOS",
-            "osVersion": "iOS 26.5.2",
             "gpuBackend": "MSL",
             "buildChannel": "self-built",
             "appVersion": "2.0.1",

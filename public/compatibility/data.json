@@ -82141,24 +82141,42 @@
       "4D530939"
     ],
     "status": "playable",
-    "perf": "poor",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "macos",
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16 Pro",
+      "device": "iPhone 17 Pro",
       "platform": "ios",
-      "osVersion": "18.5",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-14",
     "issueNumber": 42,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/42",
-    "notes": "Low FPS, but can start and play campaign, important note, if you die you can get stuck in a cutscene loop.",
+    "notes": "occasional lag and stutter but overall great",
     "reports": [
+      {
+        "device": "iPhone 17 Pro",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-14",
+        "notes": "occasional lag and stutter but overall great",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 13",
         "platform": "ios",
@@ -82449,20 +82467,20 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "poor",
-        "notes": "Low FPS, but can start and play campaign, important note, if you die you can get stuck in a cutscene loop.",
-        "updatedAt": "2026-12-07",
-        "reportCount": 16,
+        "perf": "great",
+        "notes": "occasional lag and stutter but overall great",
+        "updatedAt": "2026-12-14",
+        "reportCount": 17,
         "latestReport": {
-          "device": "iPhone 13",
+          "device": "iPhone 17 Pro",
           "platform": "ios",
-          "osVersion": "27.0.1",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "loads",
-          "perf": "ok",
-          "date": "2026-12-07",
-          "notes": "Crashes during shader compiling or a short while after loading into campaign",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-14",
+          "notes": "occasional lag and stutter but overall great",
           "screenshots": [],
           "source": "app",
           "build": {
@@ -82472,25 +82490,33 @@
           }
         },
         "bestReport": {
-          "device": "iPhone 16 Pro",
+          "device": "iPhone 17 Pro",
           "platform": "ios",
-          "osVersion": "18.5",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "poor",
-          "date": "2026-03-04",
-          "notes": "Low FPS, but can start and play campaign, important note, if you die you can get stuck in a cutscene loop.",
-          "reportedTitleId": "4D5307E6",
-          "reportedTitle": "Halo 3",
+          "perf": "great",
+          "date": "2026-12-14",
+          "notes": "occasional lag and stutter but overall great",
           "screenshots": [],
-          "source": "app"
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
         },
-        "device": "iPhone 16 Pro",
+        "device": "iPhone 17 Pro",
         "platform": "ios",
-        "osVersion": "18.5",
+        "osVersion": "27.2.1",
         "arch": "arm64",
-        "gpuBackend": "msl"
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
       }
     }
   },
