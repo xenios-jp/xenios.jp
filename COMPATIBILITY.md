@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **457 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **458 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **278** · 🔵 In-Game: **66** · 🟡 Intro: **18** · 🟠 Loads: **45** · 🔴 Doesn't Boot: **50**
+> 🟢 Playable: **279** · 🔵 In-Game: **66** · 🟡 Intro: **18** · 🟠 Loads: **45** · 🔴 Doesn't Boot: **50**
 >
-> 📱 iOS: **423** · 🖥️ macOS: **55**
+> 📱 iOS: **424** · 🖥️ macOS: **55**
 
 ## Legend
 
@@ -30,6 +30,7 @@
 | 🟢 | Alan Wake | `4D530805` | 📱 iOS | Playable | 🐢 Poor | iPad (A16) | 2026-03-09 |
 | 🟢 | Alice: Madness Returns | `45410916` | 📱 iOS | Playable | 👌 OK | iPhone 16 Plus | 2026-03-17 |
 | 🟢 | AMY | `58411220` | 📱 iOS | Playable | 🚀 Great | iPad Pro 13-inch (M5) | 2026-11-07 |
+| 🟢 | Anarchy Reigns | `5345083F` | 📱 iOS | Playable | 🚀 Great | iPhone19,4 | 2026-12-16 |
 | 🟢 | Angry Birds Trilogy | `415608E4` | 📱 iOS | Playable | 🚀 Great | iPad (A16) | 2026-03-09 |
 | 🟢 | Army of Two: The 40th Day | `454108D8` | 📱 iOS | Playable | 🚀 Great | iPhone19,4 | 2026-12-16 |
 | 🟢 | Assassin's Creed | `555307D4` | 📱 iOS | Playable | 🚀 Great | iPhone19,7 | 2026-11-28 |
