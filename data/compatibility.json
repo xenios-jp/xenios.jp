@@ -12466,75 +12466,39 @@
       "5553083B"
     ],
     "status": "playable",
-    "perf": "great",
+    "perf": "poor",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16 Pro Max",
+      "device": "iPhone19,2",
       "platform": "ios",
-      "osVersion": "26.2",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-14",
-    "issueNumber": 756,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/756",
-    "notes": "In the new updated version it’s very smooth it sometime has glitches like going black for a second then back to normal \n\nOcclusion query (strict) \n\nBut overall the gameplay in the new updated version is amazing",
+    "updatedAt": "2026-12-16",
+    "issueNumber": 896,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/896",
+    "notes": "Game insane flickering",
     "reports": [
       {
-        "device": "iPhone 16 Pro Max",
+        "device": "iPhone19,2",
         "platform": "ios",
-        "osVersion": "26.2",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "status": "playable",
-        "perf": "great",
-        "date": "2026-11-14",
-        "notes": "In the new updated version it’s very smooth it sometime has glitches like going black for a second then back to normal \n\nOcclusion query (strict) \n\nBut overall the gameplay in the new updated version is amazing",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "2.3.2",
-          "buildNumber": "11934",
-          "commitShort": "5533fbfd1"
-        }
-      },
-      {
-        "device": "iPhone 16 Pro Max",
-        "platform": "ios",
-        "osVersion": "26.2",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "great",
-        "date": "2026-11-07",
-        "notes": "They were graphical glitches at first then I changed occlusion query from fast to strict\n\nThe cutscenes are smooth and the gameplay little bit of stuttering here and there \n\nAlso the phone starts overheating then it throttles so I used a cooling fan \n\nOverall gameplay Fantastic",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "2.2.5",
-          "buildNumber": "11501",
-          "commitShort": "9b3820832"
-        }
-      },
-      {
-        "device": "iPhone 16 Pro Max",
-        "platform": "ios",
-        "osVersion": "26.2",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "ingame",
         "perf": "poor",
-        "date": "2026-11-07",
-        "notes": "It runs atleast but they are some graphical glitches and then after sometime it became stable then just crashed",
+        "date": "2026-12-16",
+        "notes": "Game insane flickering",
         "screenshots": [],
         "source": "app",
         "build": {
-          "appVersion": "2.2.5",
-          "buildNumber": "11501",
-          "commitShort": "9b3820832"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     ],
@@ -12542,55 +12506,55 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "great",
-        "notes": "In the new updated version it’s very smooth it sometime has glitches like going black for a second then back to normal \n\nOcclusion query (strict) \n\nBut overall the gameplay in the new updated version is amazing",
-        "updatedAt": "2026-11-14",
-        "reportCount": 3,
+        "perf": "poor",
+        "notes": "Game insane flickering",
+        "updatedAt": "2026-12-16",
+        "reportCount": 1,
         "latestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone19,2",
           "platform": "ios",
-          "osVersion": "26.2",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-11-14",
-          "notes": "In the new updated version it’s very smooth it sometime has glitches like going black for a second then back to normal \n\nOcclusion query (strict) \n\nBut overall the gameplay in the new updated version is amazing",
+          "perf": "poor",
+          "date": "2026-12-16",
+          "notes": "Game insane flickering",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.2",
-            "buildNumber": "11934",
-            "commitShort": "5533fbfd1"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone19,2",
           "platform": "ios",
-          "osVersion": "26.2",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-11-14",
-          "notes": "In the new updated version it’s very smooth it sometime has glitches like going black for a second then back to normal \n\nOcclusion query (strict) \n\nBut overall the gameplay in the new updated version is amazing",
+          "perf": "poor",
+          "date": "2026-12-16",
+          "notes": "Game insane flickering",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.2",
-            "buildNumber": "11934",
-            "commitShort": "5533fbfd1"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 16 Pro Max",
+        "device": "iPhone19,2",
         "platform": "ios",
-        "osVersion": "26.2",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.2",
-          "buildNumber": "11934",
-          "commitShort": "5533fbfd1"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
@@ -13793,24 +13757,42 @@
       "43430817",
       "43438825"
     ],
-    "status": "loads",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 14 Pro Max",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "27.0",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-19",
+    "updatedAt": "2026-12-16",
     "issueNumber": 822,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/822",
-    "notes": "Se queda la\nPantalla frezada no funciona no pasa del menú de inicio y el sonido sigue sonando",
+    "notes": "60 fps",
     "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-16",
+        "notes": "60 fps",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 14 Pro Max",
         "platform": "ios",
@@ -13833,56 +13815,56 @@
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "loads",
-        "perf": "poor",
-        "notes": "Se queda la\nPantalla frezada no funciona no pasa del menú de inicio y el sonido sigue sonando",
-        "updatedAt": "2026-11-19",
-        "reportCount": 1,
+        "status": "playable",
+        "perf": "great",
+        "notes": "60 fps",
+        "updatedAt": "2026-12-16",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 14 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.0",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "loads",
-          "perf": "poor",
-          "date": "2026-11-19",
-          "notes": "Se queda la\nPantalla frezada no funciona no pasa del menú de inicio y el sonido sigue sonando",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "60 fps",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 14 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.0",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "loads",
-          "perf": "poor",
-          "date": "2026-11-19",
-          "notes": "Se queda la\nPantalla frezada no funciona no pasa del menú de inicio y el sonido sigue sonando",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "60 fps",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 14 Pro Max",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "27.0",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.3",
-          "buildNumber": "11940",
-          "commitShort": "77cc1358b"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
@@ -25246,24 +25228,97 @@
       "393387D3",
       "393387D6"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone19,4",
+      "platform": "ios",
+      "osVersion": "27.3",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-16",
+    "issueNumber": 897,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/897",
+    "notes": "60fps",
+    "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-16",
+        "notes": "60fps",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "60fps",
+        "updatedAt": "2026-12-16",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone19,4",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "60fps",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone19,4",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "60fps",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
       }
     }
   },
@@ -33255,33 +33310,33 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17 Pro Max",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "27.2.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-12-16",
     "issueNumber": 103,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/103",
-    "notes": "After some stutter when booting first, in-game is fluent",
+    "notes": "60fps",
     "reports": [
       {
-        "device": "iPhone 17 Pro Max",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "27.2.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "status": "playable",
         "perf": "great",
-        "date": "2026-11-12",
-        "notes": "After some stutter when booting first, in-game is fluent",
+        "date": "2026-12-16",
+        "notes": "60fps",
         "screenshots": [],
         "source": "app",
         "build": {
-          "appVersion": "2.3.1",
-          "buildNumber": "11662",
-          "commitShort": "cf7c7ee45"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       },
       {
@@ -33310,54 +33365,54 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "After some stutter when booting first, in-game is fluent",
-        "updatedAt": "2026-11-12",
+        "notes": "60fps",
+        "updatedAt": "2026-12-16",
         "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 17 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-11-12",
-          "notes": "After some stutter when booting first, in-game is fluent",
+          "date": "2026-12-16",
+          "notes": "60fps",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.1",
-            "buildNumber": "11662",
-            "commitShort": "cf7c7ee45"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 17 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-11-12",
-          "notes": "After some stutter when booting first, in-game is fluent",
+          "date": "2026-12-16",
+          "notes": "60fps",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.1",
-            "buildNumber": "11662",
-            "commitShort": "cf7c7ee45"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 17 Pro Max",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "27.2.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.1",
-          "buildNumber": "11662",
-          "commitShort": "cf7c7ee45"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
@@ -34992,17 +35047,35 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 15 Pro Max",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "27.2.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-16",
     "issueNumber": 92,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/92",
-    "notes": "Podría mejorar pero no hay muchos ajustes gráficos",
+    "notes": "60fps",
     "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-16",
+        "notes": "60fps",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 15 Pro Max",
         "platform": "ios",
@@ -35065,19 +35138,19 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Podría mejorar pero no hay muchos ajustes gráficos",
-        "updatedAt": "2026-12-08",
-        "reportCount": 3,
+        "notes": "60fps",
+        "updatedAt": "2026-12-16",
+        "reportCount": 4,
         "latestReport": {
-          "device": "iPhone 15 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-08",
-          "notes": "Podría mejorar pero no hay muchos ajustes gráficos",
+          "date": "2026-12-16",
+          "notes": "60fps",
           "screenshots": [],
           "source": "app",
           "build": {
@@ -35087,15 +35160,15 @@
           }
         },
         "bestReport": {
-          "device": "iPhone 15 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-08",
-          "notes": "Podría mejorar pero no hay muchos ajustes gráficos",
+          "date": "2026-12-16",
+          "notes": "60fps",
           "screenshots": [],
           "source": "app",
           "build": {
@@ -35104,9 +35177,9 @@
             "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 15 Pro Max",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "27.2.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
@@ -46642,17 +46715,35 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16 Pro Max",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "27.0.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-12-16",
     "issueNumber": 805,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/805",
-    "notes": "Outstanding Performance, extremely stable FPS with almost no drop. The image is also really great",
+    "notes": "60fps",
     "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-16",
+        "notes": "60fps",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 16 Pro Max",
         "platform": "ios",
@@ -46677,54 +46768,54 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Outstanding Performance, extremely stable FPS with almost no drop. The image is also really great",
-        "updatedAt": "2026-11-15",
-        "reportCount": 1,
+        "notes": "60fps",
+        "updatedAt": "2026-12-16",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.0.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-11-15",
-          "notes": "Outstanding Performance, extremely stable FPS with almost no drop. The image is also really great",
+          "date": "2026-12-16",
+          "notes": "60fps",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.2",
-            "buildNumber": "11934",
-            "commitShort": "5533fbfd1"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.0.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-11-15",
-          "notes": "Outstanding Performance, extremely stable FPS with almost no drop. The image is also really great",
+          "date": "2026-12-16",
+          "notes": "60fps",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.2",
-            "buildNumber": "11934",
-            "commitShort": "5533fbfd1"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 16 Pro Max",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "27.0.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.2",
-          "buildNumber": "11934",
-          "commitShort": "5533fbfd1"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
@@ -135683,6 +135774,8 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-15",
+    "issueNumber": 895,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/895",
     "notes": "NICE",
     "reports": [
       {
