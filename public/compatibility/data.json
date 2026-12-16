@@ -11597,17 +11597,35 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17 Pro Max",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "27.2.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-17",
+    "updatedAt": "2026-12-16",
     "issueNumber": 813,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/813",
-    "notes": "Se puede jugar muy bien",
+    "notes": "30-60fps",
     "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-16",
+        "notes": "30-60fps",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 17 Pro Max",
         "platform": "ios",
@@ -11632,54 +11650,54 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Se puede jugar muy bien",
-        "updatedAt": "2026-11-17",
-        "reportCount": 1,
+        "notes": "30-60fps",
+        "updatedAt": "2026-12-16",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 17 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-11-17",
-          "notes": "Se puede jugar muy bien",
+          "date": "2026-12-16",
+          "notes": "30-60fps",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 17 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-11-17",
-          "notes": "Se puede jugar muy bien",
+          "date": "2026-12-16",
+          "notes": "30-60fps",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 17 Pro Max",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "27.2.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.3",
-          "buildNumber": "11940",
-          "commitShort": "77cc1358b"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
@@ -154526,24 +154544,42 @@
     "titleIds": [
       "454108E6"
     ],
-    "status": "ingame",
-    "perf": "ok",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 13",
+      "device": "iPhone 15",
       "platform": "ios",
-      "osVersion": "26.6",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-16",
     "issueNumber": 30,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/30",
-    "notes": "Lags when pushing on board or doing flips. Stutters quite a bit.",
+    "notes": "Canplay",
     "reports": [
+      {
+        "device": "iPhone 15",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-16",
+        "notes": "Canplay",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 13",
         "platform": "ios",
@@ -154667,21 +154703,21 @@
     ],
     "summaries": {
       "all": {
-        "status": "ingame",
-        "perf": "ok",
-        "notes": "Lags when pushing on board or doing flips. Stutters quite a bit.",
-        "updatedAt": "2026-12-05",
-        "reportCount": 6,
+        "status": "playable",
+        "perf": "great",
+        "notes": "Canplay",
+        "updatedAt": "2026-12-16",
+        "reportCount": 7,
         "latestReport": {
-          "device": "iPhone 13",
+          "device": "iPhone 15",
           "platform": "ios",
-          "osVersion": "26.6",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "ok",
-          "date": "2026-12-05",
-          "notes": "Lags when pushing on board or doing flips. Stutters quite a bit.",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "Canplay",
           "screenshots": [],
           "source": "app",
           "build": {
@@ -154691,15 +154727,15 @@
           }
         },
         "bestReport": {
-          "device": "iPhone 13",
+          "device": "iPhone 15",
           "platform": "ios",
-          "osVersion": "26.6",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "ok",
-          "date": "2026-12-05",
-          "notes": "Lags when pushing on board or doing flips. Stutters quite a bit.",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "Canplay",
           "screenshots": [],
           "source": "app",
           "build": {
@@ -154708,9 +154744,9 @@
             "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 13",
+        "device": "iPhone 15",
         "platform": "ios",
-        "osVersion": "26.6",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
@@ -155742,96 +155778,96 @@
       "53510819",
       "53518817"
     ],
-    "status": "intro",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17 Pro Max",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "26.5.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-06-20",
-    "issueNumber": 536,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/536",
-    "notes": "The Game will boot but after the intro will freeze",
+    "updatedAt": "2026-12-16",
+    "issueNumber": 899,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/899",
+    "notes": "Great on iPhone Duo",
     "reports": [
       {
-        "device": "iPhone 17 Pro Max",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "26.5.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
-        "status": "intro",
-        "perf": "poor",
-        "date": "2026-06-20",
-        "notes": "The Game will boot but after the intro will freeze",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-16",
+        "notes": "Great on iPhone Duo",
         "screenshots": [],
         "source": "app",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "intro",
-        "perf": "poor",
-        "notes": "The Game will boot but after the intro will freeze",
-        "updatedAt": "2026-06-20",
+        "status": "playable",
+        "perf": "great",
+        "notes": "Great on iPhone Duo",
+        "updatedAt": "2026-12-16",
         "reportCount": 1,
         "latestReport": {
-          "device": "iPhone 17 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "26.5.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "intro",
-          "perf": "poor",
-          "date": "2026-06-20",
-          "notes": "The Game will boot but after the intro will freeze",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "Great on iPhone Duo",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 17 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "26.5.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "intro",
-          "perf": "poor",
-          "date": "2026-06-20",
-          "notes": "The Game will boot but after the intro will freeze",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "Great on iPhone Duo",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 17 Pro Max",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "26.5.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
@@ -172230,96 +172266,96 @@
     "titleIds": [
       "41560905"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "26.3.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-03-12",
-    "issueNumber": 221,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/221",
-    "notes": "The game does not launch and the app crashes",
+    "updatedAt": "2026-12-16",
+    "issueNumber": 900,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/900",
+    "notes": "30fps on duo",
     "reports": [
       {
-        "device": "iPhone 17",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "26.3.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
-        "status": "nothing",
-        "perf": "n/a",
-        "date": "2026-03-12",
-        "notes": "The game does not launch and the app crashes",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-16",
+        "notes": "30fps on duo",
         "screenshots": [],
         "source": "app",
         "build": {
-          "appVersion": "1.0.0",
-          "buildNumber": "9299",
-          "commitShort": "d8c101905"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "nothing",
-        "perf": "n/a",
-        "notes": "The game does not launch and the app crashes",
-        "updatedAt": "2026-03-12",
+        "status": "playable",
+        "perf": "great",
+        "notes": "30fps on duo",
+        "updatedAt": "2026-12-16",
         "reportCount": 1,
         "latestReport": {
-          "device": "iPhone 17",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "26.3.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-03-12",
-          "notes": "The game does not launch and the app crashes",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "30fps on duo",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "9299",
-            "commitShort": "d8c101905"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 17",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "26.3.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-03-12",
-          "notes": "The game does not launch and the app crashes",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "30fps on duo",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "9299",
-            "commitShort": "d8c101905"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 17",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "26.3.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.0",
-          "buildNumber": "9299",
-          "commitShort": "d8c101905"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
