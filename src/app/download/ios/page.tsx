@@ -421,8 +421,9 @@ export default function DownloadPage() {
                 JIT setup
               </p>
               <p className="mt-2 text-sm leading-relaxed text-text-secondary">
-                Installing the app is not enough by itself. Games need
-                StikDebug, and some setups also need LocalDevVPN.
+                Installing the app is not enough by itself. Games need JIT,
+                and LocalDevVPN is currently the only way to enable it. It is
+                no longer on the App Store; see the note above.
               </p>
             </div>
           </div>

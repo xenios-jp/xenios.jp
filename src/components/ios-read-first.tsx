@@ -1,5 +1,5 @@
+import { LocalDevVpnNotice } from "@/components/localdevvpn-notice";
 import {
-  LOCALDEVVPN_APPSTORE_URL,
   SIDESTORE_JIT_GUIDE_URL,
   STIKDEBUG_RELEASES_URL,
   STIKDEBUG_UNIVERSAL_SCRIPT_URL,
@@ -47,18 +47,9 @@ export function IosReadFirst({ tone = "primary" }: IosReadFirstProps) {
           >
             StikDebug
           </a>
-          . Depending on your iOS / iPadOS version and device, you may also
-          need{" "}
-          <a
-            href={LOCALDEVVPN_APPSTORE_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className={linkClass}
-          >
-            LocalDevVPN
-          </a>
-          . XeniOS needs iOS / iPadOS 26, where StikDebug setups are more
-          version- and device-sensitive. Check the{" "}
+          . You also need LocalDevVPN connected; it is no longer on the App
+          Store, so see the note below. XeniOS needs iOS / iPadOS 26, where
+          StikDebug setups are more version- and device-sensitive. Check the{" "}
           <a
             href={SIDESTORE_JIT_GUIDE_URL}
             target="_blank"
@@ -106,6 +97,7 @@ export function IosReadFirst({ tone = "primary" }: IosReadFirstProps) {
           controls for gameplay, or connect a supported external controller.
         </li>
       </ul>
+      <LocalDevVpnNotice className="mt-4" />
       <p className={`mt-3 ${textClass}`}>
         XeniOS is still alpha software. Expect crashes, rough edges, and
         title-specific problems. Xbox 360 emulation is very demanding on iOS,

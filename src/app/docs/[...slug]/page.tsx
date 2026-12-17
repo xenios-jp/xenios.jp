@@ -333,8 +333,9 @@ const iosDocs: Record<string, DocEntry> = {
           </li>
           <li>Re-sign the IPA — expired signing profiles are the most common cause.</li>
           <li>
-            Ensure a JIT helper is active (StikDebug). Depending on your
-            iOS / iPadOS version and device, you may also need LocalDevVPN.
+            Ensure a JIT helper is active (StikDebug) and LocalDevVPN is
+            connected. LocalDevVPN is required and is no longer on the App
+            Store; see Getting Started.
             Check the{" "}
             <a
               href={SIDESTORE_JIT_GUIDE_URL}
@@ -532,8 +533,8 @@ cd XeniOS
             ARM64 JIT via Oaknut. Three-phase pipeline: PPC &rarr; HIR
             (Hardware-Independent IR) &rarr; native ARM64. On iOS, uses
             dual-mapped JIT memory with W^X enforcement. Requires a JIT helper
-            (StikDebug); depending on iOS / iPadOS version and device,
-            LocalDevVPN may also be required (see Getting Started).
+            (StikDebug) and LocalDevVPN, which is currently required (see
+            Getting Started).
           </li>
           <li>
             <strong className="text-text-primary">GPU</strong> — Xenos command

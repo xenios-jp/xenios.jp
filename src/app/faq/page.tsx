@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Accordion } from "@/components/accordion";
+import { LocalDevVpnNotice } from "@/components/localdevvpn-notice";
 import {
   DISCORD_URL,
   EMULATOR_GITHUB_ISSUES_URL,
@@ -215,8 +216,10 @@ const ios = [
           >
             StikDebug
           </a>{" "}
-          to enable JIT. Depending on your iOS / iPadOS version and device, this
-          may also require <strong className="text-text-primary">LocalDevVPN</strong>.
+          to enable JIT. This also requires{" "}
+          <strong className="text-text-primary">LocalDevVPN</strong>, which is
+          currently the only way to enable JIT and is no longer on the App
+          Store (see below).
           Check the{" "}
           <a
             href="https://docs.sidestore.io/docs/advanced/jit"
@@ -228,6 +231,7 @@ const ios = [
           </a>{" "}
           before assuming a setup will work unchanged.
         </p>
+        <LocalDevVpnNotice />
         <p>
           In StikDebug, you must also assign the bundled{" "}
           <strong className="text-text-primary">Amethyst-MeloNX.js</strong> or{" "}

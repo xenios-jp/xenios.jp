@@ -22,6 +22,8 @@ export const STIKDEBUG_UNIVERSAL_SCRIPT_URL =
 export const SIDESTORE_JIT_GUIDE_URL = "https://docs.sidestore.io/docs/advanced/jit";
 export const LOCALDEVVPN_APPSTORE_URL =
   "https://apps.apple.com/us/app/localdevvpn/id6755608044";
+export const LOCALDEVVPN_GITHUB_URL = "https://github.com/jkcoxson/LocalDevVPN";
+export const IDEVICE_DISCORD_URL = "https://discord.com/invite/qtgv6QtYbV";
 
 export const XENIA_UPSTREAM_OWNER = "xenia-project";
 export const XENIA_UPSTREAM_REPO_URL = `https://github.com/${XENIA_UPSTREAM_OWNER}`;
