@@ -764,7 +764,7 @@ function buildCompatibilityListEntry(
     historyPlatforms,
     deviceLabel: primaryPlatformEntry?.variesByDevice
       ? "Varies by device"
-      : observedDevices[0] ?? "No reports",
+      : (observedDevices[0] ? deviceName(observedDevices[0]) : "No reports"),
     observedDevices,
     variesByDevice: primaryPlatformEntry?.variesByDevice ?? false,
     hiddenReportCount,
