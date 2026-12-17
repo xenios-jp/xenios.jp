@@ -30609,24 +30609,42 @@
     "titleIds": [
       "5454087C"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17 Pro Max",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "26.6.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-10-04",
+    "updatedAt": "2026-12-16",
     "issueNumber": 709,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/709",
-    "notes": "Launches on black screen",
+    "notes": "30-60fps on duo",
     "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-16",
+        "notes": "30-60fps on duo",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 17 Pro Max",
         "platform": "ios",
@@ -30649,56 +30667,56 @@
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "nothing",
-        "perf": "n/a",
-        "notes": "Launches on black screen",
-        "updatedAt": "2026-10-04",
-        "reportCount": 1,
+        "status": "playable",
+        "perf": "great",
+        "notes": "30-60fps on duo",
+        "updatedAt": "2026-12-16",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 17 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "26.6.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-10-04",
-          "notes": "Launches on black screen",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "30-60fps on duo",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 17 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "26.6.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-10-04",
-          "notes": "Launches on black screen",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "30-60fps on duo",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 17 Pro Max",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "26.6.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
@@ -37883,17 +37901,35 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16 Pro Max",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "27.2",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-16",
     "issueNumber": 891,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/891",
-    "notes": "Appears to be running flawlessly from what I’ve come across, though I have to admit, I didn’t get very far into the game primarily due to its language barrier.\n\nThe game’s title in English is called ‘Catherine’ by ATLUS just in case you were wondering.",
+    "notes": "30fps on duo",
     "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-16",
+        "notes": "30fps on duo",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 16 Pro Max",
         "platform": "ios",
@@ -37918,19 +37954,19 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Appears to be running flawlessly from what I’ve come across, though I have to admit, I didn’t get very far into the game primarily due to its language barrier.\n\nThe game’s title in English is called ‘Catherine’ by ATLUS just in case you were wondering.",
-        "updatedAt": "2026-12-12",
-        "reportCount": 1,
+        "notes": "30fps on duo",
+        "updatedAt": "2026-12-16",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.2",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-12",
-          "notes": "Appears to be running flawlessly from what I’ve come across, though I have to admit, I didn’t get very far into the game primarily due to its language barrier.\n\nThe game’s title in English is called ‘Catherine’ by ATLUS just in case you were wondering.",
+          "date": "2026-12-16",
+          "notes": "30fps on duo",
           "screenshots": [],
           "source": "app",
           "build": {
@@ -37940,15 +37976,15 @@
           }
         },
         "bestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.2",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-12",
-          "notes": "Appears to be running flawlessly from what I’ve come across, though I have to admit, I didn’t get very far into the game primarily due to its language barrier.\n\nThe game’s title in English is called ‘Catherine’ by ATLUS just in case you were wondering.",
+          "date": "2026-12-16",
+          "notes": "30fps on duo",
           "screenshots": [],
           "source": "app",
           "build": {
@@ -37957,9 +37993,9 @@
             "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 16 Pro Max",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "27.2",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
@@ -60794,24 +60830,43 @@
       "4E4D07F1",
       "4E4D8833"
     ],
-    "status": "loads",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
+      "ios",
       "macos"
     ],
     "lastReport": {
-      "device": "MacBook Pro (M1)",
-      "platform": "macos",
-      "osVersion": "26.4.1",
+      "device": "iPhone19,4",
+      "platform": "ios",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-04-12",
+    "updatedAt": "2026-12-16",
     "issueNumber": 402,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/402",
-    "notes": "Game boots, you can get thru the menus and it hangs when it says \"Chapter 1\"",
+    "notes": "30-60fps on duo",
     "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-16",
+        "notes": "30-60fps on duo",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "MacBook Pro (M1)",
         "platform": "macos",
@@ -60841,66 +60896,56 @@
     ],
     "summaries": {
       "all": {
-        "status": "loads",
-        "perf": "n/a",
-        "notes": "Game boots, you can get thru the menus and it hangs when it says \"Chapter 1\"",
-        "updatedAt": "2026-04-12",
-        "reportCount": 1,
+        "status": "playable",
+        "perf": "great",
+        "notes": "30-60fps on duo",
+        "updatedAt": "2026-12-16",
+        "reportCount": 2,
         "latestReport": {
-          "device": "MacBook Pro (M1)",
-          "platform": "macos",
-          "osVersion": "26.4.1",
+          "device": "iPhone19,4",
+          "platform": "ios",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "loads",
-          "perf": "n/a",
-          "date": "2026-04-12",
-          "notes": "Game boots, you can get thru the menus and it hangs when it says \"Chapter 1\"",
-          "reportedTitleId": "4E4D07F1",
-          "reportedTitle": "Enslaved",
-          "screenshots": [
-            "https://github.com/user-attachments/assets/07ee6fd1-cde6-4e90-a00c-efe92c3fc516"
-          ],
-          "submittedBy": "udance4ever",
-          "source": "github",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "30-60fps on duo",
+          "screenshots": [],
+          "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "MacBook Pro (M1)",
-          "platform": "macos",
-          "osVersion": "26.4.1",
+          "device": "iPhone19,4",
+          "platform": "ios",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "loads",
-          "perf": "n/a",
-          "date": "2026-04-12",
-          "notes": "Game boots, you can get thru the menus and it hangs when it says \"Chapter 1\"",
-          "reportedTitleId": "4E4D07F1",
-          "reportedTitle": "Enslaved",
-          "screenshots": [
-            "https://github.com/user-attachments/assets/07ee6fd1-cde6-4e90-a00c-efe92c3fc516"
-          ],
-          "submittedBy": "udance4ever",
-          "source": "github",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "30-60fps on duo",
+          "screenshots": [],
+          "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "MacBook Pro (M1)",
-        "platform": "macos",
-        "osVersion": "26.4.1",
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
@@ -63400,24 +63445,42 @@
     "titleIds": [
       "4D5307F1"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 15 Pro Max",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "26.4",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-10-28",
+    "updatedAt": "2026-12-16",
     "issueNumber": 82,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/82",
-    "notes": "Black screen",
+    "notes": "40-60fps on duo",
     "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-16",
+        "notes": "40-60fps on duo",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 15 Pro Max",
         "platform": "ios",
@@ -63480,56 +63543,56 @@
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "nothing",
-        "perf": "n/a",
-        "notes": "Black screen",
-        "updatedAt": "2026-10-28",
-        "reportCount": 3,
+        "status": "playable",
+        "perf": "great",
+        "notes": "40-60fps on duo",
+        "updatedAt": "2026-12-16",
+        "reportCount": 4,
         "latestReport": {
-          "device": "iPhone 15 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "26.4",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-10-28",
-          "notes": "Black screen",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "40-60fps on duo",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 15 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "26.4",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-10-28",
-          "notes": "Black screen",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "40-60fps on duo",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 15 Pro Max",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "26.4",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
@@ -128526,17 +128589,35 @@
       "ios"
     ],
     "lastReport": {
-      "device": "Iphone 17 Pro Max",
+      "device": "iPhone 17 Pro Max",
       "platform": "ios",
-      "osVersion": "26.3",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-09-02",
+    "updatedAt": "2026-12-16",
     "issueNumber": 684,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/684",
-    "notes": "Game runs good around 15-25 fps and can go into high 40s when nothing is going on. Only problem is after the intro there's no audio\n\n<img width=\"1434\" height=\"660\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/64b32baf-4c41-4e8b-be6b-6ba675e5005c\" />",
+    "notes": "Loaded right into the game no issues",
     "reports": [
+      {
+        "device": "iPhone 17 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-16",
+        "notes": "Loaded right into the game no issues",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "Iphone 17 Pro Max",
         "platform": "ios",
@@ -128567,61 +128648,54 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Game runs good around 15-25 fps and can go into high 40s when nothing is going on. Only problem is after the intro there's no audio\n\n<img width=\"1434\" height=\"660\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/64b32baf-4c41-4e8b-be6b-6ba675e5005c\" />",
-        "updatedAt": "2026-09-02",
-        "reportCount": 1,
+        "notes": "Loaded right into the game no issues",
+        "updatedAt": "2026-12-16",
+        "reportCount": 2,
         "latestReport": {
-          "device": "Iphone 17 Pro Max",
+          "device": "iPhone 17 Pro Max",
           "platform": "ios",
-          "osVersion": "26.3",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-09-02",
-          "notes": "Game runs good around 15-25 fps and can go into high 40s when nothing is going on. Only problem is after the intro there's no audio\n\n<img width=\"1434\" height=\"660\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/64b32baf-4c41-4e8b-be6b-6ba675e5005c\" />",
-          "reportedTitleId": "464F0800",
-          "reportedTitle": "Payday 2",
-          "screenshots": [
-            "https://github.com/user-attachments/assets/64b32baf-4c41-4e8b-be6b-6ba675e5005c"
-          ],
-          "submittedBy": "MasterPDiddy9",
-          "source": "github",
+          "date": "2026-12-16",
+          "notes": "Loaded right into the game no issues",
+          "screenshots": [],
+          "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "Iphone 17 Pro Max",
+          "device": "iPhone 17 Pro Max",
           "platform": "ios",
-          "osVersion": "26.3",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-09-02",
-          "notes": "Game runs good around 15-25 fps and can go into high 40s when nothing is going on. Only problem is after the intro there's no audio\n\n<img width=\"1434\" height=\"660\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/64b32baf-4c41-4e8b-be6b-6ba675e5005c\" />",
-          "reportedTitleId": "464F0800",
-          "reportedTitle": "Payday 2",
-          "screenshots": [
-            "https://github.com/user-attachments/assets/64b32baf-4c41-4e8b-be6b-6ba675e5005c"
-          ],
-          "submittedBy": "MasterPDiddy9",
-          "source": "github",
+          "date": "2026-12-16",
+          "notes": "Loaded right into the game no issues",
+          "screenshots": [],
+          "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "Iphone 17 Pro Max",
+        "device": "iPhone 17 Pro Max",
         "platform": "ios",
-        "osVersion": "26.3",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
@@ -190587,24 +190661,97 @@
       "5451082C",
       "545188A1"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
-    "screenshots": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 14 Pro Max",
+      "platform": "ios",
+      "osVersion": "27.2.1",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-16",
+    "notes": "Game is normal",
+    "reports": [
+      {
+        "device": "iPhone 14 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-16",
+        "notes": "Game is normal",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      }
+    ],
+    "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/5451082C/1797451605384-1.jpg"
+    ],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "Game is normal",
+        "updatedAt": "2026-12-16",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 14 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "Game is normal",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 14 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "Game is normal",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "device": "iPhone 14 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
       }
     }
   },
@@ -191558,24 +191705,95 @@
     "titleIds": [
       "425307DB"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone19,4",
+      "platform": "ios",
+      "osVersion": "27.3",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-16",
+    "notes": "60fps on duo",
+    "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-16",
+        "notes": "60fps on duo",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "60fps on duo",
+        "updatedAt": "2026-12-16",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone19,4",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "60fps on duo",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone19,4",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "60fps on duo",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
       }
     }
   },
