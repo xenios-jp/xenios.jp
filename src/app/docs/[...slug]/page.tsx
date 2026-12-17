@@ -538,10 +538,10 @@ cd XeniOS
           </li>
           <li>
             <strong className="text-text-primary">GPU</strong> — Xenos command
-            processor with Metal backend. Two shader paths: SPIR-V &rarr;
-            SPIRV-Cross &rarr; MSL (iOS default, controlled by{" "}
-            <C>metal_use_spirvcross</C>), or DXBC &rarr; Metal Shader
-            Converter (macOS only). Includes EDRAM render target emulation,
+            processor with Metal backend. Every game shader, on iOS and macOS,
+            is translated to SPIR-V and then to Metal by spirv2air;
+            tessellation uses Metal&apos;s own patch drawing. Includes EDRAM
+            render target emulation,
             texture cache with heap-backed allocation, and MetalFX upscaling.
           </li>
           <li>
@@ -607,8 +607,8 @@ const macDocs: Record<string, DocEntry> = {
         <h2>Read First</h2>
         <div className="mb-6">
           <Callout type="warning">
-            XeniOS for Mac requires{" "}
-            <strong className="text-text-primary">macOS 15.0 or newer</strong>.
+            XeniOS for Mac requires an Apple Silicon Mac on{" "}
+            <strong className="text-text-primary">macOS 26 or newer</strong>.
             Not every game runs yet, and performance and stability are still
             game-dependent. Treat current compatibility results as early and
             verify on your own hardware before assuming a title will work well.
@@ -639,8 +639,12 @@ const macDocs: Record<string, DocEntry> = {
           <li>Download the latest macOS artifact from the Mac download page.</li>
           <li>Open the downloaded file and move the app to Applications.</li>
           <li>
-            If macOS blocks first launch, right-click the app and choose{" "}
-            <strong className="text-text-primary">Open</strong> once.
+            The app is signed and notarized by Apple, so it opens normally. If
+            macOS still blocks it, go to{" "}
+            <strong className="text-text-primary">
+              System Settings &rarr; Privacy &amp; Security
+            </strong>{" "}
+            and choose <strong className="text-text-primary">Open Anyway</strong>.
           </li>
         </ol>
 

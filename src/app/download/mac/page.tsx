@@ -223,7 +223,7 @@ export default function DownloadMacPage() {
               </Link>
             </div>
             <p className="text-sm text-text-secondary">
-              Mac builds are for Apple Silicon. There is no Intel build of 2.2.
+              Mac builds are for Apple Silicon Macs on macOS 26 or newer. There is no Intel build.
             </p>
           </div>
         </div>
@@ -234,8 +234,8 @@ export default function DownloadMacPage() {
           <div className="rounded-xl border border-amber-400/30 bg-amber-500/10 p-5">
             <h2 className="text-base font-semibold text-text-primary">Read first</h2>
             <p className="mt-2 text-[15px] leading-relaxed text-text-primary">
-              XeniOS for Mac currently requires{" "}
-              <strong>macOS 15.0 or newer</strong>. Mac builds use a different,
+              XeniOS for Mac requires an Apple Silicon Mac on{" "}
+              <strong>macOS 26 or newer</strong>. Mac builds use a different,
               more optimized path than iOS, but not every game runs yet, and
               performance and stability are still game-dependent.
             </p>
@@ -245,7 +245,7 @@ export default function DownloadMacPage() {
               stable experience yet.
             </p>
             <p className="mt-3 text-[14px] text-text-secondary">
-              Download the build that matches your hardware, then treat current
+              Download the Apple Silicon build, then treat current
               compatibility as early and verify on your own Mac before assuming
               a title will run well.
               Need help with first launch or Gatekeeper? Join{" "}
@@ -361,7 +361,11 @@ export default function DownloadMacPage() {
             Mac notes
           </h2>
           <ul className="list-disc space-y-3 pl-6 text-[15px] leading-relaxed text-text-primary marker:text-accent">
-            <li>XeniOS 2.2 for Mac needs an Apple Silicon Mac. There is no Intel build.</li>
+            <li>
+              XeniOS for Mac needs an Apple Silicon Mac on macOS 26 or newer.
+              There is no Intel build. XeniOS 2.3 was the last version that ran
+              on macOS 15.
+            </li>
             <li>
               Performance and compatibility are still in progress and not fully validated yet.
             </li>

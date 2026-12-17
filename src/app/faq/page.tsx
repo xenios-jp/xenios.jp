@@ -52,8 +52,8 @@ const project = [
     content: (
       <div className="space-y-2">
         <p>
-          Current published releases focus on iPhone, iPad, and Mac, including
-          both Apple Silicon and Intel Mac builds.
+          Current published releases focus on iPhone, iPad, and Apple Silicon
+          Macs.
         </p>
         <p>
           If you are looking for Windows or Linux builds, use{" "}
@@ -313,11 +313,10 @@ const mac = [
     title: "Mac: Which Macs and macOS versions are supported?",
     content: (
       <p>
-        XeniOS for Mac currently requires macOS 15.0 or newer. Both Apple
-        Silicon (M-series) and Intel Mac builds are supported, with separate
-        downloads published when available. Mac builds use a different, more
-        optimized path than iOS, though compatibility still varies by game and
-        hardware.
+        XeniOS for Mac requires an Apple Silicon (M-series) Mac on macOS 26
+        or newer. There is no Intel build. XeniOS 2.3 was the last version
+        that ran on macOS 15. Mac builds use a different, more optimized path
+        than iOS, though compatibility still varies by game and hardware.
       </p>
     ),
   },
