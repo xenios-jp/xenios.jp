@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:05:18.384Z",
+  "generatedAt": "2026-12-18T16:28:47.155Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -5070,6 +5070,36 @@
         }
       ]
     },
+    "494707E4": {
+      "titleId": "494707E4",
+      "issueNumber": 926,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/926",
+      "updatedAt": "2026-12-18",
+      "entries": [
+        {
+          "id": "issue-926",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/926",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-18",
+          "createdAtMs": 1797606019000,
+          "issueNumber": 926,
+          "excerpt": "30 FPS no stutters",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPad (A16)",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.0",
+            "buildNumber": "12433",
+            "commitShort": "`a32da28d9`"
+          }
+        }
+      ]
+    },
     "5841096A": {
       "titleId": "5841096A",
       "issueNumber": 925,
@@ -6749,8 +6779,30 @@
       "titleId": "425307E6",
       "issueNumber": 886,
       "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/886",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-18",
       "entries": [
+        {
+          "id": "comment-7846485088",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/886#issuecomment-7846485088",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-18",
+          "createdAtMs": 1797611068000,
+          "issueNumber": 886,
+          "excerpt": "30 fps some stutter when compiling shaders\nBut froze after duing in beginning",
+          "images": [],
+          "meta": {
+            "status": "ingame",
+            "perf": "great",
+            "device": "iPhone 13 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "`c60adae7b`"
+          }
+        },
         {
           "id": "issue-886",
           "type": "issue",
