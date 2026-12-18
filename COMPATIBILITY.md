@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **465 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **467 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **290** · 🔵 In-Game: **65** · 🟡 Intro: **18** · 🟠 Loads: **44** · 🔴 Doesn't Boot: **48**
+> 🟢 Playable: **292** · 🔵 In-Game: **65** · 🟡 Intro: **18** · 🟠 Loads: **44** · 🔴 Doesn't Boot: **48**
 >
-> 📱 iOS: **433** · 🖥️ macOS: **54**
+> 📱 iOS: **434** · 🖥️ macOS: **54**
 
 ## Legend
 
@@ -151,6 +151,7 @@
 | 🟢 | Halo: Reach | `4D53085B` | 📱 iOS | Playable | 🚀 Great | iPad Pro 13-inch (M5) | 2026-06-05 |
 | 🟢 | Hdd_compat_partition_fixer_v1 Folder Folder Folder | `FFFF011D` | 📱 iOS | Playable | 🚀 Great | iPhone 15 Pro Max | 2026-12-10 |
 | 🟢 | Hitman: Absolution | `53510804` | 📱 iOS | Playable | 🚀 Great | iPad Pro 12.9-inch (M2) | 2026-03-18 |
+| 🟢 | Hydro Thunder Hurricane | `5841096A` | 🖥️ macOS | Playable | 🚀 Great | Mac Air M3 8gb | 2026-12-18 |
 | 🟢 | Injustice: Gods Among Us | `57520829` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-08-11 |
 | 🟢 | Jet Set Radio XBLA | `58411247` | 📱 iOS | Playable | 🚀 Great | iPhone 13 | 2026-12-09 |
 | 🟢 | Just Cause 2 | `534307E7` | 📱 iOS | Playable | 🐢 Poor | iPhone 17 Pro | 2026-03-09 |
@@ -260,7 +261,7 @@
 | 🟢 | Star Wars: The Force Unleashed | `4C4107D2` | 📱 iOS | Playable | 🚀 Great | iPhone 15 Pro | 2026-03-10 |
 | 🟢 | Star Wars: The Force Unleashed II | `4C4107F2` | 📱 iOS | Playable | 🚀 Great | iPad Pro 12.9-inch (M2) | 2026-11-06 |
 | 🟢 | Steins;Gate Hiyoku Renri no Darling | `465607E8` | 📱 iOS | Playable | 🚀 Great | iPhone 17 | 2026-03-02 |
-| 🟢 | Stranglehold | `4D5707D2` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPhone Duo | 2026-12-17 |
+| 🟢 | Stranglehold | `4D5707D2` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-17 |
 | 🟢 | STREET FIGHTER X TEKKEN | `4343080F` | 📱 iOS | Playable | 🚀 Great | iPad Pro 11-inch (M2) | 2026-11-12 |
 | 🟢 | Super Street Fighter 2 THD | `584108A4` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-06-25 |
 | 🟢 | Superman Returns | `454107ED` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-08-15 |
@@ -288,6 +289,7 @@
 | 🟢 | Tom Clancy's Splinter Cell: Double Agent | `555307D7` | 📱 iOS | Playable | 🚀 Great | iPhone 13 Pro Max | 2026-11-14 |
 | 🟢 | Tomb Raider | `53510802` | 📱 iOS | Playable | 👌 OK | iPad (A16) | 2026-11-07 |
 | 🟢 | Tony Hawk's American Wasteland | `415607D4` | 📱 iOS | Playable | 🐢 Poor | iPad Pro 13-inch (M4) | 2026-05-21 |
+| 🟢 | Tony Hawk's Pro Skater 5 | `4156091B` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-12-18 |
 | 🟢 | Tony Hawk's Proving Ground | `415607F0` | 📱 iOS | Playable | 👌 OK | iPhone 15 | 2026-12-13 |
 | 🟢 | Top Spin 3 | `545407FF` | 📱 iOS | Playable | 👌 OK | iPad Pro 12.9-inch (M2) | 2026-06-24 |
 | 🟢 | Top Spin 4 | `54540859` | 📱 iOS | Playable | 🚀 Great | iPhone 15 Plus | 2026-11-24 |

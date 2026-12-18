@@ -12903,6 +12903,8 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-17",
+    "issueNumber": 921,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/921",
     "notes": "glitch",
     "reports": [
       {
@@ -29281,8 +29283,8 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-17",
-    "issueNumber": 778,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/778",
+    "issueNumber": 920,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/920",
     "notes": "60fps on duo",
     "reports": [
       {
@@ -63418,6 +63420,8 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-17",
+    "issueNumber": 914,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/914",
     "notes": "30 FPS w occasional stutters",
     "reports": [
       {
@@ -77771,6 +77775,8 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-17",
+    "issueNumber": 917,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/917",
     "notes": "60fps on duo",
     "reports": [
       {
@@ -88199,24 +88205,93 @@
     "titleIds": [
       "5841096A"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "macos"
+    ],
+    "lastReport": {
+      "device": "Mac Air M3 8gb",
+      "platform": "macos",
+      "osVersion": "27.3",
+      "arch": "arm64",
+      "gpuBackend": "msc"
+    },
+    "updatedAt": "2026-12-18",
+    "issueNumber": 925,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/925",
+    "notes": "Runs well, are times where shaders will compile mid race but does not pose a issue to your run. Its surprisingly smooth. haven't tested local multiplayer nor multiplayer",
+    "reports": [
+      {
+        "device": "Mac Air M3 8gb",
+        "platform": "macos",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msc",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-18",
+        "notes": "Runs well, are times where shaders will compile mid race but does not pose a issue to your run. Its surprisingly smooth. haven't tested local multiplayer nor multiplayer",
+        "screenshots": [],
+        "source": "github",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "Runs well, are times where shaders will compile mid race but does not pose a issue to your run. Its surprisingly smooth. haven't tested local multiplayer nor multiplayer",
+        "updatedAt": "2026-12-18",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "Mac Air M3 8gb",
+          "platform": "macos",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msc",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-18",
+          "notes": "Runs well, are times where shaders will compile mid race but does not pose a issue to your run. Its surprisingly smooth. haven't tested local multiplayer nor multiplayer",
+          "screenshots": [],
+          "source": "github",
+          "build": {
+            "appVersion": "2.4.1",
+            "buildNumber": "12502"
+          }
+        },
+        "bestReport": {
+          "device": "Mac Air M3 8gb",
+          "platform": "macos",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msc",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-18",
+          "notes": "Runs well, are times where shaders will compile mid race but does not pose a issue to your run. Its surprisingly smooth. haven't tested local multiplayer nor multiplayer",
+          "screenshots": [],
+          "source": "github",
+          "build": {
+            "appVersion": "2.4.1",
+            "buildNumber": "12502"
+          }
+        },
+        "device": "Mac Air M3 8gb",
+        "platform": "macos",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msc",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502"
+        }
       }
     }
   },
@@ -152869,6 +152944,8 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-17",
+    "issueNumber": 918,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/918",
     "notes": "60fps on duo",
     "reports": [
       {
@@ -166585,8 +166662,7 @@
     "perf": "great",
     "tags": [],
     "platforms": [
-      "ios",
-      "macos"
+      "ios"
     ],
     "lastReport": {
       "device": "iPhone19,4",
@@ -166596,8 +166672,8 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-17",
-    "issueNumber": 406,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/406",
+    "issueNumber": 916,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/916",
     "notes": "30fps on duo",
     "reports": [
       {
@@ -166617,41 +166693,16 @@
           "buildNumber": "12326",
           "commitShort": "0761cac73"
         }
-      },
-      {
-        "device": "MacBook Pro (M1)",
-        "platform": "macos",
-        "osVersion": "26.4.1",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "ingame",
-        "perf": "great",
-        "date": "2026-04-12",
-        "notes": "not yet marked as \"Playable\" as what was tested was getting in-game and moving around.  no noticeable graphical issues or performance issues (yet)",
-        "reportedTitleId": "4D5707D2",
-        "reportedTitle": "Stranglehold",
-        "screenshots": [
-          "https://github.com/user-attachments/assets/92708799-1534-4468-952d-d85ad81d1967"
-        ],
-        "submittedBy": "udance4ever",
-        "source": "github",
-        "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
-        }
       }
     ],
-    "screenshots": [
-      "https://github.com/user-attachments/assets/92708799-1534-4468-952d-d85ad81d1967"
-    ],
+    "screenshots": [],
     "summaries": {
       "all": {
         "status": "playable",
         "perf": "great",
         "notes": "30fps on duo",
         "updatedAt": "2026-12-17",
-        "reportCount": 2,
+        "reportCount": 1,
         "latestReport": {
           "device": "iPhone19,4",
           "platform": "ios",
@@ -178639,8 +178690,8 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-17",
-    "issueNumber": 726,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/726",
+    "issueNumber": 915,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/915",
     "notes": "Crash , вылетает при попытке запустить",
     "reports": [
       {
@@ -182098,24 +182149,97 @@
     "titleIds": [
       "4156091B"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 15",
+      "platform": "ios",
+      "osVersion": "27.2.1",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-18",
+    "issueNumber": 924,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/924",
+    "notes": "Kkk",
+    "reports": [
+      {
+        "device": "iPhone 15",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-18",
+        "notes": "Kkk",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12434",
+          "commitShort": "4c75deaf7"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "Kkk",
+        "updatedAt": "2026-12-18",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 15",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-18",
+          "notes": "Kkk",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.0",
+            "buildNumber": "12434",
+            "commitShort": "4c75deaf7"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 15",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-18",
+          "notes": "Kkk",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.0",
+            "buildNumber": "12434",
+            "commitShort": "4c75deaf7"
+          }
+        },
+        "device": "iPhone 15",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12434",
+          "commitShort": "4c75deaf7"
+        }
       }
     }
   },
