@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **482 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **483 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **312** · 🔵 In-Game: **63** · 🟡 Intro: **18** · 🟠 Loads: **43** · 🔴 Doesn't Boot: **46**
+> 🟢 Playable: **313** · 🔵 In-Game: **63** · 🟡 Intro: **18** · 🟠 Loads: **43** · 🔴 Doesn't Boot: **46**
 >
-> 📱 iOS: **451** · 🖥️ macOS: **51**
+> 📱 iOS: **452** · 🖥️ macOS: **51**
 
 ## Legend
 
@@ -130,7 +130,7 @@
 | 🟢 | Forza Horizon | `4D5309C9` | 📱 iOS | Playable | 🚀 Great | iPad (A16) | 2026-11-13 |
 | 🟢 | Forza Horizon 2 | `4D530AA4` | 📱 iOS | Playable | 🚀 Great | iPhone 14 | 2026-12-12 |
 | 🟢 | Forza Motorsport 2 | `4D5307EA` | 📱 iOS | Playable | 🚀 Great | iPad Air 11-inch (M3) | 2026-03-20 |
-| 🟢 | Forza Motorsport 4 | `4D530910` | 📱 iOS | Playable | 👌 OK | iPhone 17 Pro Max | 2026-03-17 |
+| 🟢 | Forza Motorsport 4 | `4D530910` | 📱 iOS | Playable | 👌 OK | iPad (A16) | 2026-12-19 |
 | 🟢 | Fruit Ninja Kinect | `58410B79` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-06-07 |
 | 🟢 | Full Auto | `534507D5` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-18 |
 | 🟢 | Gears of War | `4D5307D5` | 🖥️ macOS, 📱 iOS | Playable | 👌 OK | iPhone 16 Pro Max | 2026-06-23 |
@@ -267,6 +267,7 @@
 | 🟢 | Sonic Generations | `53450848` | 📱 iOS | Playable | 🚀 Great | iPhone 16 | 2026-03-28 |
 | 🟢 | Sonic the Hedgehog | `534507D6` | 📱 iOS | Playable | 👌 OK | iPhone 15 Pro Max | 2026-11-12 |
 | 🟢 | Sonic The Hedgehog 3 | `584109A3` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-06-07 |
+| 🟢 | Sonic the Hedgehog 4: Episode I | `58410A07` | 📱 iOS | Playable | 🚀 Great | iPhone Air | 2026-12-19 |
 | 🟢 | Sonic the Hedgehog 4: Episode II | `584111F2` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-05-15 |
 | 🟢 | Sonic Unleashed | `53450812` | 📱 iOS | Playable | 👌 OK | iPad 9 | 2026-04-30 |
 | 🟢 | Spec Ops - The Line | `54540843` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-18 |
