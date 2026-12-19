@@ -29199,96 +29199,96 @@
     "titleIds": [
       "4D5307DF"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone Air",
+      "device": "arm64",
       "platform": "ios",
-      "osVersion": "26.5.2",
+      "osVersion": "27.2",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-08-13",
-    "issueNumber": 651,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/651",
-    "notes": "Just a black screen",
+    "updatedAt": "2026-12-19",
+    "issueNumber": 964,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/964",
+    "notes": "Perfect execution.",
     "reports": [
       {
-        "device": "iPhone Air",
+        "device": "arm64",
         "platform": "ios",
-        "osVersion": "26.5.2",
+        "osVersion": "27.2",
         "arch": "arm64",
         "gpuBackend": "msl",
-        "status": "nothing",
-        "perf": "n/a",
-        "date": "2026-08-13",
-        "notes": "Just a black screen",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-19",
+        "notes": "Perfect execution.",
         "screenshots": [],
         "source": "app",
         "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
         }
       }
     ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "nothing",
-        "perf": "n/a",
-        "notes": "Just a black screen",
-        "updatedAt": "2026-08-13",
+        "status": "playable",
+        "perf": "great",
+        "notes": "Perfect execution.",
+        "updatedAt": "2026-12-19",
         "reportCount": 1,
         "latestReport": {
-          "device": "iPhone Air",
+          "device": "arm64",
           "platform": "ios",
-          "osVersion": "26.5.2",
+          "osVersion": "27.2",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-08-13",
-          "notes": "Just a black screen",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-19",
+          "notes": "Perfect execution.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
         "bestReport": {
-          "device": "iPhone Air",
+          "device": "arm64",
           "platform": "ios",
-          "osVersion": "26.5.2",
+          "osVersion": "27.2",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-08-13",
-          "notes": "Just a black screen",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-19",
+          "notes": "Perfect execution.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
-        "device": "iPhone Air",
+        "device": "arm64",
         "platform": "ios",
-        "osVersion": "26.5.2",
+        "osVersion": "27.2",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
         }
       }
     }
@@ -35328,57 +35328,21 @@
         }
       },
       {
-        "device": "iPhone19,4",
+        "device": "iPad Air 13-inch (M3)",
         "platform": "ios",
-        "osVersion": "27.3",
+        "osVersion": "27.4",
         "arch": "arm64",
         "gpuBackend": "msl",
         "status": "playable",
         "perf": "great",
-        "date": "2026-12-16",
-        "notes": "60fps",
+        "date": "2026-12-19",
+        "notes": "60 FPS, No Audio Glitches, & Works Great. Definitely you gotta play this!!!",
         "screenshots": [],
         "source": "app",
         "build": {
           "appVersion": "2.3.5",
           "buildNumber": "12326",
           "commitShort": "0761cac73"
-        }
-      },
-      {
-        "device": "iPhone 15 Pro Max",
-        "platform": "ios",
-        "osVersion": "27.2.1",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "great",
-        "date": "2026-12-08",
-        "notes": "Podría mejorar pero no hay muchos ajustes gráficos",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
-        }
-      },
-      {
-        "device": "iPhone 16 Pro Max",
-        "platform": "ios",
-        "osVersion": "27.2.1",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "great",
-        "date": "2026-11-24",
-        "notes": "Plays good when once launched needs to be launched several times though still good and playable",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "2.3.3",
-          "buildNumber": "11940",
-          "commitShort": "77cc1358b"
         }
       },
       {
@@ -35409,7 +35373,7 @@
         "perf": "great",
         "notes": "Plays great but the shaders makes it slow and has FPS drops but it works great",
         "updatedAt": "2026-12-19",
-        "reportCount": 5,
+        "reportCount": 3,
         "latestReport": {
           "device": "iPhone 17 Pro",
           "platform": "ios",
@@ -37327,24 +37291,6 @@
           "buildNumber": "12502",
           "commitShort": "c60adae7b"
         }
-      },
-      {
-        "device": "iPhone 16",
-        "platform": "ios",
-        "osVersion": "18.3.1",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "great",
-        "date": "2026-07-15",
-        "notes": "Totalmente jogável, experiencia incrível 🤩",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
-        }
       }
     ],
     "screenshots": [
@@ -37356,7 +37302,7 @@
         "perf": "great",
         "notes": "No bugs that I have seen",
         "updatedAt": "2026-12-19",
-        "reportCount": 2,
+        "reportCount": 1,
         "latestReport": {
           "device": "iPhone 17 Pro",
           "platform": "ios",
@@ -66812,96 +66758,96 @@
     "titleIds": [
       "454107EF"
     ],
-    "status": "ingame",
+    "status": "playable",
     "perf": "ok",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 13 Pro Max",
+      "device": "iPad Air 13-inch (M3)",
       "platform": "ios",
-      "osVersion": "27.2.1",
+      "osVersion": "27.4",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-26",
-    "issueNumber": 844,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/844",
-    "notes": "you can play it but it frequently flickers",
+    "updatedAt": "2026-12-19",
+    "issueNumber": 963,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/963",
+    "notes": "Works very well, but some flicks sometimes but it works great!",
     "reports": [
       {
-        "device": "iPhone 13 Pro Max",
+        "device": "iPad Air 13-inch (M3)",
         "platform": "ios",
-        "osVersion": "27.2.1",
+        "osVersion": "27.4",
         "arch": "arm64",
         "gpuBackend": "msl",
-        "status": "ingame",
+        "status": "playable",
         "perf": "ok",
-        "date": "2026-11-26",
-        "notes": "you can play it but it frequently flickers",
+        "date": "2026-12-19",
+        "notes": "Works very well, but some flicks sometimes but it works great!",
         "screenshots": [],
         "source": "app",
         "build": {
           "appVersion": "2.3.5",
-          "buildNumber": "12324",
-          "commitShort": "0c5630661"
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "ingame",
+        "status": "playable",
         "perf": "ok",
-        "notes": "you can play it but it frequently flickers",
-        "updatedAt": "2026-11-26",
+        "notes": "Works very well, but some flicks sometimes but it works great!",
+        "updatedAt": "2026-12-19",
         "reportCount": 1,
         "latestReport": {
-          "device": "iPhone 13 Pro Max",
+          "device": "iPad Air 13-inch (M3)",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.4",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
+          "status": "playable",
           "perf": "ok",
-          "date": "2026-11-26",
-          "notes": "you can play it but it frequently flickers",
+          "date": "2026-12-19",
+          "notes": "Works very well, but some flicks sometimes but it works great!",
           "screenshots": [],
           "source": "app",
           "build": {
             "appVersion": "2.3.5",
-            "buildNumber": "12324",
-            "commitShort": "0c5630661"
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 13 Pro Max",
+          "device": "iPad Air 13-inch (M3)",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.4",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
+          "status": "playable",
           "perf": "ok",
-          "date": "2026-11-26",
-          "notes": "you can play it but it frequently flickers",
+          "date": "2026-12-19",
+          "notes": "Works very well, but some flicks sometimes but it works great!",
           "screenshots": [],
           "source": "app",
           "build": {
             "appVersion": "2.3.5",
-            "buildNumber": "12324",
-            "commitShort": "0c5630661"
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 13 Pro Max",
+        "device": "iPad Air 13-inch (M3)",
         "platform": "ios",
-        "osVersion": "27.2.1",
+        "osVersion": "27.4",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
           "appVersion": "2.3.5",
-          "buildNumber": "12324",
-          "commitShort": "0c5630661"
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
@@ -78718,6 +78664,24 @@
         }
       },
       {
+        "device": "iPad Air 13-inch (M3)",
+        "platform": "ios",
+        "osVersion": "27.4",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-19",
+        "notes": "Runs Great! Sometimes it goes down at 30 FPS & Audio Bugs, But still Playable!",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
+      {
         "device": "iPhone 17",
         "platform": "ios",
         "osVersion": "27.2",
@@ -78867,7 +78831,7 @@
         "perf": "poor",
         "notes": "It runs poorly but the game is playable without major glitches",
         "updatedAt": "2026-12-19",
-        "reportCount": 8,
+        "reportCount": 9,
         "latestReport": {
           "device": "iPhone 13 Pro Max",
           "platform": "ios",
@@ -112163,24 +112127,6 @@
         }
       },
       {
-        "device": "iPhone 14 Pro",
-        "platform": "ios",
-        "osVersion": "27.0",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "great",
-        "date": "2026-11-10",
-        "notes": "Playable",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "2.3.1",
-          "buildNumber": "11662",
-          "commitShort": "cf7c7ee45"
-        }
-      },
-      {
         "device": "iPhone 14 Pro Max",
         "platform": "ios",
         "osVersion": "26.3",
@@ -112214,7 +112160,7 @@
         "perf": "great",
         "notes": "Works great I havn't seen any issues",
         "updatedAt": "2026-12-19",
-        "reportCount": 5,
+        "reportCount": 4,
         "latestReport": {
           "device": "iPhone 17 Pro",
           "platform": "ios",
@@ -117467,24 +117413,6 @@
           "buildNumber": "12502",
           "commitShort": "c60adae7b"
         }
-      },
-      {
-        "device": "iPhone 14 Pro Max",
-        "platform": "ios",
-        "osVersion": "16.5",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "great",
-        "date": "2026-03-25",
-        "notes": "No visible issues",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "0.9.2",
-          "buildNumber": "9321",
-          "commitShort": "6228dab43"
-        }
       }
     ],
     "screenshots": [],
@@ -117494,7 +117422,7 @@
         "perf": "great",
         "notes": "I didn't see any issues",
         "updatedAt": "2026-12-19",
-        "reportCount": 2,
+        "reportCount": 1,
         "latestReport": {
           "device": "iPhone 17 Pro",
           "platform": "ios",
@@ -121540,24 +121468,6 @@
           "buildNumber": "12502",
           "commitShort": "c60adae7b"
         }
-      },
-      {
-        "device": "iPad Pro 12.9-inch (M2)",
-        "platform": "ios",
-        "osVersion": "26.1",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "ingame",
-        "perf": "poor",
-        "date": "2026-03-16",
-        "notes": "The world isn’t rendered correctly, basically all black. Took several attempts to get it working",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9320",
-          "commitShort": "3d70b7b41a"
-        }
       }
     ],
     "screenshots": [
@@ -121569,7 +121479,7 @@
         "perf": "great",
         "notes": "Runs well overall, with minor rendering glitches and occasional texture flickering.",
         "updatedAt": "2026-12-19",
-        "reportCount": 2,
+        "reportCount": 1,
         "latestReport": {
           "device": "iPad Pro 11-inch (M4)",
           "platform": "ios",
@@ -159772,7 +159682,10 @@
         "perf": "great",
         "date": "2026-12-19",
         "notes": "Tested the Sonic & Sega All-Stars Racing with Banjo-Kazooie (USA, Europe) (Rev 1) ISO on an M1 Pro (32 GB), macOS 26.5.2, Release build 2.4.2 (12542), default settings, 1x resolution, Xbox-style gamepad.\n\n- Boots straight into menus and races. Played about 10 minutes with no crashes or hangs (36k+ guest frames).\n- Controller input works.\n- Audio (PHASE backend) is clean: 0 underruns logged.\n- Speed stays near full. There are short hitches the first time a new shader is seen (async pipeline compile with a vertex-only placeholder), and they go away once the cache is warm.\n- Missing XInputdFF* force-feedback exports (ordinals 0x282 to 0x289) and XamInputGetUserVibrationLevel, so rumble probably doesn't work. Gameplay isn't affected.\n- One unimplemented extern call: XCustomSetAction (harmless).\n- At boot there is a one-time GuestScheduler watchdog warning (\"no guest frame presented in 2000 ticks\"). It recovers by itself.\n- Pausing and resuming when the window is backgrounded or foregrounded works.",
+        "reportedTitleId": "53450815",
+        "reportedTitle": "Sonic & SEGA All-Stars Racing with Banjo-Kazooie",
         "screenshots": [],
+        "submittedBy": "whendoesghstopmefromhavingoldcommits",
         "source": "github",
         "build": {
           "appVersion": "2.4.2",
@@ -159799,7 +159712,10 @@
           "perf": "great",
           "date": "2026-12-19",
           "notes": "Tested the Sonic & Sega All-Stars Racing with Banjo-Kazooie (USA, Europe) (Rev 1) ISO on an M1 Pro (32 GB), macOS 26.5.2, Release build 2.4.2 (12542), default settings, 1x resolution, Xbox-style gamepad.\n\n- Boots straight into menus and races. Played about 10 minutes with no crashes or hangs (36k+ guest frames).\n- Controller input works.\n- Audio (PHASE backend) is clean: 0 underruns logged.\n- Speed stays near full. There are short hitches the first time a new shader is seen (async pipeline compile with a vertex-only placeholder), and they go away once the cache is warm.\n- Missing XInputdFF* force-feedback exports (ordinals 0x282 to 0x289) and XamInputGetUserVibrationLevel, so rumble probably doesn't work. Gameplay isn't affected.\n- One unimplemented extern call: XCustomSetAction (harmless).\n- At boot there is a one-time GuestScheduler watchdog warning (\"no guest frame presented in 2000 ticks\"). It recovers by itself.\n- Pausing and resuming when the window is backgrounded or foregrounded works.",
+          "reportedTitleId": "53450815",
+          "reportedTitle": "Sonic & SEGA All-Stars Racing with Banjo-Kazooie",
           "screenshots": [],
+          "submittedBy": "whendoesghstopmefromhavingoldcommits",
           "source": "github",
           "build": {
             "appVersion": "2.4.2",
@@ -159817,7 +159733,10 @@
           "perf": "great",
           "date": "2026-12-19",
           "notes": "Tested the Sonic & Sega All-Stars Racing with Banjo-Kazooie (USA, Europe) (Rev 1) ISO on an M1 Pro (32 GB), macOS 26.5.2, Release build 2.4.2 (12542), default settings, 1x resolution, Xbox-style gamepad.\n\n- Boots straight into menus and races. Played about 10 minutes with no crashes or hangs (36k+ guest frames).\n- Controller input works.\n- Audio (PHASE backend) is clean: 0 underruns logged.\n- Speed stays near full. There are short hitches the first time a new shader is seen (async pipeline compile with a vertex-only placeholder), and they go away once the cache is warm.\n- Missing XInputdFF* force-feedback exports (ordinals 0x282 to 0x289) and XamInputGetUserVibrationLevel, so rumble probably doesn't work. Gameplay isn't affected.\n- One unimplemented extern call: XCustomSetAction (harmless).\n- At boot there is a one-time GuestScheduler watchdog warning (\"no guest frame presented in 2000 ticks\"). It recovers by itself.\n- Pausing and resuming when the window is backgrounded or foregrounded works.",
+          "reportedTitleId": "53450815",
+          "reportedTitle": "Sonic & SEGA All-Stars Racing with Banjo-Kazooie",
           "screenshots": [],
+          "submittedBy": "whendoesghstopmefromhavingoldcommits",
           "source": "github",
           "build": {
             "appVersion": "2.4.2",

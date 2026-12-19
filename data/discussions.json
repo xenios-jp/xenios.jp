@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:33:59.349Z",
+  "generatedAt": "2026-12-19T22:17:25.470Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -5232,6 +5232,124 @@
         }
       ]
     },
+    "4D5307DF": {
+      "titleId": "4D5307DF",
+      "issueNumber": 964,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/964",
+      "updatedAt": "2026-12-19",
+      "entries": [
+        {
+          "id": "issue-964",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/964",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-19",
+          "createdAtMs": 1797718134000,
+          "issueNumber": 964,
+          "excerpt": "Perfect execution.",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "arm64",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "`c60adae7b`"
+          }
+        },
+        {
+          "id": "issue-651",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/651",
+          "author": "xenios-jp",
+          "createdAt": "2026-08-13",
+          "createdAtMs": 1786660040000,
+          "issueNumber": 651,
+          "excerpt": "Just a black screen",
+          "images": [],
+          "meta": {
+            "status": "nothing",
+            "perf": "n/a",
+            "device": "iPhone Air",
+            "platform": "iOS",
+            "osVersion": "iOS 26.5.2",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "1.0.1",
+            "buildNumber": "9288",
+            "buildStage": "stable",
+            "commitShort": "`056d2f64d`"
+          }
+        },
+        {
+          "id": "issue-206",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/206",
+          "author": "vivat-concordia",
+          "createdAt": "2026-03-11",
+          "createdAtMs": 1773247976000,
+          "issueNumber": 206,
+          "excerpt": "It runs smoothly, but occasionally stutters. During some cutscenes, the visuals look like The Matrix, and the frame rate drops noticeably. During gameplay, the colors sometimes (probably when the camera overlaps something) also skew to a greenish something. If you ignore these issues, the game is probably (more testing is needed) even playable from start to finish.",
+          "images": [],
+          "meta": {}
+        }
+      ]
+    },
+    "454107EF": {
+      "titleId": "454107EF",
+      "issueNumber": 963,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/963",
+      "updatedAt": "2026-12-19",
+      "entries": [
+        {
+          "id": "issue-963",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/963",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-19",
+          "createdAtMs": 1797713791000,
+          "issueNumber": 963,
+          "excerpt": "Works very well, but some flicks sometimes but it works great!",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "ok",
+            "device": "iPad Air 13-inch (M3)",
+            "platform": "iOS",
+            "osVersion": "iOS 27.4",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        },
+        {
+          "id": "issue-844",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/844",
+          "author": "xenios-jp",
+          "createdAt": "2026-11-26",
+          "createdAtMs": 1795691786000,
+          "issueNumber": 844,
+          "excerpt": "you can play it but it frequently flickers",
+          "images": [],
+          "meta": {
+            "status": "ingame",
+            "perf": "ok",
+            "device": "iPhone 13 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12324",
+            "commitShort": "`0c5630661`"
+          }
+        }
+      ]
+    },
     "4D530A81": {
       "titleId": "4D530A81",
       "issueNumber": 961,
@@ -5389,6 +5507,28 @@
       "updatedAt": "2026-12-19",
       "entries": [
         {
+          "id": "comment-7875637491",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/960#issuecomment-7875637491",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-19",
+          "createdAtMs": 1797718378000,
+          "issueNumber": 960,
+          "excerpt": "60 FPS, No Audio Glitches, & Works Great. Definitely you gotta play this!!!",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPad Air 13-inch (M3)",
+            "platform": "iOS",
+            "osVersion": "iOS 27.4",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        },
+        {
           "id": "issue-960",
           "type": "issue",
           "url": "https://github.com/xenios-jp/game-compatibility/issues/960",
@@ -5496,30 +5636,6 @@
             "appVersion": "2.3.3",
             "buildNumber": "11940",
             "commitShort": "`77cc1358b`"
-          }
-        },
-        {
-          "id": "issue-731",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/731",
-          "author": "xenios-jp",
-          "createdAt": "2026-11-01",
-          "createdAtMs": 1793495256000,
-          "issueNumber": 731,
-          "excerpt": "O jogo crachá nem abre",
-          "images": [],
-          "meta": {
-            "status": "ingame",
-            "perf": "poor",
-            "device": "iPhone 14 Pro",
-            "platform": "iOS",
-            "osVersion": "iOS 27.2",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "buildStage": "stable",
-            "commitShort": "`57c3ca140`"
           }
         }
       ]
@@ -7605,6 +7721,28 @@
       "updatedAt": "2026-12-19",
       "entries": [
         {
+          "id": "comment-7874527648",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/912#issuecomment-7874527648",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-19",
+          "createdAtMs": 1797713609000,
+          "issueNumber": 912,
+          "excerpt": "Runs Great! Sometimes it goes down at 30 FPS & Audio Bugs, But still Playable!",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "ok",
+            "device": "iPad Air 13-inch (M3)",
+            "platform": "iOS",
+            "osVersion": "iOS 27.4",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        },
+        {
           "id": "comment-7865842523",
           "type": "comment",
           "url": "https://github.com/xenios-jp/game-compatibility/issues/912#issuecomment-7865842523",
@@ -7712,28 +7850,6 @@
             "appVersion": "2.3.2",
             "buildNumber": "11934",
             "commitShort": "`5533fbfd1`"
-          }
-        },
-        {
-          "id": "comment-6749408865",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/667#issuecomment-6749408865",
-          "author": "xenios-jp",
-          "createdAt": "2026-11-09",
-          "createdAtMs": 1794252677000,
-          "issueNumber": 667,
-          "excerpt": "Expected stuttering, but was fluent.",
-          "images": [],
-          "meta": {
-            "status": "playable",
-            "perf": "great",
-            "device": "iPhone 17 Pro Max",
-            "platform": "iOS",
-            "osVersion": "iOS 27.2",
-            "gpuBackend": "MSL",
-            "appVersion": "2.3.1",
-            "buildNumber": "11662",
-            "commitShort": "`cf7c7ee45`"
           }
         }
       ]
@@ -10414,36 +10530,6 @@
             "buildNumber": "9730",
             "buildStage": "stable",
             "commitShort": "`57c3ca140`"
-          }
-        }
-      ]
-    },
-    "454107EF": {
-      "titleId": "454107EF",
-      "issueNumber": 844,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/844",
-      "updatedAt": "2026-11-26",
-      "entries": [
-        {
-          "id": "issue-844",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/844",
-          "author": "xenios-jp",
-          "createdAt": "2026-11-26",
-          "createdAtMs": 1795691786000,
-          "issueNumber": 844,
-          "excerpt": "you can play it but it frequently flickers",
-          "images": [],
-          "meta": {
-            "status": "ingame",
-            "perf": "ok",
-            "device": "iPhone 13 Pro Max",
-            "platform": "iOS",
-            "osVersion": "iOS 27.2.1",
-            "gpuBackend": "MSL",
-            "appVersion": "2.3.5",
-            "buildNumber": "12324",
-            "commitShort": "`0c5630661`"
           }
         }
       ]
@@ -16708,50 +16794,6 @@
             "buildStage": "stable",
             "commitShort": "`056d2f64d`"
           }
-        }
-      ]
-    },
-    "4D5307DF": {
-      "titleId": "4D5307DF",
-      "issueNumber": 651,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/651",
-      "updatedAt": "2026-08-13",
-      "entries": [
-        {
-          "id": "issue-651",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/651",
-          "author": "xenios-jp",
-          "createdAt": "2026-08-13",
-          "createdAtMs": 1786660040000,
-          "issueNumber": 651,
-          "excerpt": "Just a black screen",
-          "images": [],
-          "meta": {
-            "status": "nothing",
-            "perf": "n/a",
-            "device": "iPhone Air",
-            "platform": "iOS",
-            "osVersion": "iOS 26.5.2",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "buildStage": "stable",
-            "commitShort": "`056d2f64d`"
-          }
-        },
-        {
-          "id": "issue-206",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/206",
-          "author": "vivat-concordia",
-          "createdAt": "2026-03-11",
-          "createdAtMs": 1773247976000,
-          "issueNumber": 206,
-          "excerpt": "It runs smoothly, but occasionally stutters. During some cutscenes, the visuals look like The Matrix, and the frame rate drops noticeably. During gameplay, the colors sometimes (probably when the camera overlaps something) also skew to a greenish something. If you ignore these issues, the game is probably (more testing is needed) even playable from start to finish.",
-          "images": [],
-          "meta": {}
         }
       ]
     },

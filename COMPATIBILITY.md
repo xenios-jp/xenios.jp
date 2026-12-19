@@ -2,7 +2,7 @@
 
 > **487 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **316** · 🔵 In-Game: **64** · 🟡 Intro: **18** · 🟠 Loads: **43** · 🔴 Doesn't Boot: **46**
+> 🟢 Playable: **318** · 🔵 In-Game: **63** · 🟡 Intro: **18** · 🟠 Loads: **43** · 🔴 Doesn't Boot: **45**
 >
 > 📱 iOS: **456** · 🖥️ macOS: **51**
 
@@ -52,6 +52,7 @@
 | 🟢 | Bionic Commando | `434307DD` | 📱 iOS | Playable | 🚀 Great | iPad Pro 12.9-inch (M2) | 2026-10-11 |
 | 🟢 | Bioshock | `545407D8` | 📱 iOS | Playable | 🚀 Great | iPad Pro 13-inch (M4) | 2026-06-22 |
 | 🟢 | Blitz The League | `4D5707D4` | 📱 iOS | Playable | 🐢 Poor | iPhone 16e | 2026-12-12 |
+| 🟢 | Blue Dragon | `4D5307DF` | 📱 iOS | Playable | 🚀 Great | arm64 | 2026-12-19 |
 | 🟢 | Blur | `41560845` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-17 |
 | 🟢 | Bomberman Battlefest | `584109B2` | 📱 iOS | Playable | 🐢 Poor | iPhone 15 | 2026-03-25 |
 | 🟢 | Bomberman Live | `5841083F` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-06-07 |
@@ -121,6 +122,7 @@
 | 🟢 | Far Cry 2 | `55530810` | 📱 iOS | Playable | 🐢 Poor | iPhone 16 | 2026-03-10 |
 | 🟢 | Farming Simulator 15 | `464507E1` | 📱 iOS | Playable | 👌 OK | iPhone 16e | 2026-10-09 |
 | 🟢 | FIFA 06: Road to FIFA World Cup | `454107D7` | 📱 iOS | Playable | 👌 OK | iPhone 13 Pro Max | 2026-11-26 |
+| 🟢 | FIFA 07 | `454107EF` | 📱 iOS | Playable | 👌 OK | iPad Air 13-inch (M3) | 2026-12-19 |
 | 🟢 | FIFA 12 | `45410967` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-28 |
 | 🟢 | FIFA 15 | `454109DB` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-21 |
 | 🟢 | Fight Night Champion | `45410915` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-17 |
@@ -355,7 +357,6 @@
 | 🔵 | Fable 3 | `4D5308D6` | 📱 iOS | In-Game | 🐢 Poor | iPhone 15 Pro Max | 2026-03-09 |
 | 🔵 | Fable Anniversary | `4D530A87` | 📱 iOS | In-Game | 🐢 Poor | iPhone 16 Pro Max | 2026-03-09 |
 | 🔵 | Far Cry 3 | `5553088C` | 📱 iOS | In-Game | 🐢 Poor | iPhone 14 Pro | 2026-11-08 |
-| 🔵 | FIFA 07 | `454107EF` | 📱 iOS | In-Game | 👌 OK | iPhone 13 Pro Max | 2026-11-26 |
 | 🔵 | FIFA 14 | `454109C3` | 📱 iOS | In-Game | 👌 OK | iPad Pro 11-inch (M4) | 2026-07-10 |
 | 🔵 | FIFA 16 | `454109EE` | 📱 iOS | In-Game | 👌 OK | iPhone 14 Pro Max | 2026-03-08 |
 | 🔵 | FIFA 19 | `454109F9` | 📱 iOS | In-Game | 🐢 Poor | iPad Air gen 6 (M2) | 2026-07-19 |
@@ -465,7 +466,6 @@
 | 🔴 | ACE COMBAT 6 Fires of Liberation | `4E4D07D1` | 📱 iOS | Doesn't Boot | ➖ N/A | iPad Pro 11 inch 5th Gen | 2026-05-20 |
 | 🔴 | Backbreaker Vengeance | `58410B39` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 17 Pro Max | 2026-07-18 |
 | 🔴 | Bionicle Heroes | `534307E2` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 12 Pro Max | 2026-10-11 |
-| 🔴 | Blue Dragon | `4D5307DF` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone Air | 2026-08-13 |
 | 🔴 | F1 2012 | `434D0847` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 17 Pro Max | 2026-06-09 |
 | 🔴 | Far Cry: Instincts Predator | `555307DC` | 🖥️ macOS | Doesn't Boot | ➖ N/A | Mac Mini (M1) (Base Model) | 2026-03-16 |
 | 🔴 | FIFA 09 | `4541085B` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16 Pro | 2026-07-25 |
