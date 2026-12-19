@@ -71913,8 +71913,8 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-19",
-    "issueNumber": 284,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/284",
+    "issueNumber": 952,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/952",
     "notes": "25-30 FPS w some audio stuttering",
     "reports": [
       {
@@ -71934,24 +71934,6 @@
           "buildNumber": "12502",
           "commitShort": "c60adae7b"
         }
-      },
-      {
-        "device": "iPhone 17 Pro Max",
-        "platform": "ios",
-        "osVersion": "26.3.1",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "ok",
-        "date": "2026-03-17",
-        "notes": "Some minor stutters, overall very smooth, and slight visual errors",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
-        }
       }
     ],
     "screenshots": [
@@ -71964,7 +71946,7 @@
         "perf": "ok",
         "notes": "25-30 FPS w some audio stuttering",
         "updatedAt": "2026-12-19",
-        "reportCount": 2,
+        "reportCount": 1,
         "latestReport": {
           "device": "iPad (A16)",
           "platform": "ios",
@@ -78663,24 +78645,42 @@
       "545407F2"
     ],
     "status": "playable",
-    "perf": "great",
+    "perf": "poor",
     "tags": [],
     "platforms": [
       "ios",
       "macos"
     ],
     "lastReport": {
-      "device": "iPhone 17",
+      "device": "iPhone 13 Pro Max",
       "platform": "ios",
-      "osVersion": "27.2",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-19",
     "issueNumber": 41,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/41",
-    "notes": "Works well on iPhone 17 basic version I advise everyone",
+    "notes": "It runs poorly but the game is playable without major glitches",
     "reports": [
+      {
+        "device": "iPhone 13 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "poor",
+        "date": "2026-12-19",
+        "notes": "It runs poorly but the game is playable without major glitches",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      },
       {
         "device": "iPhone 17",
         "platform": "ios",
@@ -78828,55 +78828,55 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "great",
-        "notes": "Works well on iPhone 17 basic version I advise everyone",
-        "updatedAt": "2026-12-17",
-        "reportCount": 7,
+        "perf": "poor",
+        "notes": "It runs poorly but the game is playable without major glitches",
+        "updatedAt": "2026-12-19",
+        "reportCount": 8,
         "latestReport": {
-          "device": "iPhone 17",
+          "device": "iPhone 13 Pro Max",
           "platform": "ios",
-          "osVersion": "27.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-12-17",
-          "notes": "Works well on iPhone 17 basic version I advise everyone",
+          "perf": "poor",
+          "date": "2026-12-19",
+          "notes": "It runs poorly but the game is playable without major glitches",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
         "bestReport": {
-          "device": "iPhone 17",
+          "device": "iPhone 13 Pro Max",
           "platform": "ios",
-          "osVersion": "27.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-12-17",
-          "notes": "Works well on iPhone 17 basic version I advise everyone",
+          "perf": "poor",
+          "date": "2026-12-19",
+          "notes": "It runs poorly but the game is playable without major glitches",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
-        "device": "iPhone 17",
+        "device": "iPhone 13 Pro Max",
         "platform": "ios",
-        "osVersion": "27.2",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
         }
       }
     }
@@ -160213,6 +160213,8 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-19",
+    "issueNumber": 951,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/951",
     "notes": "Runs at 58-60 FPS entirely and occasionally fps drops when there’s too much going on but other than that it’s smooth",
     "reports": [
       {
@@ -175467,33 +175469,33 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16 Pro Max",
+      "device": "iPhone 16e",
       "platform": "ios",
-      "osVersion": "27.0.1",
+      "osVersion": "27.0",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-06",
-    "issueNumber": 741,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/741",
-    "notes": "The game graphic is too glitchy and cant load contents properly, even the game loads completely",
+    "updatedAt": "2026-12-19",
+    "issueNumber": 953,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/953",
+    "notes": "the game loaded but there were glitches all over the screen when the the game started",
     "reports": [
       {
-        "device": "iPhone 16 Pro Max",
+        "device": "iPhone 16e",
         "platform": "ios",
-        "osVersion": "27.0.1",
+        "osVersion": "27.0",
         "arch": "arm64",
         "gpuBackend": "msl",
         "status": "loads",
         "perf": "poor",
-        "date": "2026-11-06",
-        "notes": "The game graphic is too glitchy and cant load contents properly, even the game loads completely",
+        "date": "2026-12-19",
+        "notes": "the game loaded but there were glitches all over the screen when the the game started",
         "screenshots": [],
         "source": "app",
         "build": {
-          "appVersion": "2.2.4",
-          "buildNumber": "11500",
-          "commitShort": "bef950648"
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
         }
       }
     ],
@@ -175502,54 +175504,54 @@
       "all": {
         "status": "loads",
         "perf": "poor",
-        "notes": "The game graphic is too glitchy and cant load contents properly, even the game loads completely",
-        "updatedAt": "2026-11-06",
+        "notes": "the game loaded but there were glitches all over the screen when the the game started",
+        "updatedAt": "2026-12-19",
         "reportCount": 1,
         "latestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone 16e",
           "platform": "ios",
-          "osVersion": "27.0.1",
+          "osVersion": "27.0",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "loads",
           "perf": "poor",
-          "date": "2026-11-06",
-          "notes": "The game graphic is too glitchy and cant load contents properly, even the game loads completely",
+          "date": "2026-12-19",
+          "notes": "the game loaded but there were glitches all over the screen when the the game started",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.2.4",
-            "buildNumber": "11500",
-            "commitShort": "bef950648"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
         "bestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone 16e",
           "platform": "ios",
-          "osVersion": "27.0.1",
+          "osVersion": "27.0",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "loads",
           "perf": "poor",
-          "date": "2026-11-06",
-          "notes": "The game graphic is too glitchy and cant load contents properly, even the game loads completely",
+          "date": "2026-12-19",
+          "notes": "the game loaded but there were glitches all over the screen when the the game started",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.2.4",
-            "buildNumber": "11500",
-            "commitShort": "bef950648"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
-        "device": "iPhone 16 Pro Max",
+        "device": "iPhone 16e",
         "platform": "ios",
-        "osVersion": "27.0.1",
+        "osVersion": "27.0",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.2.4",
-          "buildNumber": "11500",
-          "commitShort": "bef950648"
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
         }
       }
     }
