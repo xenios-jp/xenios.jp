@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **489 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **490 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **318** · 🔵 In-Game: **64** · 🟡 Intro: **18** · 🟠 Loads: **43** · 🔴 Doesn't Boot: **46**
+> 🟢 Playable: **319** · 🔵 In-Game: **64** · 🟡 Intro: **18** · 🟠 Loads: **43** · 🔴 Doesn't Boot: **46**
 >
-> 📱 iOS: **458** · 🖥️ macOS: **51**
+> 📱 iOS: **459** · 🖥️ macOS: **51**
 
 ## Legend
 
@@ -67,8 +67,8 @@
 | 🟢 | Call of Duty 3 | `415607E1` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-11-08 |
 | 🟢 | Call of Duty 4: Modern Warfare | `415607E6` | 📱 iOS | Playable | 🚀 Great | iPad Air 11-inch (M2) | 2026-11-07 |
 | 🟢 | Call of Duty Classic | `58410957` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-09-27 |
-| 🟢 | Call of Duty: Black Ops | `41560855` | 📱 iOS | Playable | 👌 OK | iPhone 17 Pro Max | 2026-11-16 |
-| 🟢 | Call of Duty: Black Ops II | `415608C3` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro | 2026-12-19 |
+| 🟢 | Call of Duty: Black Ops | `41560855` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Pro Max | 2026-12-20 |
+| 🟢 | Call of Duty: Black Ops II | `415608C3` | 📱 iOS | Playable | 🚀 Great | iPhone 13 | 2026-12-20 |
 | 🟢 | Call of Duty: Black Ops III | `4156091D` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-19 |
 | 🟢 | Call Of Duty: Modern Warfare 3 | `415608CB` | 📱 iOS | Playable | 👌 OK | iPhone 16 | 2026-07-07 |
 | 🟢 | Call Of Duty: World At War | `4156081C` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-18 |
@@ -267,6 +267,7 @@
 | 🟢 | Skate 2 | `4541087F` | 📱 iOS | Playable | 🐢 Poor | iPhone 15 | 2026-12-17 |
 | 🟢 | Skate 3 | `454108E6` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-12-16 |
 | 🟢 | Sleeping Dogs | `53510811` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-16 |
+| 🟢 | Sniper Ghost Warrior 2 | `435907D4` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Pro Max | 2026-12-20 |
 | 🟢 | Sonic & SEGA All-Stars Racing | `53450815` | 🖥️ macOS | Playable | 🚀 Great | MacBook Pro M1 Pro (32 GB) | 2026-12-19 |
 | 🟢 | Sonic Generations | `53450848` | 📱 iOS | Playable | 🚀 Great | iPhone 16 | 2026-03-28 |
 | 🟢 | Sonic the Hedgehog | `534507D6` | 📱 iOS | Playable | 👌 OK | iPhone 15 Pro Max | 2026-11-12 |

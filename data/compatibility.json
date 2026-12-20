@@ -35167,23 +35167,41 @@
       "4156889D"
     ],
     "status": "playable",
-    "perf": "ok",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17 Pro Max",
+      "device": "iPhone 14 Pro Max",
       "platform": "ios",
-      "osVersion": "27.3",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-16",
+    "updatedAt": "2026-12-20",
     "issueNumber": 45,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/45",
-    "notes": "It’s playable just some graphical glitches here and there.",
+    "notes": "14 pro max , game normal",
     "reports": [
+      {
+        "device": "iPhone 14 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-20",
+        "notes": "14 pro max , game normal",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.4",
+          "buildNumber": "12561",
+          "commitShort": "268863e64"
+        }
+      },
       {
         "device": "iPhone 17 Pro Max",
         "platform": "ios",
@@ -35243,59 +35261,61 @@
         }
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/41560855/1797763358027-1.jpg"
+    ],
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "ok",
-        "notes": "It’s playable just some graphical glitches here and there.",
-        "updatedAt": "2026-11-16",
-        "reportCount": 3,
+        "perf": "great",
+        "notes": "14 pro max , game normal",
+        "updatedAt": "2026-12-20",
+        "reportCount": 4,
         "latestReport": {
-          "device": "iPhone 17 Pro Max",
+          "device": "iPhone 14 Pro Max",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-11-16",
-          "notes": "It’s playable just some graphical glitches here and there.",
+          "perf": "great",
+          "date": "2026-12-20",
+          "notes": "14 pro max , game normal",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.4.4",
+            "buildNumber": "12561",
+            "commitShort": "268863e64"
           }
         },
         "bestReport": {
-          "device": "iPhone 17 Pro Max",
+          "device": "iPhone 14 Pro Max",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-11-16",
-          "notes": "It’s playable just some graphical glitches here and there.",
+          "perf": "great",
+          "date": "2026-12-20",
+          "notes": "14 pro max , game normal",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.4.4",
+            "buildNumber": "12561",
+            "commitShort": "268863e64"
           }
         },
-        "device": "iPhone 17 Pro Max",
+        "device": "iPhone 14 Pro Max",
         "platform": "ios",
-        "osVersion": "27.3",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.3",
-          "buildNumber": "11940",
-          "commitShort": "77cc1358b"
+          "appVersion": "2.4.4",
+          "buildNumber": "12561",
+          "commitShort": "268863e64"
         }
       }
     }
@@ -35316,17 +35336,35 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17 Pro",
+      "device": "iPhone 13",
       "platform": "ios",
-      "osVersion": "26.4.2",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "issueNumber": 92,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/92",
-    "notes": "Plays great but the shaders makes it slow and has FPS drops but it works great",
+    "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
     "reports": [
+      {
+        "device": "iPhone 13",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-20",
+        "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
+        "screenshots": [],
+        "source": "github",
+        "build": {
+          "appVersion": "2.4.4",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      },
       {
         "device": "iPhone 17 Pro",
         "platform": "ios",
@@ -35389,52 +35427,52 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Plays great but the shaders makes it slow and has FPS drops but it works great",
-        "updatedAt": "2026-12-19",
-        "reportCount": 3,
+        "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
+        "updatedAt": "2026-12-20",
+        "reportCount": 4,
         "latestReport": {
-          "device": "iPhone 17 Pro",
+          "device": "iPhone 13",
           "platform": "ios",
-          "osVersion": "26.4.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-19",
-          "notes": "Plays great but the shaders makes it slow and has FPS drops but it works great",
+          "date": "2026-12-20",
+          "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
           "screenshots": [],
-          "source": "app",
+          "source": "github",
           "build": {
-            "appVersion": "2.4.1",
+            "appVersion": "2.4.4",
             "buildNumber": "12502",
             "commitShort": "c60adae7b"
           }
         },
         "bestReport": {
-          "device": "iPhone 17 Pro",
+          "device": "iPhone 13",
           "platform": "ios",
-          "osVersion": "26.4.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-19",
-          "notes": "Plays great but the shaders makes it slow and has FPS drops but it works great",
+          "date": "2026-12-20",
+          "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
           "screenshots": [],
-          "source": "app",
+          "source": "github",
           "build": {
-            "appVersion": "2.4.1",
+            "appVersion": "2.4.4",
             "buildNumber": "12502",
             "commitShort": "c60adae7b"
           }
         },
-        "device": "iPhone 17 Pro",
+        "device": "iPhone 13",
         "platform": "ios",
-        "osVersion": "26.4.2",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.1",
+          "appVersion": "2.4.4",
           "buildNumber": "12502",
           "commitShort": "c60adae7b"
         }
@@ -158532,24 +158570,97 @@
       "435907D4",
       "435987D7"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 14 Pro Max",
+      "platform": "ios",
+      "osVersion": "27.2",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-20",
+    "issueNumber": 970,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/970",
+    "notes": "I got 29 fps 14 pro max",
+    "reports": [
+      {
+        "device": "iPhone 14 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-20",
+        "notes": "I got 29 fps 14 pro max",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12434",
+          "commitShort": "4c75deaf7"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "I got 29 fps 14 pro max",
+        "updatedAt": "2026-12-20",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 14 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-20",
+          "notes": "I got 29 fps 14 pro max",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.0",
+            "buildNumber": "12434",
+            "commitShort": "4c75deaf7"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 14 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-20",
+          "notes": "I got 29 fps 14 pro max",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.0",
+            "buildNumber": "12434",
+            "commitShort": "4c75deaf7"
+          }
+        },
+        "device": "iPhone 14 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12434",
+          "commitShort": "4c75deaf7"
+        }
       }
     }
   },
