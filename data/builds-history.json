@@ -1,6 +1,68 @@
 {
-  "generatedAt": "2026-12-20T07:46:28Z",
+  "generatedAt": "2026-12-20T11:23:17Z",
   "builds": [
+    {
+      "buildId": "ios-release-2.4.5-12570",
+      "channel": "release",
+      "official": true,
+      "appVersion": "2.4.5",
+      "buildNumber": "12570",
+      "stage": "stable",
+      "commitShort": "ab7a8608f",
+      "publishedAt": "2026-12-20T11:05:06Z",
+      "label": "2.4.5-12570",
+      "notes": "Official CI release build published from xenios-jp/XeniOS.",
+      "sourceLabel": "GitHub Release",
+      "sourceUrl": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.4.5-build-12570",
+      "artifacts": [
+        {
+          "id": "ios-arm64-ipa-xenios-ios-iphone-ipad-ipa",
+          "name": "XeniOS for iPhone / iPad",
+          "label": "iPhone / iPad (IPA)",
+          "platform": "ios",
+          "arch": "arm64",
+          "kind": "ipa",
+          "downloadUrl": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.5-build-12570/xenios_ios_iphone_ipad.ipa",
+          "sha256": "31704d7631d675fa2af674b4fcf2694cd90572112e244f45c36c7e764e1030dd",
+          "sizeBytes": 46836401,
+          "sizeLabel": "45 MB"
+        }
+      ],
+      "platform": "ios",
+      "id": "ios-release-ios-release-2.4.5-12570",
+      "submittedBy": "GitHub Actions"
+    },
+    {
+      "buildId": "macos-release-2.4.5-12570",
+      "channel": "release",
+      "official": true,
+      "appVersion": "2.4.5",
+      "buildNumber": "12570",
+      "stage": "stable",
+      "commitShort": "ab7a8608f",
+      "publishedAt": "2026-12-20T11:05:06Z",
+      "label": "2.4.5-12570",
+      "notes": "Official CI release build published from xenios-jp/XeniOS.",
+      "sourceLabel": "GitHub Release",
+      "sourceUrl": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.4.5-build-12570",
+      "artifacts": [
+        {
+          "id": "macos-arm64-dmg-xenios-macos-apple-silicon-dmg",
+          "name": "XeniOS for Apple Silicon",
+          "label": "Apple Silicon",
+          "platform": "macos",
+          "arch": "arm64",
+          "kind": "dmg",
+          "downloadUrl": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.5-build-12570/xenios_macos_apple_silicon.dmg",
+          "sha256": "9893ab8cec9353fced5974206e19dbefed51e35ca2401fc96b97d6a9e481bed7",
+          "sizeBytes": 22448881,
+          "sizeLabel": "21 MB"
+        }
+      ],
+      "platform": "macos",
+      "id": "macos-release-macos-release-2.4.5-12570",
+      "submittedBy": "GitHub Actions"
+    },
     {
       "buildId": "ios-release-2.4.4-12561",
       "channel": "release",
