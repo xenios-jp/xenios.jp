@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **487 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **488 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **318** · 🔵 In-Game: **63** · 🟡 Intro: **18** · 🟠 Loads: **43** · 🔴 Doesn't Boot: **45**
+> 🟢 Playable: **318** · 🔵 In-Game: **64** · 🟡 Intro: **18** · 🟠 Loads: **42** · 🔴 Doesn't Boot: **46**
 >
-> 📱 iOS: **456** · 🖥️ macOS: **51**
+> 📱 iOS: **457** · 🖥️ macOS: **52**
 
 ## Legend
 
@@ -394,6 +394,7 @@
 | 🔵 | Rockstar Games Presents Table Tennis | `545407DF` | 🖥️ macOS | In-Game | 🐢 Poor | Macbook Pro M1 | 2026-04-18 |
 | 🔵 | Shift 2 Unleashed | `45410934` | 📱 iOS | In-Game | 🐢 Poor | iPad (A16) | 2026-12-18 |
 | 🔵 | skate. | `45410813` | 📱 iOS | In-Game | 🐢 Poor | iPad Pro (M2) | 2026-03-03 |
+| 🔵 | Sonic & All-Stars Racing Transformed | `5345085D` | 📱 iOS, 🖥️ macOS | In-Game | 🚀 Great | MacBook Pro M1 Pro (32 GB) | 2026-12-20 |
 | 🔵 | The Elder Scrolls V: Skyrim | `425307E6` | 📱 iOS | In-Game | 🚀 Great | iPhone 13 Pro Max | 2026-12-18 |
 | 🔵 | Tom Clancy's Rainbow Six Vegas 2 | `55530807` | 📱 iOS | In-Game | 🐢 Poor | iPhone 17 Pro Max | 2026-11-06 |
 | 🔵 | Tomb Raider Underworld | `534307EC` | 📱 iOS | In-Game | 🐢 Poor | iPad Air 11-inch (M4) | 2026-07-16 |
@@ -452,7 +453,6 @@
 | 🟠 | Rock Band Metal Pack | `454108CD` | 🖥️ macOS | Loads | 🚀 Great | MacBook Pro (M4) | 2026-03-23 |
 | 🟠 | Rock Band Song Pack 2 | `45410881` | 🖥️ macOS | Loads | 🚀 Great | MacBook Pro (M4) | 2026-03-23 |
 | 🟠 | Saw | `4B4E0802` | 📱 iOS | Loads | 👌 OK | iPhone 16 Pro | 2026-03-21 |
-| 🟠 | Sonic & All-Stars Racing Transformed | `5345085D` | 📱 iOS | Loads | 🐢 Poor | iPhone 17 Pro Max | 2026-03-24 |
 | 🟠 | Spider Man: Edge Of Time | `415608B2` | 📱 iOS | Loads | 🐢 Poor | iPhone 15 Pro Max | 2026-03-09 |
 | 🟠 | Teenage Mutant Ninja Turtles: Mutants in Manhattan | `4156091E` | 📱 iOS | Loads | 🐢 Poor | iPhone 17 | 2026-07-22 |
 | 🟠 | The Amazing Spider-Man | `415608B5` | 📱 iOS | Loads | 🐢 Poor | iPad Pro 11-inch (M4) | 2026-06-09 |
@@ -502,6 +502,7 @@
 | 🔴 | The Path of Go | `5841099F` | 🖥️ macOS | Doesn't Boot | ➖ N/A | MacBook Pro (M1) | 2026-04-12 |
 | 🔴 | The Witcher 2: Assassins of Kings - Enhanced Edition | `57520824` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 14 Pro Max | 2026-12-17 |
 | 🔴 | The Wolf Among Us | `443607D5` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16 Pro | 2026-03-20 |
+| 🔴 | Title FFED2000 | `FFED2000` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 17 Pro | 2026-12-19 |
 | 🔴 | Voodoo Vince (USA).xiso | `4D53005F` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16 Pro Max | 2026-11-20 |
 | 🔴 | WWE 2K15 | `545408B6` | 🖥️ macOS, 📱 iOS | Doesn't Boot | ➖ N/A | Macbook Neo A18 Pro | 2026-10-08 |
 | 🔴 | WWE 2K17 | `545408BA` | 🖥️ macOS | Doesn't Boot | ➖ N/A | MacBook Pro M1 | 2026-05-31 |

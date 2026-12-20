@@ -159510,24 +159510,43 @@
       "5345085D",
       "393387D8"
     ],
-    "status": "loads",
-    "perf": "poor",
+    "status": "ingame",
+    "perf": "great",
     "tags": [],
     "platforms": [
-      "ios"
+      "ios",
+      "macos"
     ],
     "lastReport": {
-      "device": "iPhone 17 Pro Max",
-      "platform": "ios",
-      "osVersion": "26.4",
+      "device": "MacBook Pro M1 Pro (32 GB)",
+      "platform": "macos",
+      "osVersion": "26.5.2",
       "arch": "arm64",
-      "gpuBackend": "msl"
+      "gpuBackend": "msc"
     },
-    "updatedAt": "2026-03-24",
+    "updatedAt": "2026-12-20",
     "issueNumber": 11,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/11",
-    "notes": "extremely artifacted SEGA logo, that’s all you’re getting",
+    "notes": "Tested the Sonic & All-Stars Racing Transformed ISO on an M1 Pro (32 GB), macOS 26.5.2, Release build 2.4.2 (12542), default settings, 1x resolution, Xbox-style gamepad.\n\n**Works**\n- Boots into menus and races. This gets further than the older iOS reports (#11, #357), which only reached Loads.\n- Speed looks to be at or near the game's 30 FPS target. Shaders compile asynchronously, so there are short hitches the first time new effects show up. The Metal pipeline archive saves, which helps later runs.\n- Audio (PHASE backend) is clean: 0 underruns across every session.\n- Controller input works.\n\n**Issues seen in the log**\n- On every boot the JIT hits a block of invalid instructions at 8302AC98+ (e.g. `Invalid instruction 8302AC98 100B630B`, 192 across 3 boots). The game keeps going.\n- The game was relaunched twice in one sitting, after sessions of about 3 minutes and about 1.5 minutes. In the second session the GuestScheduler watchdog fired (\"no guest frame presented in 2000 watchdog ticks\"), with every CPU idle and threads blocked (AK::EventManager, SlRenderer). It came together with `[AutoreleasePool] Pool at 'iOS guest prompt worker' was held for 19560ms`, so a system UI prompt may be stalling the guest.\n- `**** INDIRECT RINGBUFFER: Failed to execute packet.` appears on each title reset or quit.\n- One unimplemented extern call: `XCustomSetAction`.\n- `User ... doesn't have profile GPD!` warning for the local profile.",
     "reports": [
+      {
+        "device": "MacBook Pro M1 Pro (32 GB)",
+        "platform": "macos",
+        "osVersion": "26.5.2",
+        "arch": "arm64",
+        "gpuBackend": "msc",
+        "status": "ingame",
+        "perf": "great",
+        "date": "2026-12-20",
+        "notes": "Tested the Sonic & All-Stars Racing Transformed ISO on an M1 Pro (32 GB), macOS 26.5.2, Release build 2.4.2 (12542), default settings, 1x resolution, Xbox-style gamepad.\n\n**Works**\n- Boots into menus and races. This gets further than the older iOS reports (#11, #357), which only reached Loads.\n- Speed looks to be at or near the game's 30 FPS target. Shaders compile asynchronously, so there are short hitches the first time new effects show up. The Metal pipeline archive saves, which helps later runs.\n- Audio (PHASE backend) is clean: 0 underruns across every session.\n- Controller input works.\n\n**Issues seen in the log**\n- On every boot the JIT hits a block of invalid instructions at 8302AC98+ (e.g. `Invalid instruction 8302AC98 100B630B`, 192 across 3 boots). The game keeps going.\n- The game was relaunched twice in one sitting, after sessions of about 3 minutes and about 1.5 minutes. In the second session the GuestScheduler watchdog fired (\"no guest frame presented in 2000 watchdog ticks\"), with every CPU idle and threads blocked (AK::EventManager, SlRenderer). It came together with `[AutoreleasePool] Pool at 'iOS guest prompt worker' was held for 19560ms`, so a system UI prompt may be stalling the guest.\n- `**** INDIRECT RINGBUFFER: Failed to execute packet.` appears on each title reset or quit.\n- One unimplemented extern call: `XCustomSetAction`.\n- `User ... doesn't have profile GPD!` warning for the local profile.",
+        "screenshots": [],
+        "source": "github",
+        "build": {
+          "appVersion": "2.4.2",
+          "buildNumber": "12542",
+          "commitShort": "744149324"
+        }
+      },
       {
         "device": "iPhone 17 Pro Max",
         "platform": "ios",
@@ -159565,56 +159584,56 @@
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "loads",
-        "perf": "poor",
-        "notes": "extremely artifacted SEGA logo, that’s all you’re getting",
-        "updatedAt": "2026-03-24",
-        "reportCount": 2,
+        "status": "ingame",
+        "perf": "great",
+        "notes": "Tested the Sonic & All-Stars Racing Transformed ISO on an M1 Pro (32 GB), macOS 26.5.2, Release build 2.4.2 (12542), default settings, 1x resolution, Xbox-style gamepad.\n\n**Works**\n- Boots into menus and races. This gets further than the older iOS reports (#11, #357), which only reached Loads.\n- Speed looks to be at or near the game's 30 FPS target. Shaders compile asynchronously, so there are short hitches the first time new effects show up. The Metal pipeline archive saves, which helps later runs.\n- Audio (PHASE backend) is clean: 0 underruns across every session.\n- Controller input works.\n\n**Issues seen in the log**\n- On every boot the JIT hits a block of invalid instructions at 8302AC98+ (e.g. `Invalid instruction 8302AC98 100B630B`, 192 across 3 boots). The game keeps going.\n- The game was relaunched twice in one sitting, after sessions of about 3 minutes and about 1.5 minutes. In the second session the GuestScheduler watchdog fired (\"no guest frame presented in 2000 watchdog ticks\"), with every CPU idle and threads blocked (AK::EventManager, SlRenderer). It came together with `[AutoreleasePool] Pool at 'iOS guest prompt worker' was held for 19560ms`, so a system UI prompt may be stalling the guest.\n- `**** INDIRECT RINGBUFFER: Failed to execute packet.` appears on each title reset or quit.\n- One unimplemented extern call: `XCustomSetAction`.\n- `User ... doesn't have profile GPD!` warning for the local profile.",
+        "updatedAt": "2026-12-20",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPhone 17 Pro Max",
-          "platform": "ios",
-          "osVersion": "26.4",
+          "device": "MacBook Pro M1 Pro (32 GB)",
+          "platform": "macos",
+          "osVersion": "26.5.2",
           "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "loads",
-          "perf": "poor",
-          "date": "2026-03-24",
-          "notes": "extremely artifacted SEGA logo, that’s all you’re getting",
+          "gpuBackend": "msc",
+          "status": "ingame",
+          "perf": "great",
+          "date": "2026-12-20",
+          "notes": "Tested the Sonic & All-Stars Racing Transformed ISO on an M1 Pro (32 GB), macOS 26.5.2, Release build 2.4.2 (12542), default settings, 1x resolution, Xbox-style gamepad.\n\n**Works**\n- Boots into menus and races. This gets further than the older iOS reports (#11, #357), which only reached Loads.\n- Speed looks to be at or near the game's 30 FPS target. Shaders compile asynchronously, so there are short hitches the first time new effects show up. The Metal pipeline archive saves, which helps later runs.\n- Audio (PHASE backend) is clean: 0 underruns across every session.\n- Controller input works.\n\n**Issues seen in the log**\n- On every boot the JIT hits a block of invalid instructions at 8302AC98+ (e.g. `Invalid instruction 8302AC98 100B630B`, 192 across 3 boots). The game keeps going.\n- The game was relaunched twice in one sitting, after sessions of about 3 minutes and about 1.5 minutes. In the second session the GuestScheduler watchdog fired (\"no guest frame presented in 2000 watchdog ticks\"), with every CPU idle and threads blocked (AK::EventManager, SlRenderer). It came together with `[AutoreleasePool] Pool at 'iOS guest prompt worker' was held for 19560ms`, so a system UI prompt may be stalling the guest.\n- `**** INDIRECT RINGBUFFER: Failed to execute packet.` appears on each title reset or quit.\n- One unimplemented extern call: `XCustomSetAction`.\n- `User ... doesn't have profile GPD!` warning for the local profile.",
           "screenshots": [],
-          "source": "app",
+          "source": "github",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.4.2",
+            "buildNumber": "12542",
+            "commitShort": "744149324"
           }
         },
         "bestReport": {
-          "device": "iPhone 17 Pro Max",
-          "platform": "ios",
-          "osVersion": "26.4",
+          "device": "MacBook Pro M1 Pro (32 GB)",
+          "platform": "macos",
+          "osVersion": "26.5.2",
           "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "loads",
-          "perf": "poor",
-          "date": "2026-03-24",
-          "notes": "extremely artifacted SEGA logo, that’s all you’re getting",
+          "gpuBackend": "msc",
+          "status": "ingame",
+          "perf": "great",
+          "date": "2026-12-20",
+          "notes": "Tested the Sonic & All-Stars Racing Transformed ISO on an M1 Pro (32 GB), macOS 26.5.2, Release build 2.4.2 (12542), default settings, 1x resolution, Xbox-style gamepad.\n\n**Works**\n- Boots into menus and races. This gets further than the older iOS reports (#11, #357), which only reached Loads.\n- Speed looks to be at or near the game's 30 FPS target. Shaders compile asynchronously, so there are short hitches the first time new effects show up. The Metal pipeline archive saves, which helps later runs.\n- Audio (PHASE backend) is clean: 0 underruns across every session.\n- Controller input works.\n\n**Issues seen in the log**\n- On every boot the JIT hits a block of invalid instructions at 8302AC98+ (e.g. `Invalid instruction 8302AC98 100B630B`, 192 across 3 boots). The game keeps going.\n- The game was relaunched twice in one sitting, after sessions of about 3 minutes and about 1.5 minutes. In the second session the GuestScheduler watchdog fired (\"no guest frame presented in 2000 watchdog ticks\"), with every CPU idle and threads blocked (AK::EventManager, SlRenderer). It came together with `[AutoreleasePool] Pool at 'iOS guest prompt worker' was held for 19560ms`, so a system UI prompt may be stalling the guest.\n- `**** INDIRECT RINGBUFFER: Failed to execute packet.` appears on each title reset or quit.\n- One unimplemented extern call: `XCustomSetAction`.\n- `User ... doesn't have profile GPD!` warning for the local profile.",
           "screenshots": [],
-          "source": "app",
+          "source": "github",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.4.2",
+            "buildNumber": "12542",
+            "commitShort": "744149324"
           }
         },
-        "device": "iPhone 17 Pro Max",
-        "platform": "ios",
-        "osVersion": "26.4",
+        "device": "MacBook Pro M1 Pro (32 GB)",
+        "platform": "macos",
+        "osVersion": "26.5.2",
         "arch": "arm64",
-        "gpuBackend": "msl",
+        "gpuBackend": "msc",
         "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
+          "appVersion": "2.4.2",
+          "buildNumber": "12542",
+          "commitShort": "744149324"
         }
       }
     }
@@ -206561,6 +206580,107 @@
           "appVersion": "2.3.3",
           "buildNumber": "11940",
           "commitShort": "77cc1358b"
+        }
+      }
+    }
+  },
+  {
+    "slug": "title-ffed2000",
+    "title": "Title FFED2000",
+    "titleId": "FFED2000",
+    "titleIds": [
+      "FFED2000"
+    ],
+    "status": "nothing",
+    "perf": "n/a",
+    "tags": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 17 Pro",
+      "platform": "ios",
+      "osVersion": "26.4.2",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-19",
+    "issueNumber": 965,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/965",
+    "notes": "Doesnt load and says \"Needs update\"",
+    "reports": [
+      {
+        "device": "iPhone 17 Pro",
+        "platform": "ios",
+        "osVersion": "26.4.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "nothing",
+        "perf": "n/a",
+        "date": "2026-12-19",
+        "notes": "Doesnt load and says \"Needs update\"",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      }
+    ],
+    "screenshots": [],
+    "summaries": {
+      "all": {
+        "status": "nothing",
+        "perf": "n/a",
+        "notes": "Doesnt load and says \"Needs update\"",
+        "updatedAt": "2026-12-19",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 17 Pro",
+          "platform": "ios",
+          "osVersion": "26.4.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "nothing",
+          "perf": "n/a",
+          "date": "2026-12-19",
+          "notes": "Doesnt load and says \"Needs update\"",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 17 Pro",
+          "platform": "ios",
+          "osVersion": "26.4.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "nothing",
+          "perf": "n/a",
+          "date": "2026-12-19",
+          "notes": "Doesnt load and says \"Needs update\"",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
+          }
+        },
+        "device": "iPhone 17 Pro",
+        "platform": "ios",
+        "osVersion": "26.4.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
         }
       }
     }

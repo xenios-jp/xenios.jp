@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:17:25.470Z",
+  "generatedAt": "2026-12-20T00:49:43.801Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -5228,6 +5228,99 @@
             "appVersion": "2.3.5",
             "buildNumber": "12326",
             "commitShort": "`0761cac73`"
+          }
+        }
+      ]
+    },
+    "5345085D": {
+      "titleId": "5345085D",
+      "issueNumber": 11,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/11",
+      "updatedAt": "2026-12-20",
+      "entries": [
+        {
+          "id": "issue-966",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/966",
+          "author": "luisKisters",
+          "createdAt": "2026-12-20",
+          "createdAtMs": 1797727591000,
+          "issueNumber": 966,
+          "excerpt": "Tested the Sonic & All-Stars Racing Transformed ISO on an M1 Pro (32 GB), macOS 26.5.2, Release build 2.4.2 (12542), default settings, 1x resolution, Xbox-style gamepad.\n\n**Works**\n- Boots into menus and races. This gets further than the older iOS reports (#11, #357), which only reached Loads.\n- Speed looks to be at or near the game's 30 FPS target. Shaders compile asynchronously, so there are short hitches the first time new effects show up. The Metal pipeline archive saves, which helps later runs.\n- Audio (PHASE backend) is clean: 0 underruns across every session.\n- Controller input works.\n\n**Issues seen in the log**\n- On every boot the JIT hits a block of invalid instructions at 8302AC98+ (e.g. `Invalid instruction 8302AC98 100B630B`, 192 across 3 boots). The game keeps going.\n- The game was relaunched twice in one sitting, after sessions of about 3 minutes and about 1.5 minutes. In the second session the GuestScheduler watchdog fired (\"no guest frame presented in 2000 watchdog ticks\"), with every CPU idle and threads blocked (AK::EventManager, SlRenderer). It came together with `[AutoreleasePool] Pool at 'iOS guest prompt worker' was held for 19560ms`, so a system UI prompt may be stalling the guest.\n- `**** INDIRECT RINGBUFFER: Failed to execute packet.` appears on each title reset or quit.\n- One unimplemented extern call: `XCustomSetAction`.\n- `User ... doesn't have profile GPD!` warning for the local profile.",
+          "images": [],
+          "meta": {}
+        },
+        {
+          "id": "issue-357",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/357",
+          "author": "xenios-jp",
+          "createdAt": "2026-03-24",
+          "createdAtMs": 1774389416000,
+          "issueNumber": 357,
+          "excerpt": "extremely artifacted SEGA logo, that’s all you’re getting",
+          "images": [],
+          "meta": {
+            "status": "loads",
+            "perf": "poor",
+            "device": "iPhone 17 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 26.4",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "1.0.1",
+            "buildNumber": "9288",
+            "buildStage": "stable",
+            "commitShort": "`056d2f64d`"
+          }
+        },
+        {
+          "id": "issue-11",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/11",
+          "author": "xenios-jp",
+          "createdAt": "2026-03-05",
+          "createdAtMs": 1772729037000,
+          "issueNumber": 11,
+          "excerpt": "The game flashes a quick random color pattern and fails to load or boot.",
+          "images": [],
+          "meta": {
+            "status": "loads",
+            "perf": "poor",
+            "device": "iPhone 16 Pro",
+            "platform": "iOS",
+            "osVersion": "iOS 18.5",
+            "gpuBackend": "MSL"
+          }
+        }
+      ]
+    },
+    "FFED2000": {
+      "titleId": "FFED2000",
+      "issueNumber": 965,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/965",
+      "updatedAt": "2026-12-19",
+      "entries": [
+        {
+          "id": "issue-965",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/965",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-19",
+          "createdAtMs": 1797720117000,
+          "issueNumber": 965,
+          "excerpt": "Doesnt load and says \"Needs update\"",
+          "images": [],
+          "meta": {
+            "status": "nothing",
+            "perf": "n/a",
+            "device": "iPhone 17 Pro",
+            "platform": "iOS",
+            "osVersion": "iOS 26.4.2",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "`c60adae7b`"
           }
         }
       ]
@@ -21859,57 +21952,6 @@
           "excerpt": "It works excellent, it only has a graphic error in the seeds and in the introduction of the game, for the rest no problem",
           "images": [],
           "meta": {}
-        }
-      ]
-    },
-    "5345085D": {
-      "titleId": "5345085D",
-      "issueNumber": 357,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/357",
-      "updatedAt": "2026-03-24",
-      "entries": [
-        {
-          "id": "issue-357",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/357",
-          "author": "xenios-jp",
-          "createdAt": "2026-03-24",
-          "createdAtMs": 1774389416000,
-          "issueNumber": 357,
-          "excerpt": "extremely artifacted SEGA logo, that’s all you’re getting",
-          "images": [],
-          "meta": {
-            "status": "loads",
-            "perf": "poor",
-            "device": "iPhone 17 Pro Max",
-            "platform": "iOS",
-            "osVersion": "iOS 26.4",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "buildStage": "stable",
-            "commitShort": "`056d2f64d`"
-          }
-        },
-        {
-          "id": "issue-11",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/11",
-          "author": "xenios-jp",
-          "createdAt": "2026-03-05",
-          "createdAtMs": 1772729037000,
-          "issueNumber": 11,
-          "excerpt": "The game flashes a quick random color pattern and fails to load or boot.",
-          "images": [],
-          "meta": {
-            "status": "loads",
-            "perf": "poor",
-            "device": "iPhone 16 Pro",
-            "platform": "iOS",
-            "osVersion": "iOS 18.5",
-            "gpuBackend": "MSL"
-          }
         }
       ]
     },
