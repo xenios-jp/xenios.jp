@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T03:59:39.697Z",
+  "generatedAt": "2026-12-20T05:09:02.338Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -5232,6 +5232,36 @@
         }
       ]
     },
+    "5841128F": {
+      "titleId": "5841128F",
+      "issueNumber": 969,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/969",
+      "updatedAt": "2026-12-20",
+      "entries": [
+        {
+          "id": "issue-969",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/969",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-20",
+          "createdAtMs": 1797742888000,
+          "issueNumber": 969,
+          "excerpt": "Very laggy I got 6 fps constantly and it took forever to create a world (like 15 minutes) and whenever I jump or move the world flashes black but loading screen gets 60 fps",
+          "images": [],
+          "meta": {
+            "status": "ingame",
+            "perf": "poor",
+            "device": "iPhone 17 Pro",
+            "platform": "iOS",
+            "osVersion": "iOS 26.4.2",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "`c60adae7b`"
+          }
+        }
+      ]
+    },
     "4D530AA4": {
       "titleId": "4D530AA4",
       "issueNumber": 968,
@@ -6126,8 +6156,30 @@
       "titleId": "5841095A",
       "issueNumber": 956,
       "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/956",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "entries": [
+        {
+          "id": "comment-7880892033",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/956#issuecomment-7880892033",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-20",
+          "createdAtMs": 1797743042000,
+          "issueNumber": 956,
+          "excerpt": "Causes xenios to crash after 30 seconds of loading into a level after I updated to v2.4.1 when it worked on v2.3.5",
+          "images": [],
+          "meta": {
+            "status": "ingame",
+            "perf": "ok",
+            "device": "iPhone 17 Pro",
+            "platform": "iOS",
+            "osVersion": "iOS 26.4.2",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "`c60adae7b`"
+          }
+        },
         {
           "id": "issue-956",
           "type": "issue",

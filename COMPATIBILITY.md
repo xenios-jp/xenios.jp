@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **488 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **489 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **318** · 🔵 In-Game: **63** · 🟡 Intro: **18** · 🟠 Loads: **43** · 🔴 Doesn't Boot: **46**
+> 🟢 Playable: **318** · 🔵 In-Game: **64** · 🟡 Intro: **18** · 🟠 Loads: **43** · 🔴 Doesn't Boot: **46**
 >
-> 📱 iOS: **457** · 🖥️ macOS: **51**
+> 📱 iOS: **458** · 🖥️ macOS: **51**
 
 ## Legend
 
@@ -394,10 +394,11 @@
 | 🔵 | Rockstar Games Presents Table Tennis | `545407DF` | 🖥️ macOS | In-Game | 🐢 Poor | Macbook Pro M1 | 2026-04-18 |
 | 🔵 | Shift 2 Unleashed | `45410934` | 📱 iOS | In-Game | 🐢 Poor | iPad (A16) | 2026-12-18 |
 | 🔵 | skate. | `45410813` | 📱 iOS | In-Game | 🐢 Poor | iPad Pro (M2) | 2026-03-03 |
+| 🔵 | Terraria: Xbox 360 Edition | `464F0802` | 📱 iOS | In-Game | 🐢 Poor | iPhone 17 Pro | 2026-12-20 |
 | 🔵 | The Elder Scrolls V: Skyrim | `425307E6` | 📱 iOS | In-Game | 🚀 Great | iPhone 13 Pro Max | 2026-12-18 |
 | 🔵 | Tom Clancy's Rainbow Six Vegas 2 | `55530807` | 📱 iOS | In-Game | 🐢 Poor | iPhone 17 Pro Max | 2026-11-06 |
 | 🔵 | Tomb Raider Underworld | `534307EC` | 📱 iOS | In-Game | 🐢 Poor | iPad Air 11-inch (M4) | 2026-07-16 |
-| 🔵 | Trials HD | `5841095A` | 📱 iOS | In-Game | 🚀 Great | iPhone 17 Pro | 2026-12-19 |
+| 🔵 | Trials HD | `5841095A` | 📱 iOS | In-Game | 👌 OK | iPhone 17 Pro | 2026-12-20 |
 | 🔵 | UFC Undisputed 2010 | `54510851` | 📱 iOS | In-Game | 🐢 Poor | iPhone 16 | 2026-06-05 |
 | 🔵 | Virtua Tennis 3 | `534507E1` | 📱 iOS | In-Game | 🚀 Great | iPhone 17 Pro Max | 2026-06-18 |
 | 🔵 | WWE SmackDown! Vs Raw 2007 | `545107E0` | 📱 iOS | In-Game | 👌 OK | iPhone 17 | 2026-05-26 |
