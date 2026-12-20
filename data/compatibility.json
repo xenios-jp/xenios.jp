@@ -30770,23 +30770,41 @@
       "5454087C"
     ],
     "status": "playable",
-    "perf": "great",
+    "perf": "ok",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone19,4",
+      "device": "iPhone 17 Pro",
       "platform": "ios",
-      "osVersion": "27.3",
+      "osVersion": "26.4.2",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-20",
     "issueNumber": 904,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/904",
-    "notes": "30-60fps on duo",
+    "notes": "Everything runs well but the textures break and flash every second and sometimes the audio freezes for a second",
     "reports": [
+      {
+        "device": "iPhone 17 Pro",
+        "platform": "ios",
+        "osVersion": "26.4.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-20",
+        "notes": "Everything runs well but the textures break and flash every second and sometimes the audio freezes for a second",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      },
       {
         "device": "iPhone19,4",
         "platform": "ios",
@@ -30810,55 +30828,55 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "great",
-        "notes": "30-60fps on duo",
-        "updatedAt": "2026-12-16",
-        "reportCount": 1,
+        "perf": "ok",
+        "notes": "Everything runs well but the textures break and flash every second and sometimes the audio freezes for a second",
+        "updatedAt": "2026-12-20",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone19,4",
+          "device": "iPhone 17 Pro",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "26.4.2",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-12-16",
-          "notes": "30-60fps on duo",
+          "perf": "ok",
+          "date": "2026-12-20",
+          "notes": "Everything runs well but the textures break and flash every second and sometimes the audio freezes for a second",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
         "bestReport": {
-          "device": "iPhone19,4",
+          "device": "iPhone 17 Pro",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "26.4.2",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-12-16",
-          "notes": "30-60fps on duo",
+          "perf": "ok",
+          "date": "2026-12-20",
+          "notes": "Everything runs well but the textures break and flash every second and sometimes the audio freezes for a second",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
-        "device": "iPhone19,4",
+        "device": "iPhone 17 Pro",
         "platform": "ios",
-        "osVersion": "27.3",
+        "osVersion": "26.4.2",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
         }
       }
     }
@@ -71500,51 +71518,33 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 14",
+      "device": "iPhone19,7",
       "platform": "ios",
-      "osVersion": "27.2.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-20",
     "issueNumber": 95,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/95",
-    "notes": "Good",
+    "notes": "Solid locked 30fps",
     "reports": [
       {
-        "device": "iPhone 14",
+        "device": "iPhone19,7",
         "platform": "ios",
-        "osVersion": "27.2.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "status": "playable",
         "perf": "great",
-        "date": "2026-12-12",
-        "notes": "Good",
+        "date": "2026-12-20",
+        "notes": "Solid locked 30fps",
         "screenshots": [],
         "source": "app",
         "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
-        }
-      },
-      {
-        "device": "iPad Pro 11-inch (M4)",
-        "platform": "ios",
-        "osVersion": "27.0",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "great",
-        "date": "2026-12-01",
-        "notes": "Runs smoothly with FPS mostly locked at a stable 30. Only minor rendering glitches with vehicle shadows, otherwise completely playable.",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
+          "appVersion": "2.4.2",
+          "buildNumber": "12542",
+          "commitShort": "744149324"
         }
       },
       {
@@ -71578,54 +71578,54 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Good",
-        "updatedAt": "2026-12-12",
-        "reportCount": 3,
+        "notes": "Solid locked 30fps",
+        "updatedAt": "2026-12-20",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 14",
+          "device": "iPhone19,7",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-12",
-          "notes": "Good",
+          "date": "2026-12-20",
+          "notes": "Solid locked 30fps",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
+            "appVersion": "2.4.2",
+            "buildNumber": "12542",
+            "commitShort": "744149324"
           }
         },
         "bestReport": {
-          "device": "iPhone 14",
+          "device": "iPhone19,7",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-12",
-          "notes": "Good",
+          "date": "2026-12-20",
+          "notes": "Solid locked 30fps",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
+            "appVersion": "2.4.2",
+            "buildNumber": "12542",
+            "commitShort": "744149324"
           }
         },
-        "device": "iPhone 14",
+        "device": "iPhone19,7",
         "platform": "ios",
-        "osVersion": "27.2.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
+          "appVersion": "2.4.2",
+          "buildNumber": "12542",
+          "commitShort": "744149324"
         }
       }
     }
@@ -78889,165 +78889,39 @@
       "545408A7"
     ],
     "status": "playable",
-    "perf": "poor",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 13 Pro Max",
+      "device": "iPad Pro 11-inch (M5)",
       "platform": "ios",
-      "osVersion": "27.2.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-20",
     "issueNumber": 62,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/62",
-    "notes": "I dont know what happened but the game just started eating 4gb of ram even in 720p.",
+    "notes": "stable 30 fps throughout city and all. 60 fps fluctuates for a bit but is also usable and enjoyable. didn't much test 120 as it is excessive and unnecessary stress. the few times i used it though it did have some dips but was usable.",
     "reports": [
       {
-        "device": "iPhone 13 Pro Max",
-        "platform": "ios",
-        "osVersion": "27.2.1",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "poor",
-        "date": "2026-12-17",
-        "notes": "I dont know what happened but the game just started eating 4gb of ram even in 720p.",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "2.4.0",
-          "buildNumber": "12434",
-          "commitShort": "4c75deaf7"
-        }
-      },
-      {
-        "device": "iPhone19,4",
+        "device": "iPad Pro 11-inch (M5)",
         "platform": "ios",
         "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "status": "playable",
         "perf": "great",
-        "date": "2026-12-17",
-        "notes": "Low power mode 20-30 fps on duo\n60fps full power",
+        "date": "2026-12-20",
+        "notes": "stable 30 fps throughout city and all. 60 fps fluctuates for a bit but is also usable and enjoyable. didn't much test 120 as it is excessive and unnecessary stress. the few times i used it though it did have some dips but was usable.",
         "screenshots": [],
         "source": "app",
         "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
-        }
-      },
-      {
-        "device": "iPhone19,7",
-        "platform": "ios",
-        "osVersion": "27.2",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "great",
-        "date": "2026-12-10",
-        "notes": "Smooth in ip 18 pro max",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
-        }
-      },
-      {
-        "device": "iPhone 16 Pro Max",
-        "platform": "ios",
-        "osVersion": "27.0",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "loads",
-        "perf": "ok",
-        "date": "2026-12-06",
-        "notes": "It take forever to load",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
-        }
-      },
-      {
-        "device": "iPhone 13 Pro Max",
-        "platform": "ios",
-        "osVersion": "27.2.1",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "ingame",
-        "perf": "ok",
-        "date": "2026-12-04",
-        "notes": "Has artifacts and runs 10-20 fps in gane. Sometimes full 25-30 fps in the starting story",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
-        }
-      },
-      {
-        "device": "iPad Pro 11-inch 3",
-        "platform": "ios",
-        "osVersion": "27.2.1",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "loads",
-        "perf": "great",
-        "date": "2026-12-01",
-        "notes": "Loading game data",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
-        }
-      },
-      {
-        "device": "iPhone 16 Pro Max",
-        "platform": "ios",
-        "osVersion": "27.2.1",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "ingame",
-        "perf": "ok",
-        "date": "2026-11-30",
-        "notes": "Lot of audio glitches and occasional black box graphics plus fps drops. Almost playable though",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "2.3.3",
-          "buildNumber": "11940",
-          "commitShort": "77cc1358b"
-        }
-      },
-      {
-        "device": "iPhone 17 Pro Max",
-        "platform": "ios",
-        "osVersion": "27.2.1",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "great",
-        "date": "2026-11-18",
-        "notes": "Now and then a small graphic glitch. Mostly in sky. Runs smooth",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "2.3.3",
-          "buildNumber": "11940",
-          "commitShort": "77cc1358b"
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
         }
       },
       {
@@ -79116,55 +78990,55 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "poor",
-        "notes": "I dont know what happened but the game just started eating 4gb of ram even in 720p.",
-        "updatedAt": "2026-12-17",
-        "reportCount": 10,
+        "perf": "great",
+        "notes": "stable 30 fps throughout city and all. 60 fps fluctuates for a bit but is also usable and enjoyable. didn't much test 120 as it is excessive and unnecessary stress. the few times i used it though it did have some dips but was usable.",
+        "updatedAt": "2026-12-20",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPhone 13 Pro Max",
+          "device": "iPad Pro 11-inch (M5)",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "poor",
-          "date": "2026-12-17",
-          "notes": "I dont know what happened but the game just started eating 4gb of ram even in 720p.",
+          "perf": "great",
+          "date": "2026-12-20",
+          "notes": "stable 30 fps throughout city and all. 60 fps fluctuates for a bit but is also usable and enjoyable. didn't much test 120 as it is excessive and unnecessary stress. the few times i used it though it did have some dips but was usable.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.0",
-            "buildNumber": "12434",
-            "commitShort": "4c75deaf7"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
         "bestReport": {
-          "device": "iPhone 13 Pro Max",
+          "device": "iPad Pro 11-inch (M5)",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "poor",
-          "date": "2026-12-17",
-          "notes": "I dont know what happened but the game just started eating 4gb of ram even in 720p.",
+          "perf": "great",
+          "date": "2026-12-20",
+          "notes": "stable 30 fps throughout city and all. 60 fps fluctuates for a bit but is also usable and enjoyable. didn't much test 120 as it is excessive and unnecessary stress. the few times i used it though it did have some dips but was usable.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.0",
-            "buildNumber": "12434",
-            "commitShort": "4c75deaf7"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
-        "device": "iPhone 13 Pro Max",
+        "device": "iPad Pro 11-inch (M5)",
         "platform": "ios",
-        "osVersion": "27.2.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.0",
-          "buildNumber": "12434",
-          "commitShort": "4c75deaf7"
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
         }
       }
     }
@@ -159510,43 +159384,24 @@
       "5345085D",
       "393387D8"
     ],
-    "status": "ingame",
-    "perf": "great",
+    "status": "loads",
+    "perf": "poor",
     "tags": [],
     "platforms": [
-      "ios",
-      "macos"
+      "ios"
     ],
     "lastReport": {
-      "device": "MacBook Pro M1 Pro (32 GB)",
-      "platform": "macos",
-      "osVersion": "26.5.2",
+      "device": "iPhone 17 Pro Max",
+      "platform": "ios",
+      "osVersion": "26.4",
       "arch": "arm64",
-      "gpuBackend": "msc"
+      "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-03-24",
     "issueNumber": 11,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/11",
-    "notes": "Tested the Sonic & All-Stars Racing Transformed ISO on an M1 Pro (32 GB), macOS 26.5.2, Release build 2.4.2 (12542), default settings, 1x resolution, Xbox-style gamepad.\n\n**Works**\n- Boots into menus and races. This gets further than the older iOS reports (#11, #357), which only reached Loads.\n- Speed looks to be at or near the game's 30 FPS target. Shaders compile asynchronously, so there are short hitches the first time new effects show up. The Metal pipeline archive saves, which helps later runs.\n- Audio (PHASE backend) is clean: 0 underruns across every session.\n- Controller input works.\n\n**Issues seen in the log**\n- On every boot the JIT hits a block of invalid instructions at 8302AC98+ (e.g. `Invalid instruction 8302AC98 100B630B`, 192 across 3 boots). The game keeps going.\n- The game was relaunched twice in one sitting, after sessions of about 3 minutes and about 1.5 minutes. In the second session the GuestScheduler watchdog fired (\"no guest frame presented in 2000 watchdog ticks\"), with every CPU idle and threads blocked (AK::EventManager, SlRenderer). It came together with `[AutoreleasePool] Pool at 'iOS guest prompt worker' was held for 19560ms`, so a system UI prompt may be stalling the guest.\n- `**** INDIRECT RINGBUFFER: Failed to execute packet.` appears on each title reset or quit.\n- One unimplemented extern call: `XCustomSetAction`.\n- `User ... doesn't have profile GPD!` warning for the local profile.",
+    "notes": "extremely artifacted SEGA logo, that’s all you’re getting",
     "reports": [
-      {
-        "device": "MacBook Pro M1 Pro (32 GB)",
-        "platform": "macos",
-        "osVersion": "26.5.2",
-        "arch": "arm64",
-        "gpuBackend": "msc",
-        "status": "ingame",
-        "perf": "great",
-        "date": "2026-12-20",
-        "notes": "Tested the Sonic & All-Stars Racing Transformed ISO on an M1 Pro (32 GB), macOS 26.5.2, Release build 2.4.2 (12542), default settings, 1x resolution, Xbox-style gamepad.\n\n**Works**\n- Boots into menus and races. This gets further than the older iOS reports (#11, #357), which only reached Loads.\n- Speed looks to be at or near the game's 30 FPS target. Shaders compile asynchronously, so there are short hitches the first time new effects show up. The Metal pipeline archive saves, which helps later runs.\n- Audio (PHASE backend) is clean: 0 underruns across every session.\n- Controller input works.\n\n**Issues seen in the log**\n- On every boot the JIT hits a block of invalid instructions at 8302AC98+ (e.g. `Invalid instruction 8302AC98 100B630B`, 192 across 3 boots). The game keeps going.\n- The game was relaunched twice in one sitting, after sessions of about 3 minutes and about 1.5 minutes. In the second session the GuestScheduler watchdog fired (\"no guest frame presented in 2000 watchdog ticks\"), with every CPU idle and threads blocked (AK::EventManager, SlRenderer). It came together with `[AutoreleasePool] Pool at 'iOS guest prompt worker' was held for 19560ms`, so a system UI prompt may be stalling the guest.\n- `**** INDIRECT RINGBUFFER: Failed to execute packet.` appears on each title reset or quit.\n- One unimplemented extern call: `XCustomSetAction`.\n- `User ... doesn't have profile GPD!` warning for the local profile.",
-        "screenshots": [],
-        "source": "github",
-        "build": {
-          "appVersion": "2.4.2",
-          "buildNumber": "12542",
-          "commitShort": "744149324"
-        }
-      },
       {
         "device": "iPhone 17 Pro Max",
         "platform": "ios",
@@ -159584,56 +159439,56 @@
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "ingame",
-        "perf": "great",
-        "notes": "Tested the Sonic & All-Stars Racing Transformed ISO on an M1 Pro (32 GB), macOS 26.5.2, Release build 2.4.2 (12542), default settings, 1x resolution, Xbox-style gamepad.\n\n**Works**\n- Boots into menus and races. This gets further than the older iOS reports (#11, #357), which only reached Loads.\n- Speed looks to be at or near the game's 30 FPS target. Shaders compile asynchronously, so there are short hitches the first time new effects show up. The Metal pipeline archive saves, which helps later runs.\n- Audio (PHASE backend) is clean: 0 underruns across every session.\n- Controller input works.\n\n**Issues seen in the log**\n- On every boot the JIT hits a block of invalid instructions at 8302AC98+ (e.g. `Invalid instruction 8302AC98 100B630B`, 192 across 3 boots). The game keeps going.\n- The game was relaunched twice in one sitting, after sessions of about 3 minutes and about 1.5 minutes. In the second session the GuestScheduler watchdog fired (\"no guest frame presented in 2000 watchdog ticks\"), with every CPU idle and threads blocked (AK::EventManager, SlRenderer). It came together with `[AutoreleasePool] Pool at 'iOS guest prompt worker' was held for 19560ms`, so a system UI prompt may be stalling the guest.\n- `**** INDIRECT RINGBUFFER: Failed to execute packet.` appears on each title reset or quit.\n- One unimplemented extern call: `XCustomSetAction`.\n- `User ... doesn't have profile GPD!` warning for the local profile.",
-        "updatedAt": "2026-12-20",
-        "reportCount": 3,
+        "status": "loads",
+        "perf": "poor",
+        "notes": "extremely artifacted SEGA logo, that’s all you’re getting",
+        "updatedAt": "2026-03-24",
+        "reportCount": 2,
         "latestReport": {
-          "device": "MacBook Pro M1 Pro (32 GB)",
-          "platform": "macos",
-          "osVersion": "26.5.2",
+          "device": "iPhone 17 Pro Max",
+          "platform": "ios",
+          "osVersion": "26.4",
           "arch": "arm64",
-          "gpuBackend": "msc",
-          "status": "ingame",
-          "perf": "great",
-          "date": "2026-12-20",
-          "notes": "Tested the Sonic & All-Stars Racing Transformed ISO on an M1 Pro (32 GB), macOS 26.5.2, Release build 2.4.2 (12542), default settings, 1x resolution, Xbox-style gamepad.\n\n**Works**\n- Boots into menus and races. This gets further than the older iOS reports (#11, #357), which only reached Loads.\n- Speed looks to be at or near the game's 30 FPS target. Shaders compile asynchronously, so there are short hitches the first time new effects show up. The Metal pipeline archive saves, which helps later runs.\n- Audio (PHASE backend) is clean: 0 underruns across every session.\n- Controller input works.\n\n**Issues seen in the log**\n- On every boot the JIT hits a block of invalid instructions at 8302AC98+ (e.g. `Invalid instruction 8302AC98 100B630B`, 192 across 3 boots). The game keeps going.\n- The game was relaunched twice in one sitting, after sessions of about 3 minutes and about 1.5 minutes. In the second session the GuestScheduler watchdog fired (\"no guest frame presented in 2000 watchdog ticks\"), with every CPU idle and threads blocked (AK::EventManager, SlRenderer). It came together with `[AutoreleasePool] Pool at 'iOS guest prompt worker' was held for 19560ms`, so a system UI prompt may be stalling the guest.\n- `**** INDIRECT RINGBUFFER: Failed to execute packet.` appears on each title reset or quit.\n- One unimplemented extern call: `XCustomSetAction`.\n- `User ... doesn't have profile GPD!` warning for the local profile.",
+          "gpuBackend": "msl",
+          "status": "loads",
+          "perf": "poor",
+          "date": "2026-03-24",
+          "notes": "extremely artifacted SEGA logo, that’s all you’re getting",
           "screenshots": [],
-          "source": "github",
+          "source": "app",
           "build": {
-            "appVersion": "2.4.2",
-            "buildNumber": "12542",
-            "commitShort": "744149324"
+            "appVersion": "1.0.1",
+            "buildNumber": "9288",
+            "commitShort": "056d2f64d"
           }
         },
         "bestReport": {
-          "device": "MacBook Pro M1 Pro (32 GB)",
-          "platform": "macos",
-          "osVersion": "26.5.2",
+          "device": "iPhone 17 Pro Max",
+          "platform": "ios",
+          "osVersion": "26.4",
           "arch": "arm64",
-          "gpuBackend": "msc",
-          "status": "ingame",
-          "perf": "great",
-          "date": "2026-12-20",
-          "notes": "Tested the Sonic & All-Stars Racing Transformed ISO on an M1 Pro (32 GB), macOS 26.5.2, Release build 2.4.2 (12542), default settings, 1x resolution, Xbox-style gamepad.\n\n**Works**\n- Boots into menus and races. This gets further than the older iOS reports (#11, #357), which only reached Loads.\n- Speed looks to be at or near the game's 30 FPS target. Shaders compile asynchronously, so there are short hitches the first time new effects show up. The Metal pipeline archive saves, which helps later runs.\n- Audio (PHASE backend) is clean: 0 underruns across every session.\n- Controller input works.\n\n**Issues seen in the log**\n- On every boot the JIT hits a block of invalid instructions at 8302AC98+ (e.g. `Invalid instruction 8302AC98 100B630B`, 192 across 3 boots). The game keeps going.\n- The game was relaunched twice in one sitting, after sessions of about 3 minutes and about 1.5 minutes. In the second session the GuestScheduler watchdog fired (\"no guest frame presented in 2000 watchdog ticks\"), with every CPU idle and threads blocked (AK::EventManager, SlRenderer). It came together with `[AutoreleasePool] Pool at 'iOS guest prompt worker' was held for 19560ms`, so a system UI prompt may be stalling the guest.\n- `**** INDIRECT RINGBUFFER: Failed to execute packet.` appears on each title reset or quit.\n- One unimplemented extern call: `XCustomSetAction`.\n- `User ... doesn't have profile GPD!` warning for the local profile.",
+          "gpuBackend": "msl",
+          "status": "loads",
+          "perf": "poor",
+          "date": "2026-03-24",
+          "notes": "extremely artifacted SEGA logo, that’s all you’re getting",
           "screenshots": [],
-          "source": "github",
+          "source": "app",
           "build": {
-            "appVersion": "2.4.2",
-            "buildNumber": "12542",
-            "commitShort": "744149324"
+            "appVersion": "1.0.1",
+            "buildNumber": "9288",
+            "commitShort": "056d2f64d"
           }
         },
-        "device": "MacBook Pro M1 Pro (32 GB)",
-        "platform": "macos",
-        "osVersion": "26.5.2",
+        "device": "iPhone 17 Pro Max",
+        "platform": "ios",
+        "osVersion": "26.4",
         "arch": "arm64",
-        "gpuBackend": "msc",
+        "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.2",
-          "buildNumber": "12542",
-          "commitShort": "744149324"
+          "appVersion": "1.0.1",
+          "buildNumber": "9288",
+          "commitShort": "056d2f64d"
         }
       }
     }
