@@ -22,6 +22,15 @@
       "category": "games",
       "versions": [
         {
+          "version": "2.4.5",
+          "buildVersion": "12570",
+          "date": "2026-12-20T11:05:06Z",
+          "localizedDescription": "### JIT-less play on iPhone and iPad\n\n- You can now start games without JIT. Tap a game and choose **Play with Interpreter**. This mode is experimental, and some games won’t start.\n- The games I tested ran about 3–4× slower without JIT.\n- XeniOS remembers your choice and stops trying to enable JIT automatically. You can still tap **Turn On JIT** in the library. XeniOS uses JIT by default when it’s available.\n- Automatic JIT setup failures no longer interrupt browsing. If you turn on JIT manually, XeniOS still shows setup errors and recovery options.\n- Fixed a crash that could prevent the Xbox 360 Dashboard from reaching Home when using the interpreter.\n\n### Graphics\n\n- Fixed a Metal memory leak that could cause games such as Trials HD to close during play.\n- Reduced repeated shader compilation and GPU waits in Trials HD.\n- Fixed visible seams between textures in RAGE.\n\n### Diagnostics\n\n- If you share diagnostics, game reports now identify whether you used JIT or the interpreter.\n\n### Game patches\n\n- Patches can now read values from the game when it loads and reuse them in addresses, data and PowerPC instructions. Minecraft uses this to find menu fields across title updates.\n- GTA V reuses the locations of its existing hooks to find where to resume execution.\n- String patches can request a trailing null character. The Orange Box uses this for custom launch arguments.",
+          "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.5-build-12570/xenios_ios_iphone_ipad.ipa",
+          "size": 46836401,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.4.4",
           "buildVersion": "12561",
           "date": "2026-12-20T07:25:39Z",
@@ -206,11 +215,11 @@
           "NSMotionUsageDescription": "Head tracking adjusts spatial audio to your head movement when using the PHASE audio backend with supported headphones."
         }
       },
-      "version": "2.4.4",
-      "versionDate": "2026-12-20T07:25:39Z",
-      "versionDescription": "- Added Xbox Originals packages to the game library. Refresh your library to find previously skipped titles such as Grand Theft Auto: San Andreas.\n- Xbox Live Indie Games now appear individually with their own names and artwork. They still require the XNA launcher and its runtime update.\n- Updates & Add-ons now shows compatible title updates found in linked game folders. You can install them from the game page, including the shared XNA runtime update.\n- Fixed a startup loop in RAGE on Mac when the game switched to its first disc.\n- Fixed Mac crashes when opening Party or launching a game from the library.\n- Fixed a keyboard input hang when switching away from a paused game.\n- Renamed the GPU Lab frame sharing action to Share on Mac.",
-      "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.4-build-12561/xenios_ios_iphone_ipad.ipa",
-      "size": 46424308
+      "version": "2.4.5",
+      "versionDate": "2026-12-20T11:05:06Z",
+      "versionDescription": "### JIT-less play on iPhone and iPad\n\n- You can now start games without JIT. Tap a game and choose **Play with Interpreter**. This mode is experimental, and some games won’t start.\n- The games I tested ran about 3–4× slower without JIT.\n- XeniOS remembers your choice and stops trying to enable JIT automatically. You can still tap **Turn On JIT** in the library. XeniOS uses JIT by default when it’s available.\n- Automatic JIT setup failures no longer interrupt browsing. If you turn on JIT manually, XeniOS still shows setup errors and recovery options.\n- Fixed a crash that could prevent the Xbox 360 Dashboard from reaching Home when using the interpreter.\n\n### Graphics\n\n- Fixed a Metal memory leak that could cause games such as Trials HD to close during play.\n- Reduced repeated shader compilation and GPU waits in Trials HD.\n- Fixed visible seams between textures in RAGE.\n\n### Diagnostics\n\n- If you share diagnostics, game reports now identify whether you used JIT or the interpreter.\n\n### Game patches\n\n- Patches can now read values from the game when it loads and reuse them in addresses, data and PowerPC instructions. Minecraft uses this to find menu fields across title updates.\n- GTA V reuses the locations of its existing hooks to find where to resume execution.\n- String patches can request a trailing null character. The Orange Box uses this for custom launch arguments.",
+      "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.5-build-12570/xenios_ios_iphone_ipad.ipa",
+      "size": 46836401
     }
   ],
   "news": []
