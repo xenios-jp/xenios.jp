@@ -22,6 +22,15 @@
       "category": "games",
       "versions": [
         {
+          "version": "2.4.4",
+          "buildVersion": "12561",
+          "date": "2026-12-20T07:25:39Z",
+          "localizedDescription": "- Added Xbox Originals packages to the game library. Refresh your library to find previously skipped titles such as Grand Theft Auto: San Andreas.\n- Xbox Live Indie Games now appear individually with their own names and artwork. They still require the XNA launcher and its runtime update.\n- Updates & Add-ons now shows compatible title updates found in linked game folders. You can install them from the game page, including the shared XNA runtime update.\n- Fixed a startup loop in RAGE on Mac when the game switched to its first disc.\n- Fixed Mac crashes when opening Party or launching a game from the library.\n- Fixed a keyboard input hang when switching away from a paused game.\n- Renamed the GPU Lab frame sharing action to Share on Mac.",
+          "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.4-build-12561/xenios_ios_iphone_ipad.ipa",
+          "size": 46424308,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.4.3",
           "buildVersion": "12550",
           "date": "2026-12-20T03:58:19Z",
@@ -197,11 +206,11 @@
           "NSMotionUsageDescription": "Head tracking adjusts spatial audio to your head movement when using the PHASE audio backend with supported headphones."
         }
       },
-      "version": "2.4.3",
-      "versionDate": "2026-12-20T03:58:19Z",
-      "versionDescription": "- Reduced first-use stutter in games such as Grand Theft Auto V by preparing Metal copy pipelines ahead of time.\n- Reduced render passes in games such as Dead Rising by continuing to draw after compatible clears.\n- Combined compatible color copies into a single GPU operation in games such as Grand Theft Auto IV.\n- Reduced CPU work during normal gameplay by skipping address calculations that are only needed for GPU recording.\n- Fixed a Metal shutdown race that could cause the renderer to process one extra command.",
-      "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.3-build-12550/xenios_ios_iphone_ipad.ipa",
-      "size": 46417616
+      "version": "2.4.4",
+      "versionDate": "2026-12-20T07:25:39Z",
+      "versionDescription": "- Added Xbox Originals packages to the game library. Refresh your library to find previously skipped titles such as Grand Theft Auto: San Andreas.\n- Xbox Live Indie Games now appear individually with their own names and artwork. They still require the XNA launcher and its runtime update.\n- Updates & Add-ons now shows compatible title updates found in linked game folders. You can install them from the game page, including the shared XNA runtime update.\n- Fixed a startup loop in RAGE on Mac when the game switched to its first disc.\n- Fixed Mac crashes when opening Party or launching a game from the library.\n- Fixed a keyboard input hang when switching away from a paused game.\n- Renamed the GPU Lab frame sharing action to Share on Mac.",
+      "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.4-build-12561/xenios_ios_iphone_ipad.ipa",
+      "size": 46424308
     }
   ],
   "news": []
