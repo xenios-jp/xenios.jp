@@ -35205,24 +35205,6 @@
       {
         "device": "iPhone 17 Pro Max",
         "platform": "ios",
-        "osVersion": "27.3",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "ok",
-        "date": "2026-11-16",
-        "notes": "It’s playable just some graphical glitches here and there.",
-        "screenshots": [],
-        "source": "app",
-        "build": {
-          "appVersion": "2.3.3",
-          "buildNumber": "11940",
-          "commitShort": "77cc1358b"
-        }
-      },
-      {
-        "device": "iPhone 17 Pro Max",
-        "platform": "ios",
         "osVersion": "26.3",
         "arch": "arm64",
         "gpuBackend": "msl",
@@ -35270,7 +35252,7 @@
         "perf": "great",
         "notes": "14 pro max , game normal",
         "updatedAt": "2026-12-20",
-        "reportCount": 4,
+        "reportCount": 3,
         "latestReport": {
           "device": "iPhone 14 Pro Max",
           "platform": "ios",
@@ -35336,35 +35318,17 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 13",
+      "device": "iPhone 17 Pro",
       "platform": "ios",
-      "osVersion": "27.2.1",
+      "osVersion": "26.4.2",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-19",
     "issueNumber": 92,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/92",
-    "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
+    "notes": "Plays great but the shaders makes it slow and has FPS drops but it works great",
     "reports": [
-      {
-        "device": "iPhone 13",
-        "platform": "ios",
-        "osVersion": "27.2.1",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "great",
-        "date": "2026-12-20",
-        "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
-        "screenshots": [],
-        "source": "github",
-        "build": {
-          "appVersion": "2.4.4",
-          "buildNumber": "12502",
-          "commitShort": "c60adae7b"
-        }
-      },
       {
         "device": "iPhone 17 Pro",
         "platform": "ios",
@@ -35427,52 +35391,52 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
-        "updatedAt": "2026-12-20",
-        "reportCount": 4,
+        "notes": "Plays great but the shaders makes it slow and has FPS drops but it works great",
+        "updatedAt": "2026-12-19",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPhone 13",
+          "device": "iPhone 17 Pro",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "26.4.2",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-20",
-          "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
+          "date": "2026-12-19",
+          "notes": "Plays great but the shaders makes it slow and has FPS drops but it works great",
           "screenshots": [],
-          "source": "github",
+          "source": "app",
           "build": {
-            "appVersion": "2.4.4",
+            "appVersion": "2.4.1",
             "buildNumber": "12502",
             "commitShort": "c60adae7b"
           }
         },
         "bestReport": {
-          "device": "iPhone 13",
+          "device": "iPhone 17 Pro",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "26.4.2",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-20",
-          "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
+          "date": "2026-12-19",
+          "notes": "Plays great but the shaders makes it slow and has FPS drops but it works great",
           "screenshots": [],
-          "source": "github",
+          "source": "app",
           "build": {
-            "appVersion": "2.4.4",
+            "appVersion": "2.4.1",
             "buildNumber": "12502",
             "commitShort": "c60adae7b"
           }
         },
-        "device": "iPhone 13",
+        "device": "iPhone 17 Pro",
         "platform": "ios",
-        "osVersion": "27.2.1",
+        "osVersion": "26.4.2",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.4",
+          "appVersion": "2.4.1",
           "buildNumber": "12502",
           "commitShort": "c60adae7b"
         }
@@ -59498,37 +59462,38 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16e",
+      "device": "iPad Air 13-inch (M3)",
       "platform": "ios",
-      "osVersion": "26.4.2",
+      "osVersion": "27.4",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-06-03",
-    "issueNumber": 464,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/464",
-    "notes": "The game loads and is playable on XeniOS. Minor texture inaccuracies, visual artifacts, and occasional graphical errors are present. Performance is poor, with significant lag and extremely low FPS throughout gameplay. Despite these issues, the game remains functional and can be played.",
+    "updatedAt": "2026-12-20",
+    "issueNumber": 973,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/973",
+    "notes": "Runs okay, But my crowd is pink for some reason.",
     "reports": [
       {
-        "device": "iPhone 16e",
+        "device": "iPad Air 13-inch (M3)",
         "platform": "ios",
-        "osVersion": "26.4.2",
+        "osVersion": "27.4",
         "arch": "arm64",
         "gpuBackend": "msl",
         "status": "playable",
         "perf": "ok",
-        "date": "2026-06-03",
-        "notes": "The game loads and is playable on XeniOS. Minor texture inaccuracies, visual artifacts, and occasional graphical errors are present. Performance is poor, with significant lag and extremely low FPS throughout gameplay. Despite these issues, the game remains functional and can be played.",
+        "date": "2026-12-20",
+        "notes": "Runs okay, But my crowd is pink for some reason.",
         "screenshots": [],
         "source": "app",
         "build": {
-          "appVersion": "1.0.0",
-          "buildNumber": "0",
-          "commitShort": "39be0d65a"
+          "appVersion": "2.4.4",
+          "buildNumber": "12561",
+          "commitShort": "268863e64"
         }
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4541097B/1797774513522-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4541097B/1780445277556-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4541097B/1780445277556-2.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4541097B/1780445277556-3.jpg",
@@ -59538,54 +59503,54 @@
       "all": {
         "status": "playable",
         "perf": "ok",
-        "notes": "The game loads and is playable on XeniOS. Minor texture inaccuracies, visual artifacts, and occasional graphical errors are present. Performance is poor, with significant lag and extremely low FPS throughout gameplay. Despite these issues, the game remains functional and can be played.",
-        "updatedAt": "2026-06-03",
+        "notes": "Runs okay, But my crowd is pink for some reason.",
+        "updatedAt": "2026-12-20",
         "reportCount": 1,
         "latestReport": {
-          "device": "iPhone 16e",
+          "device": "iPad Air 13-inch (M3)",
           "platform": "ios",
-          "osVersion": "26.4.2",
+          "osVersion": "27.4",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "ok",
-          "date": "2026-06-03",
-          "notes": "The game loads and is playable on XeniOS. Minor texture inaccuracies, visual artifacts, and occasional graphical errors are present. Performance is poor, with significant lag and extremely low FPS throughout gameplay. Despite these issues, the game remains functional and can be played.",
+          "date": "2026-12-20",
+          "notes": "Runs okay, But my crowd is pink for some reason.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "0",
-            "commitShort": "39be0d65a"
+            "appVersion": "2.4.4",
+            "buildNumber": "12561",
+            "commitShort": "268863e64"
           }
         },
         "bestReport": {
-          "device": "iPhone 16e",
+          "device": "iPad Air 13-inch (M3)",
           "platform": "ios",
-          "osVersion": "26.4.2",
+          "osVersion": "27.4",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "ok",
-          "date": "2026-06-03",
-          "notes": "The game loads and is playable on XeniOS. Minor texture inaccuracies, visual artifacts, and occasional graphical errors are present. Performance is poor, with significant lag and extremely low FPS throughout gameplay. Despite these issues, the game remains functional and can be played.",
+          "date": "2026-12-20",
+          "notes": "Runs okay, But my crowd is pink for some reason.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "0",
-            "commitShort": "39be0d65a"
+            "appVersion": "2.4.4",
+            "buildNumber": "12561",
+            "commitShort": "268863e64"
           }
         },
-        "device": "iPhone 16e",
+        "device": "iPad Air 13-inch (M3)",
         "platform": "ios",
-        "osVersion": "26.4.2",
+        "osVersion": "27.4",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.0",
-          "buildNumber": "0",
-          "commitShort": "39be0d65a"
+          "appVersion": "2.4.4",
+          "buildNumber": "12561",
+          "commitShort": "268863e64"
         }
       }
     }
@@ -78963,6 +78928,24 @@
         }
       },
       {
+        "device": "iPhone 17 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-20",
+        "notes": "Runs fantastic",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.2",
+          "buildNumber": "12542",
+          "commitShort": "744149324"
+        }
+      },
+      {
         "device": "iPhone 17",
         "platform": "ios",
         "osVersion": "26.3.1",
@@ -79004,6 +78987,7 @@
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1797791513414-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1797515126431-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1796928418162-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1796582200860-1.jpg",
@@ -79022,8 +79006,7 @@
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1776600642715-4.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1775270340275-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774665519540-1.jpg",
-      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774665519540-2.jpg",
-      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774665519540-3.jpg"
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774665519540-2.jpg"
     ],
     "summaries": {
       "all": {
@@ -79031,7 +79014,7 @@
         "perf": "great",
         "notes": "stable 30 fps throughout city and all. 60 fps fluctuates for a bit but is also usable and enjoyable. didn't much test 120 as it is excessive and unnecessary stress. the few times i used it though it did have some dips but was usable.",
         "updatedAt": "2026-12-20",
-        "reportCount": 3,
+        "reportCount": 4,
         "latestReport": {
           "device": "iPad Pro 11-inch (M5)",
           "platform": "ios",
