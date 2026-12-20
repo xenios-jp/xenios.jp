@@ -79064,11 +79064,29 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "issueNumber": 946,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/946",
     "notes": "30fps on duo",
     "reports": [
+      {
+        "device": "iPhone 17 Pro",
+        "platform": "ios",
+        "osVersion": "26.4.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "nothing",
+        "perf": "n/a",
+        "date": "2026-12-20",
+        "notes": "Crashed during the loading screen",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      },
       {
         "device": "iPhone19,4",
         "platform": "ios",
@@ -79103,18 +79121,18 @@
         "status": "playable",
         "perf": "great",
         "notes": "30fps on duo",
-        "updatedAt": "2026-12-19",
-        "reportCount": 1,
+        "updatedAt": "2026-12-20",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone19,4",
+          "device": "iPhone 17 Pro",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "26.4.2",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "playable",
-          "perf": "great",
-          "date": "2026-12-19",
-          "notes": "30fps on duo",
+          "status": "nothing",
+          "perf": "n/a",
+          "date": "2026-12-20",
+          "notes": "Crashed during the loading screen",
           "screenshots": [],
           "source": "app",
           "build": {
