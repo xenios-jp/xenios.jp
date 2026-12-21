@@ -70939,8 +70939,8 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-21",
-    "issueNumber": 391,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/391",
+    "issueNumber": 975,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/975",
     "notes": "Artifact",
     "reports": [
       {
@@ -141213,24 +141213,93 @@
     "titleIds": [
       "5553080C"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "macos"
+    ],
+    "lastReport": {
+      "device": "MacBook Air",
+      "platform": "macos",
+      "osVersion": "26.6.2",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-21",
+    "issueNumber": 976,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/976",
+    "notes": "Works perfectly with few stutters and 45 frames and possibly up",
+    "reports": [
+      {
+        "device": "MacBook Air",
+        "platform": "macos",
+        "osVersion": "26.6.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-21",
+        "notes": "Works perfectly with few stutters and 45 frames and possibly up",
+        "screenshots": [],
+        "source": "github",
+        "build": {
+          "appVersion": "2.4.5",
+          "buildNumber": "45"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "Works perfectly with few stutters and 45 frames and possibly up",
+        "updatedAt": "2026-12-21",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "MacBook Air",
+          "platform": "macos",
+          "osVersion": "26.6.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-21",
+          "notes": "Works perfectly with few stutters and 45 frames and possibly up",
+          "screenshots": [],
+          "source": "github",
+          "build": {
+            "appVersion": "2.4.5",
+            "buildNumber": "45"
+          }
+        },
+        "bestReport": {
+          "device": "MacBook Air",
+          "platform": "macos",
+          "osVersion": "26.6.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-21",
+          "notes": "Works perfectly with few stutters and 45 frames and possibly up",
+          "screenshots": [],
+          "source": "github",
+          "build": {
+            "appVersion": "2.4.5",
+            "buildNumber": "45"
+          }
+        },
+        "device": "MacBook Air",
+        "platform": "macos",
+        "osVersion": "26.6.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.5",
+          "buildNumber": "45"
+        }
       }
     }
   },

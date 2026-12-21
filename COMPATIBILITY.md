@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **487 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **488 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **326** · 🔵 In-Game: **61** · 🟡 Intro: **20** · 🟠 Loads: **37** · 🔴 Doesn't Boot: **43**
+> 🟢 Playable: **327** · 🔵 In-Game: **61** · 🟡 Intro: **20** · 🟠 Loads: **37** · 🔴 Doesn't Boot: **43**
 >
-> 📱 iOS: **457** · 🖥️ macOS: **90**
+> 📱 iOS: **457** · 🖥️ macOS: **91**
 
 ## Legend
 
@@ -232,6 +232,7 @@
 | 🟢 | Plants vs. Zombies | `584109FF` | 📱 iOS | Playable | 🚀 Great | iPhone 18 Pro | 2026-11-07 |
 | 🟢 | Portal 2 | `45410912` | 📱 iOS | Playable | 🚀 Great | iPhone 15 Pro Max | 2026-12-09 |
 | 🟢 | Portal: Still Alive | `58410960` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-09-13 |
+| 🟢 | Prince of Persia (2008) | `5553080C` | 🖥️ macOS | Playable | 🚀 Great | MacBook Air | 2026-12-21 |
 | 🟢 | Pro Evolution Soccer 2011 / PES 2011 | `4B4E081D` | 📱 iOS | Playable | 🐢 Poor | iPhone 16e | 2026-05-20 |
 | 🟢 | Pro Evolution Soccer 2012 / PES 2012 | `4B4E0837` | 📱 iOS | Playable | 👌 OK | iPhone 16 Pro | 2026-04-25 |
 | 🟢 | Pro Evolution Soccer 2013 / PES 2013 | `4B4E084C` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPhone 15 | 2026-12-06 |
