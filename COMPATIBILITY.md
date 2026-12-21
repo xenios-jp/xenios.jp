@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **489 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **491 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **328** · 🔵 In-Game: **61** · 🟡 Intro: **20** · 🟠 Loads: **37** · 🔴 Doesn't Boot: **43**
+> 🟢 Playable: **332** · 🔵 In-Game: **60** · 🟡 Intro: **20** · 🟠 Loads: **37** · 🔴 Doesn't Boot: **42**
 >
-> 📱 iOS: **458** · 🖥️ macOS: **91**
+> 📱 iOS: **461** · 🖥️ macOS: **91**
 
 ## Legend
 
@@ -88,7 +88,7 @@
 | 🟢 | Dark Souls | `4E4D083A` | 📱 iOS | Playable | 👌 OK | iPhone 15 Pro Max | 2026-11-15 |
 | 🟢 | Dark Souls 2 | `465307E4` | 📱 iOS | Playable | 🐢 Poor | iPhone 17 Pro Max | 2026-07-22 |
 | 🟢 | DAYTONA USA | `58410B1D` | 📱 iOS | Playable | 🚀 Great | iPad Pro 13-inch (M5) | 2026-06-11 |
-| 🟢 | DB: Raging Blast 2 | `4E4D0826` | 📱 iOS | Playable | 🐢 Poor | iPad Pro (M2) | 2026-03-03 |
+| 🟢 | DB: Raging Blast 2 | `4E4D0826` | 📱 iOS | Playable | 🚀 Great | iPhone 13 | 2026-12-21 |
 | 🟢 | Dead Island | `4B4D07DF` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-04-20 |
 | 🟢 | DEAD OR ALIVE 4 | `544307D1` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | Mac Studio (M4 Max) | 2026-11-22 |
 | 🟢 | Dead or Alive Xtreme 2 | `544307D2` | 📱 iOS | Playable | 🚀 Great | iPad Pro 12.9-inch (M2) | 2026-11-06 |
@@ -97,6 +97,7 @@
 | 🟢 | Dead to Rights: Retribution | `4E4D07F5` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-18 |
 | 🟢 | Deadly Premonition | `4D5607D1` | 📱 iOS | Playable | 👌 OK | iPad (A16) | 2026-03-09 |
 | 🟢 | Deadpool | `415608EC` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Pro | 2026-11-14 |
+| 🟢 | Death Tank | `58410910` | 📱 iOS | Playable | 🚀 Great | Unknown model | 2026-12-21 |
 | 🟢 | Def Jam Icon | `454107EE` | 📱 iOS | Playable | 🐢 Poor | iPhone 17 Pro Max | 2026-07-18 |
 | 🟢 | Devil May Cry | `43430824` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-11-18 |
 | 🟢 | Devil May Cry 4 | `434307DF` | 📱 iOS | Playable | 🐢 Poor | iPhone 14 Pro | 2026-06-11 |
@@ -145,6 +146,7 @@
 | 🟢 | Gears of War 3 | `4D5308AB` | 🖥️ macOS, 📱 iOS | Playable | 🚀 Great | iPhone 3G | 2026-10-03 |
 | 🟢 | Gears of War: Judgment | `4D530A26` | 📱 iOS | Playable | 🐢 Poor | iPhone 17 Pro Max | 2026-03-17 |
 | 🟢 | Geometry Wars Evolved | `584107ED` | 📱 iOS | Playable | 🚀 Great | iPhone 13 | 2026-03-10 |
+| 🟢 | Geometry Wars Evolved² | `584108FF` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | Unknown model | 2026-12-21 |
 | 🟢 | Goat Simulator | `58411498` | 📱 iOS | Playable | 👌 OK | iPad Mini (A17 Pro) | 2026-12-12 |
 | 🟢 | Golden Axe: Beast Rider | `534507E5` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-17 |
 | 🟢 | GoldenEye: 007 Reloaded | `415608AF` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-05-09 |
@@ -202,6 +204,7 @@
 | 🟢 | Mortal Kombat Arcade Kollection | `58410B62` | 📱 iOS | Playable | 🐢 Poor | iPhone 17 Pro Max | 2026-06-24 |
 | 🟢 | Mortal Kombat Komplete Edition | `575207FD` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-11-09 |
 | 🟢 | Mortal Kombat vs. DC Universe | `4D5707E9` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro | 2026-12-08 |
+| 🟢 | MX vs ATV Reflex | `54510829` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-12-21 |
 | 🟢 | N+ | `5841085C` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro | 2026-12-19 |
 | 🟢 | NAMCO MUSEUM V.A. | `4E4D87F3` | 📱 iOS | Playable | 🚀 Great | iPad Pro 13-inch (M5) | 2026-11-07 |
 | 🟢 | Naruto Shippuden: Ultimate Ninja Storm Generations | `4E4D0842` | 📱 iOS | Playable | 🐢 Poor | iPhone 16 Pro Max | 2026-03-19 |
@@ -293,6 +296,7 @@
 | 🟢 | Star Wars: The Force Unleashed II | `4C4107F2` | 📱 iOS | Playable | 🚀 Great | iPad Pro 12.9-inch (M2) | 2026-11-06 |
 | 🟢 | Steins;Gate Hiyoku Renri no Darling | `465607E8` | 📱 iOS | Playable | 🚀 Great | iPhone 17 | 2026-03-02 |
 | 🟢 | Stranglehold | `4D5707D2` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPhone Duo | 2026-12-17 |
+| 🟢 | Street Fighter IV (Original) | `434307E1` | 📱 iOS | Playable | 🚀 Great | Unknown model | 2026-12-21 |
 | 🟢 | STREET FIGHTER X TEKKEN | `4343080F` | 📱 iOS | Playable | 🚀 Great | iPad Pro 11-inch (M2) | 2026-11-12 |
 | 🟢 | Super Street Fighter 2 THD | `584108A4` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-06-25 |
 | 🟢 | Superman Returns | `454107ED` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-08-15 |
@@ -371,7 +375,6 @@
 | 🔵 | Fight Night Round 3 | `454107DE` | 📱 iOS | In-Game | 🐢 Poor | iPhone 16e | 2026-03-10 |
 | 🔵 | Final Fantasy XIII-2 | `53510806` | 📱 iOS | In-Game | 🐢 Poor | iPhone 17 | 2026-12-21 |
 | 🔵 | Frontlines: Fuel of War | `545107D8` | 🖥️ macOS | In-Game | 🐢 Poor | MacBook Neo | 2026-03-19 |
-| 🔵 | Geometry Wars Evolved² | `584108FF` | 🖥️ macOS | In-Game | 🐢 Poor | MacBook Pro (M1) | 2026-04-12 |
 | 🔵 | Guitar Hero 5 | `41560840` | 📱 iOS, 🖥️ macOS | In-Game | 🐢 Poor | iPhone 13 mini | 2026-03-22 |
 | 🔵 | Guitar Hero Metallica | `41560830` | 🖥️ macOS, 📱 iOS | In-Game | 👌 OK | MacBook Pro (M4) | 2026-03-22 |
 | 🔵 | Guitar Hero Van Halen | `4156083D` | 🖥️ macOS, 📱 iOS | In-Game | 👌 OK | MacBook Pro (M4) | 2026-03-22 |
@@ -483,7 +486,6 @@
 | 🔴 | LEGO Star Wars: The Force Awakens | `57520851` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 14 | 2026-03-16 |
 | 🔴 | Mighty No. 9 | `584114A4` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 13 | 2026-03-09 |
 | 🔴 | MLB 2K12 | `5454089E` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 17 | 2026-05-27 |
-| 🔴 | MX vs ATV Reflex | `54510829` | 📱 iOS | Doesn't Boot | ➖ N/A | iPad Pro 11-inch (M2) | 2026-06-15 |
 | 🔴 | NBA 2K12 | `54540894` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16 Pro Max | 2026-03-13 |
 | 🔴 | NBA 2K7 | `545407EF` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16e | 2026-03-11 |
 | 🔴 | Need for Speed Hot Pursuit | `45410903` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 15 | 2026-03-29 |
