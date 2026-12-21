@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **488 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **489 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **327** · 🔵 In-Game: **61** · 🟡 Intro: **20** · 🟠 Loads: **37** · 🔴 Doesn't Boot: **43**
+> 🟢 Playable: **328** · 🔵 In-Game: **61** · 🟡 Intro: **20** · 🟠 Loads: **37** · 🔴 Doesn't Boot: **43**
 >
-> 📱 iOS: **457** · 🖥️ macOS: **91**
+> 📱 iOS: **458** · 🖥️ macOS: **91**
 
 ## Legend
 
@@ -69,6 +69,7 @@
 | 🟢 | Call of Duty: Black Ops | `41560855` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Pro Max | 2026-12-20 |
 | 🟢 | Call of Duty: Black Ops II | `415608C3` | 📱 iOS | Playable | 🚀 Great | iPhone 13 | 2026-12-20 |
 | 🟢 | Call of Duty: Black Ops III | `4156091D` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-19 |
+| 🟢 | Call of Duty: Ghosts | `415608FC` | 📱 iOS | Playable | 👌 OK | iPhone 15 Pro | 2026-12-21 |
 | 🟢 | Call of Duty: Modern Warfare 2 | `41560817` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro | 2026-11-29 |
 | 🟢 | Call Of Duty: Modern Warfare 3 | `415608CB` | 📱 iOS | Playable | 👌 OK | iPhone 16 | 2026-07-07 |
 | 🟢 | Call Of Duty: World At War | `4156081C` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-18 |
@@ -430,7 +431,7 @@
 | 🟡 | WWE 13 | `545108B4` | 📱 iOS | Intro | 🐢 Poor | iPhone 15 Pro | 2026-03-29 |
 | 🟠 | AC/DC LIVE: Rock Band | `45410889` | 🖥️ macOS | Loads | 🚀 Great | MacBook Pro (M4) | 2026-03-23 |
 | 🟠 | Avatar: The Last Airbender - The Burning Earth | `545107E1` | 📱 iOS | Loads | 🐢 Poor | iPhone 16 Pro Max | 2026-03-19 |
-| 🟠 | Battlefield 3 | `45410950` | 📱 iOS | Loads | 🐢 Poor | iPhone 16 | 2026-03-11 |
+| 🟠 | Battlefield 3 | `45410950` | 📱 iOS | Loads | 🐢 Poor | iPhone 15 Pro | 2026-12-21 |
 | 🟠 | Crysis 3 | `4541098E` | 📱 iOS | Loads | 🐢 Poor | iPad Pro (M5) | 2026-03-09 |
 | 🟠 | de Blob 2 | `54510865` | 🖥️ macOS | Loads | 🚀 Great | MacBook Pro (M1) | 2026-08-15 |
 | 🟠 | Epic Mickey 2 The Power Of Two | `42560816` | 📱 iOS | Loads | 🐢 Poor | iPhone 15 Pro Max | 2026-03-08 |

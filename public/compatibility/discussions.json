@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T09:23:59.707Z",
+  "generatedAt": "2026-12-21T10:39:55.110Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -2689,10 +2689,58 @@
     },
     "45410950": {
       "titleId": "45410950",
-      "issueNumber": 187,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/187",
-      "updatedAt": "2026-03-11",
+      "issueNumber": 977,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/977",
+      "updatedAt": "2026-12-21",
       "entries": [
+        {
+          "id": "comment-7909316414",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/977#issuecomment-7909316414",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-21",
+          "createdAtMs": 1797849440000,
+          "issueNumber": 977,
+          "excerpt": "Title: Battlefield 3 Recomp freezes during respawn on XeniOS 2.4.5 build 12570 (iPhone 15 Pro)\n\nDevice: iPhone 15 Pro (Apple A17 Pro)\nXeniOS version: 2.4.5 build 12570\nRenderer: Apple Metal\nGame: Battlefield 3 Recomp\n\nDescription:\n\nBattlefield 3 Recomp runs at approximately 22–30 FPS during gameplay. However, when the player dies, the game freezes during the respawn/loading process.\n\nThe screen stops updating and controller input becomes completely unresponsive. Restarting the game is required to continue playing.\n\nThis issue persists after updating to XeniOS 2.4.5 build 12570.\n\nRelevant log messages:\n\n* INDIRECT RINGBUFFER: Failed to execute packet.\n* GuestScheduler: no guest frame presented in 2000 watchdog ticks\n* GPU worker did not reach a pause point in 3000 ms\n\nCould this be related to Metal GPU command submission, synchronization, or guest scheduler handling during the respawn process?\n\nI have attached the XeniOS log for investigation.\n\nThank you for your work on XeniOS.",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410950/1797849431675-1.jpg"
+          ],
+          "meta": {
+            "status": "loads",
+            "perf": "poor",
+            "device": "iPhone 15 Pro",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.5",
+            "buildNumber": "12570",
+            "commitShort": "`ab7a8608f`"
+          }
+        },
+        {
+          "id": "issue-977",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/977",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-21",
+          "createdAtMs": 1797848788000,
+          "issueNumber": 977,
+          "excerpt": "Frezze",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410950/1797848780835-1.jpg"
+          ],
+          "meta": {
+            "status": "loads",
+            "perf": "poor",
+            "device": "iPhone 15 Pro",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.5",
+            "buildNumber": "12570",
+            "commitShort": "`ab7a8608f`"
+          }
+        },
         {
           "id": "issue-187",
           "type": "issue",
@@ -5291,6 +5339,36 @@
             "appVersion": "2.3.5",
             "buildNumber": "12326",
             "commitShort": "`0761cac73`"
+          }
+        }
+      ]
+    },
+    "415608FC": {
+      "titleId": "415608FC",
+      "issueNumber": 978,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/978",
+      "updatedAt": "2026-12-21",
+      "entries": [
+        {
+          "id": "issue-978",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/978",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-21",
+          "createdAtMs": 1797848863000,
+          "issueNumber": 978,
+          "excerpt": "Load shader somtimes isnt smooth",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "ok",
+            "device": "iPhone 15 Pro",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.5",
+            "buildNumber": "12570",
+            "commitShort": "`ab7a8608f`"
           }
         }
       ]
