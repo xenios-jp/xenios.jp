@@ -78630,24 +78630,42 @@
       "545407F2"
     ],
     "status": "playable",
-    "perf": "poor",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios",
       "macos"
     ],
     "lastReport": {
-      "device": "iPhone 13 Pro Max",
+      "device": "iPad Pro 11-inch (M4)",
       "platform": "ios",
       "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "issueNumber": 41,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/41",
-    "notes": "It runs poorly but the game is playable without major glitches",
+    "notes": "Run smoothly, 40-60 fps",
     "reports": [
+      {
+        "device": "iPad Pro 11-inch (M4)",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-20",
+        "notes": "Run smoothly, 40-60 fps",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.5",
+          "buildNumber": "12570",
+          "commitShort": "ab7a8608f"
+        }
+      },
       {
         "device": "iPhone 13 Pro Max",
         "platform": "ios",
@@ -78831,55 +78849,55 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "poor",
-        "notes": "It runs poorly but the game is playable without major glitches",
-        "updatedAt": "2026-12-19",
-        "reportCount": 9,
+        "perf": "great",
+        "notes": "Run smoothly, 40-60 fps",
+        "updatedAt": "2026-12-20",
+        "reportCount": 10,
         "latestReport": {
-          "device": "iPhone 13 Pro Max",
+          "device": "iPad Pro 11-inch (M4)",
           "platform": "ios",
           "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "poor",
-          "date": "2026-12-19",
-          "notes": "It runs poorly but the game is playable without major glitches",
+          "perf": "great",
+          "date": "2026-12-20",
+          "notes": "Run smoothly, 40-60 fps",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.1",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
+            "appVersion": "2.4.5",
+            "buildNumber": "12570",
+            "commitShort": "ab7a8608f"
           }
         },
         "bestReport": {
-          "device": "iPhone 13 Pro Max",
+          "device": "iPad Pro 11-inch (M4)",
           "platform": "ios",
           "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "poor",
-          "date": "2026-12-19",
-          "notes": "It runs poorly but the game is playable without major glitches",
+          "perf": "great",
+          "date": "2026-12-20",
+          "notes": "Run smoothly, 40-60 fps",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.1",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
+            "appVersion": "2.4.5",
+            "buildNumber": "12570",
+            "commitShort": "ab7a8608f"
           }
         },
-        "device": "iPhone 13 Pro Max",
+        "device": "iPad Pro 11-inch (M4)",
         "platform": "ios",
         "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.1",
-          "buildNumber": "12502",
-          "commitShort": "c60adae7b"
+          "appVersion": "2.4.5",
+          "buildNumber": "12570",
+          "commitShort": "ab7a8608f"
         }
       }
     }
@@ -138111,40 +138129,40 @@
     "titleIds": [
       "425607D9"
     ],
-    "status": "playable",
-    "perf": "ok",
+    "status": "intro",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPad Pro 11 inch 5th Gen",
+      "device": "arm64",
       "platform": "ios",
-      "osVersion": "26.3.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-03-18",
-    "issueNumber": 293,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/293",
-    "notes": "Lags at the beginning of a race but once you get to top 5 the speed goes back to normal. But solo races are at full speed.",
+    "updatedAt": "2026-12-20",
+    "issueNumber": 974,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/974",
+    "notes": "The restarted the memory so now I have to restart everything",
     "reports": [
       {
-        "device": "iPad Pro 11 inch 5th Gen",
+        "device": "arm64",
         "platform": "ios",
-        "osVersion": "26.3.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "ok",
-        "date": "2026-03-18",
-        "notes": "Lags at the beginning of a race but once you get to top 5 the speed goes back to normal. But solo races are at full speed.",
+        "status": "intro",
+        "perf": "great",
+        "date": "2026-12-20",
+        "notes": "The restarted the memory so now I have to restart everything",
         "screenshots": [],
         "source": "app",
         "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
+          "appVersion": "2.4.5",
+          "buildNumber": "12570",
+          "commitShort": "ab7a8608f"
         }
       }
     ],
@@ -138153,56 +138171,56 @@
     ],
     "summaries": {
       "all": {
-        "status": "playable",
-        "perf": "ok",
-        "notes": "Lags at the beginning of a race but once you get to top 5 the speed goes back to normal. But solo races are at full speed.",
-        "updatedAt": "2026-03-18",
+        "status": "intro",
+        "perf": "great",
+        "notes": "The restarted the memory so now I have to restart everything",
+        "updatedAt": "2026-12-20",
         "reportCount": 1,
         "latestReport": {
-          "device": "iPad Pro 11 inch 5th Gen",
+          "device": "arm64",
           "platform": "ios",
-          "osVersion": "26.3.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "playable",
-          "perf": "ok",
-          "date": "2026-03-18",
-          "notes": "Lags at the beginning of a race but once you get to top 5 the speed goes back to normal. But solo races are at full speed.",
+          "status": "intro",
+          "perf": "great",
+          "date": "2026-12-20",
+          "notes": "The restarted the memory so now I have to restart everything",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.4.5",
+            "buildNumber": "12570",
+            "commitShort": "ab7a8608f"
           }
         },
         "bestReport": {
-          "device": "iPad Pro 11 inch 5th Gen",
+          "device": "arm64",
           "platform": "ios",
-          "osVersion": "26.3.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "playable",
-          "perf": "ok",
-          "date": "2026-03-18",
-          "notes": "Lags at the beginning of a race but once you get to top 5 the speed goes back to normal. But solo races are at full speed.",
+          "status": "intro",
+          "perf": "great",
+          "date": "2026-12-20",
+          "notes": "The restarted the memory so now I have to restart everything",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.4.5",
+            "buildNumber": "12570",
+            "commitShort": "ab7a8608f"
           }
         },
-        "device": "iPad Pro 11 inch 5th Gen",
+        "device": "arm64",
         "platform": "ios",
-        "osVersion": "26.3.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
+          "appVersion": "2.4.5",
+          "buildNumber": "12570",
+          "commitShort": "ab7a8608f"
         }
       }
     }

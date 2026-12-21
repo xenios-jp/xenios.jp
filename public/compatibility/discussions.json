@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:23:27.698Z",
+  "generatedAt": "2026-12-20T23:59:58.010Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -5256,6 +5256,62 @@
         }
       ]
     },
+    "425607D9": {
+      "titleId": "425607D9",
+      "issueNumber": 974,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/974",
+      "updatedAt": "2026-12-20",
+      "entries": [
+        {
+          "id": "issue-974",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/974",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-20",
+          "createdAtMs": 1797807707000,
+          "issueNumber": 974,
+          "excerpt": "The restarted the memory so now I have to restart everything",
+          "images": [],
+          "meta": {
+            "status": "intro",
+            "perf": "great",
+            "device": "arm64",
+            "platform": "iOS",
+            "osVersion": "iOS 27.3",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.5",
+            "buildNumber": "12570",
+            "commitShort": "`ab7a8608f`"
+          }
+        },
+        {
+          "id": "issue-293",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/293",
+          "author": "xenios-jp",
+          "createdAt": "2026-03-18",
+          "createdAtMs": 1773849273000,
+          "issueNumber": 293,
+          "excerpt": "Lags at the beginning of a race but once you get to top 5 the speed goes back to normal. But solo races are at full speed.",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/425607D9/1773849270153-1.jpg"
+          ],
+          "meta": {
+            "status": "playable",
+            "perf": "ok",
+            "device": "iPad Pro 11 inch 5th Gen",
+            "platform": "iOS",
+            "osVersion": "iOS 26.3.1",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "1.0.1",
+            "buildNumber": "9288",
+            "buildStage": "stable",
+            "commitShort": "`056d2f64d`"
+          }
+        }
+      ]
+    },
     "4541097B": {
       "titleId": "4541097B",
       "issueNumber": 973,
@@ -8222,8 +8278,30 @@
       "titleId": "545407F2",
       "issueNumber": 912,
       "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/912",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "entries": [
+        {
+          "id": "comment-7897090114",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/912#issuecomment-7897090114",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-20",
+          "createdAtMs": 1797810940000,
+          "issueNumber": 912,
+          "excerpt": "Run smoothly, 40-60 fps",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPad Pro 11-inch (M4)",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.5",
+            "buildNumber": "12570",
+            "commitShort": "`ab7a8608f`"
+          }
+        },
         {
           "id": "comment-7874527648",
           "type": "comment",
@@ -8332,28 +8410,6 @@
             "appVersion": "2.3.3",
             "buildNumber": "11940",
             "commitShort": "`77cc1358b`"
-          }
-        },
-        {
-          "id": "issue-794",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/794",
-          "author": "xenios-jp",
-          "createdAt": "2026-11-13",
-          "createdAtMs": 1794607490000,
-          "issueNumber": 794,
-          "excerpt": "it works really REALLY well",
-          "images": [],
-          "meta": {
-            "status": "playable",
-            "perf": "great",
-            "device": "iPhone 17 Pro Max",
-            "platform": "iOS",
-            "osVersion": "iOS 27.0",
-            "gpuBackend": "MSL",
-            "appVersion": "2.3.2",
-            "buildNumber": "11934",
-            "commitShort": "`5533fbfd1`"
           }
         }
       ]
@@ -22887,40 +22943,6 @@
           "meta": {
             "status": "playable",
             "perf": "great",
-            "device": "iPad Pro 11 inch 5th Gen",
-            "platform": "iOS",
-            "osVersion": "iOS 26.3.1",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "buildStage": "stable",
-            "commitShort": "`056d2f64d`"
-          }
-        }
-      ]
-    },
-    "425607D9": {
-      "titleId": "425607D9",
-      "issueNumber": 293,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/293",
-      "updatedAt": "2026-03-18",
-      "entries": [
-        {
-          "id": "issue-293",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/293",
-          "author": "xenios-jp",
-          "createdAt": "2026-03-18",
-          "createdAtMs": 1773849273000,
-          "issueNumber": 293,
-          "excerpt": "Lags at the beginning of a race but once you get to top 5 the speed goes back to normal. But solo races are at full speed.",
-          "images": [
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/425607D9/1773849270153-1.jpg"
-          ],
-          "meta": {
-            "status": "playable",
-            "perf": "ok",
             "device": "iPad Pro 11 inch 5th Gen",
             "platform": "iOS",
             "osVersion": "iOS 26.3.1",
