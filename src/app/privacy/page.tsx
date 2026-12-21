@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import {
+  DISCORD_URL,
   EMULATOR_GITHUB_URL,
   XENIA_UPSTREAM_REPO_URL,
 } from "@/lib/constants";
@@ -9,7 +10,7 @@ export const metadata: Metadata = withCanonical(
   {
     title: "Privacy",
     description:
-      "Privacy policy for the XeniOS website, the XeniOS app's crash reports and performance statistics, and related community resources.",
+      "How XeniOS handles game libraries, optional online services and diagnostics on the website and in the app.",
   },
   "/privacy"
 );
@@ -59,27 +60,95 @@ export default function PrivacyPage() {
         </section>
 
         <section
+          id="store"
+          className="scroll-mt-24 rounded-xl border border-border bg-bg-surface p-6 md:p-8"
+        >
+          <h2 className="text-lg font-semibold text-text-primary">
+            XeniOS Emulator
+          </h2>
+          <div className="mt-3 space-y-3 text-[15px] leading-relaxed text-text-secondary">
+            <p>
+              You can play offline. Your library, settings, local profiles,
+              saves and logs stay on your device unless you choose to share or
+              sync them. XeniOS reads file metadata and available storage to
+              manage imports and saves, and uses system timers for emulation.
+              XeniOS does not use advertising trackers.
+            </p>
+            <p>
+              On Apple TV, games and saves are stored in a local cache that tvOS
+              can clear when it needs space. The current Apple TV build has no
+              project online services or diagnostic uploads.
+            </p>
+            <p>
+              On iPhone, iPad and Mac, Online Features is optional. When enabled, XeniOS requests
+              compatibility data and game artwork. Artwork requests can send
+              a game identifier and your IP address to image hosts, including
+              GitHub. XeniOS also counts active games.
+            </p>
+            <p>
+              Compatibility reports are public. Submitting one publishes the
+              game ID, ratings, optional notes and screenshots, device model,
+              operating system and app build to the tracker and GitHub. A copy
+              may also appear on Discord. Check images for personal details
+              before sharing them. Deleting a profile does not remove public
+              posts or copies others have made. To request a correction or
+              removal, contact the project with the report link.
+            </p>
+            <p>
+              Online profiles use a gamertag, profile identifiers and linked
+              devices to support sign-in, friends, invitations and multiplayer.
+              System Link can connect directly or through a relay. Other
+              players may see your IP address and profile ID. Voice chat uses
+              your microphone to send audio to other players when you enable
+              it and grant microphone access. Use the player
+              card to block or report another player.
+            </p>
+            <p>
+              Turn off Online Features in Settings &gt; Privacy to stop using
+              these services. To delete an online account, open its profile
+              and choose Delete Account. Removing a profile from one device
+              only removes the local copy. Share Diagnostics requires a separate
+              choice and can be turned off independently.
+            </p>
+            <p>
+              Your file provider or system backup may sync files you select.
+              Delete imported copies in Files or Finder. Files outside the app
+              container remain until you remove them separately. Check any log
+              you share for private paths, game names and profile information.
+            </p>
+            <p>
+              Apple handles TestFlight crash reports and feedback separately
+              and may share them with the developer. See{" "}
+              <a className="text-accent underline" href="https://testflight.apple.com/">
+                TestFlight and privacy
+              </a>. For privacy questions, use the project contact links below.
+              Please keep personal data out of public issues.
+            </p>
+          </div>
+        </section>
+
+        <section
           id="app-diagnostics"
           className="scroll-mt-24 rounded-xl border border-border bg-bg-surface p-6 md:p-8"
         >
           <h2 className="text-lg font-semibold text-text-primary">
-            Crash reports and performance statistics in the XeniOS app
+            Optional XeniOS diagnostics
           </h2>
           <p className="mt-3 text-[15px] leading-relaxed text-text-secondary">
-            The XeniOS app can send anonymous crash reports and performance
+            The XeniOS app can send crash reports and performance
             statistics to help fix problems. It tells you before it sends
             anything, and sends them only while both Online Features and Share
-            Diagnostics are on (Settings &gt; About &gt; Privacy). You can turn
+            Diagnostics are on (Settings &gt; Privacy). You can turn
             off Share Diagnostics on its own, or choose Don&apos;t Send
-            Diagnostics when the app first asks: update checks, compatibility
-            data and the other online features keep working.
+            Diagnostics when the app first asks. Compatibility data and other
+            online features keep working.
           </p>
 
           <h3 className="mt-6 text-[15px] font-semibold text-text-primary">
             What is sent
           </h3>
           <ul className="mt-3 space-y-2 text-[15px] leading-relaxed text-text-secondary">
-            <li>• Your device model, iOS version and XeniOS version.</li>
+            <li>• Your device model, operating system version and XeniOS version.</li>
             <li>
               • For each game session: the game&apos;s title ID, frame rate,
               load time, shader compiles, GPU errors, time at each temperature
@@ -176,12 +245,16 @@ export default function PrivacyPage() {
 
         <section className="rounded-xl border border-border bg-bg-surface p-6 md:p-8">
           <h2 className="text-lg font-semibold text-text-primary">
-            Compliance statement
+            Privacy questions and removal requests
           </h2>
           <p className="mt-3 text-[15px] leading-relaxed text-text-secondary">
-            If you need clarification on any privacy-related process used by
-            the project or upstream repositories, please consult their
-            repository documentation.
+            Contact the XeniOS maintainers through{" "}
+            <a className="text-accent underline" href={DISCORD_URL}>
+              the project Discord
+            </a>. For a public compatibility report, include its link and explain
+            what you want removed. Ask for a private contact before sharing any
+            personal information. Never post account credentials or private logs
+            in a public channel. Copies made by other people may remain available.
           </p>
           <div className="mt-4 grid gap-2 text-[15px] text-text-secondary">
             <a
