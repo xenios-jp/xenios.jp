@@ -151,9 +151,17 @@ export default function PrivacyPage() {
             <li>• Your device model, operating system version and XeniOS version.</li>
             <li>
               • For each game session: the game&apos;s title ID, frame rate,
-              load time, shader compiles, GPU errors, time at each temperature
-              state and in Low Power Mode, memory use, display settings, and
-              how the session ended.
+              load time, shader compiles, CPU time and time spent waiting,
+              counts and times of system calls and code compiles (JIT or
+              interpreter), GPU errors, time at each temperature state and in
+              Low Power Mode, memory use, display settings, patches that
+              couldn&apos;t be applied (the patch name, the game&apos;s version and
+              why), and how the session ended. These are totals for the session.
+            </li>
+            <li>
+              • Every 5 minutes of play, at most 12 times per game a day: how
+              long one frame took to draw, step by step. Numbers only, never
+              pictures.
             </li>
             <li>
               • For a crash: the call stack (code locations in XeniOS and in
@@ -168,6 +176,7 @@ export default function PrivacyPage() {
           </h3>
           <ul className="mt-3 space-y-2 text-[15px] leading-relaxed text-text-secondary">
             <li>• Your files, file names or game files.</li>
+            <li>• Game code or the contents of game memory.</li>
             <li>
               • Your name, Apple Account, email address, contacts or location.
             </li>
