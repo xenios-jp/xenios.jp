@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **491 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **492 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **332** · 🔵 In-Game: **60** · 🟡 Intro: **20** · 🟠 Loads: **37** · 🔴 Doesn't Boot: **42**
+> 🟢 Playable: **333** · 🔵 In-Game: **60** · 🟡 Intro: **20** · 🟠 Loads: **37** · 🔴 Doesn't Boot: **42**
 >
-> 📱 iOS: **461** · 🖥️ macOS: **91**
+> 📱 iOS: **462** · 🖥️ macOS: **91**
 
 ## Legend
 
@@ -70,7 +70,7 @@
 | 🟢 | Call of Duty: Black Ops II | `415608C3` | 📱 iOS | Playable | 🚀 Great | iPhone 13 | 2026-12-20 |
 | 🟢 | Call of Duty: Black Ops III | `4156091D` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-19 |
 | 🟢 | Call of Duty: Ghosts | `415608FC` | 📱 iOS | Playable | 👌 OK | iPhone 15 Pro | 2026-12-21 |
-| 🟢 | Call of Duty: Modern Warfare 2 | `41560817` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro | 2026-11-29 |
+| 🟢 | Call of Duty: Modern Warfare 2 | `41560817` | 📱 iOS | Playable | 🚀 Great | Unknown model | 2026-12-22 |
 | 🟢 | Call Of Duty: Modern Warfare 3 | `415608CB` | 📱 iOS | Playable | 👌 OK | iPhone 16 | 2026-07-07 |
 | 🟢 | Call Of Duty: World At War | `4156081C` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-18 |
 | 🟢 | Castle Crashers | `584108B7` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro | 2026-12-19 |
@@ -333,6 +333,7 @@
 | 🟢 | Top Spin 4 | `54540859` | 📱 iOS | Playable | 🚀 Great | iPhone 15 Plus | 2026-11-24 |
 | 🟢 | Toy Story 3 | `425607E5` | 📱 iOS, 🖥️ macOS | Playable | 🐢 Poor | Mac Studio (M1 Max) | 2026-06-15 |
 | 🟢 | Transformers: Fall of Cybertron | `4156089C` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-06-24 |
+| 🟢 | Transformers: The Game | `415607F1` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-12-22 |
 | 🟢 | Transformers: War for Cybertron | `4156084C` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-06-24 |
 | 🟢 | Tron | `5841088E` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro | 2026-12-19 |
 | 🟢 | UFC Undisputed 3 | `5451087D` | 📱 iOS | Playable | 👌 OK | iPhone 17 Pro | 2026-12-03 |

@@ -36796,17 +36796,35 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16 Pro",
+      "device": "Unknown model",
       "platform": "ios",
-      "osVersion": "26.5",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-29",
+    "updatedAt": "2026-12-22",
     "issueNumber": 29,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/29",
-    "notes": "Plays so fine 💯. Just some minor graphics glitches i.e scope all reddish. 9/10",
+    "notes": "A few minor texture glitches here and there, but 100% playable on MacBook M1 Pro",
     "reports": [
+      {
+        "device": "Unknown model",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-22",
+        "notes": "A few minor texture glitches here and there, but 100% playable on MacBook M1 Pro",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.5",
+          "buildNumber": "12570",
+          "commitShort": "ab7a8608f"
+        }
+      },
       {
         "device": "iPhone 13 Pro Max",
         "platform": "ios",
@@ -37014,54 +37032,54 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Plays so fine 💯. Just some minor graphics glitches i.e scope all reddish. 9/10",
-        "updatedAt": "2026-11-29",
-        "reportCount": 11,
+        "notes": "A few minor texture glitches here and there, but 100% playable on MacBook M1 Pro",
+        "updatedAt": "2026-12-22",
+        "reportCount": 12,
         "latestReport": {
-          "device": "iPhone 13 Pro Max",
+          "device": "Unknown model",
           "platform": "ios",
-          "osVersion": "27.2.1",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "ok",
-          "date": "2026-11-29",
-          "notes": "When in Serious thermal states. Sometimes the frames go from 15-45 fps",
-          "screenshots": [],
-          "source": "app",
-          "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
-          }
-        },
-        "bestReport": {
-          "device": "iPhone 16 Pro",
-          "platform": "ios",
-          "osVersion": "26.5",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-06-27",
-          "notes": "Plays so fine 💯. Just some minor graphics glitches i.e scope all reddish. 9/10",
+          "date": "2026-12-22",
+          "notes": "A few minor texture glitches here and there, but 100% playable on MacBook M1 Pro",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.4.5",
+            "buildNumber": "12570",
+            "commitShort": "ab7a8608f"
           }
         },
-        "device": "iPhone 16 Pro",
+        "bestReport": {
+          "device": "Unknown model",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-22",
+          "notes": "A few minor texture glitches here and there, but 100% playable on MacBook M1 Pro",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.5",
+            "buildNumber": "12570",
+            "commitShort": "ab7a8608f"
+          }
+        },
+        "device": "Unknown model",
         "platform": "ios",
-        "osVersion": "26.5",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.4.5",
+          "buildNumber": "12570",
+          "commitShort": "ab7a8608f"
         }
       }
     }
@@ -193222,24 +193240,97 @@
     "titleIds": [
       "415607F1"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 17 Pro Max",
+      "platform": "ios",
+      "osVersion": "27.3",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-22",
+    "issueNumber": 984,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/984",
+    "notes": "Works great",
+    "reports": [
+      {
+        "device": "iPhone 17 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-22",
+        "notes": "Works great",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.5",
+          "buildNumber": "12570",
+          "commitShort": "ab7a8608f"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "Works great",
+        "updatedAt": "2026-12-22",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 17 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-22",
+          "notes": "Works great",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.5",
+            "buildNumber": "12570",
+            "commitShort": "ab7a8608f"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 17 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-22",
+          "notes": "Works great",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.5",
+            "buildNumber": "12570",
+            "commitShort": "ab7a8608f"
+          }
+        },
+        "device": "iPhone 17 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.5",
+          "buildNumber": "12570",
+          "commitShort": "ab7a8608f"
+        }
       }
     }
   },
