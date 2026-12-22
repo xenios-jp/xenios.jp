@@ -13,7 +13,7 @@ export const COMPATIBILITY_TRACKER_GITHUB_ISSUES_URL =
 export const COMPATIBILITY_TRACKER_REPORT_URL =
   `${COMPATIBILITY_TRACKER_GITHUB_ISSUES_URL}/new?template=compatibility_report.yml`;
 
-export const DISCORD_URL = "https://discord.gg/QwcTtNKTGf";
+export const DISCORD_URL = "https://discord.gg/wUz89bq3sm";
 export const KOFI_URL = "https://ko-fi.com/xenios";
 export const STIKDEBUG_URL = "https://github.com/StephenDev0/StikDebug";
 export const STIKDEBUG_RELEASES_URL = `${STIKDEBUG_URL}/releases`;
