@@ -61512,23 +61512,41 @@
       "4541097F"
     ],
     "status": "playable",
-    "perf": "ok",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPad Air 13-inch (M3)",
+      "device": "iPhone 13 Pro Max",
       "platform": "ios",
-      "osVersion": "27.4",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "issueNumber": 973,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/973",
-    "notes": "Runs okay, But my crowd is pink for some reason.",
+    "notes": "30 fps in gameplay and 60 fps in menu, crowd on 5-a-side are pink but its very playable",
     "reports": [
+      {
+        "device": "iPhone 13 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-22",
+        "notes": "30 fps in gameplay and 60 fps in menu, crowd on 5-a-side are pink but its very playable",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
+      },
       {
         "device": "iPad Air 13-inch (M3)",
         "platform": "ios",
@@ -61576,55 +61594,55 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "ok",
-        "notes": "Runs okay, But my crowd is pink for some reason.",
-        "updatedAt": "2026-12-20",
-        "reportCount": 2,
+        "perf": "great",
+        "notes": "30 fps in gameplay and 60 fps in menu, crowd on 5-a-side are pink but its very playable",
+        "updatedAt": "2026-12-22",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPad Air 13-inch (M3)",
+          "device": "iPhone 13 Pro Max",
           "platform": "ios",
-          "osVersion": "27.4",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-12-20",
-          "notes": "Runs okay, But my crowd is pink for some reason.",
+          "perf": "great",
+          "date": "2026-12-22",
+          "notes": "30 fps in gameplay and 60 fps in menu, crowd on 5-a-side are pink but its very playable",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.4",
-            "buildNumber": "12561",
-            "commitShort": "268863e64"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
         "bestReport": {
-          "device": "iPad Air 13-inch (M3)",
+          "device": "iPhone 13 Pro Max",
           "platform": "ios",
-          "osVersion": "27.4",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-12-20",
-          "notes": "Runs okay, But my crowd is pink for some reason.",
+          "perf": "great",
+          "date": "2026-12-22",
+          "notes": "30 fps in gameplay and 60 fps in menu, crowd on 5-a-side are pink but its very playable",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.4",
-            "buildNumber": "12561",
-            "commitShort": "268863e64"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
-        "device": "iPad Air 13-inch (M3)",
+        "device": "iPhone 13 Pro Max",
         "platform": "ios",
-        "osVersion": "27.4",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.4",
-          "buildNumber": "12561",
-          "commitShort": "268863e64"
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
         }
       }
     }

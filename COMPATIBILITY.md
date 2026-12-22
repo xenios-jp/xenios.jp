@@ -114,7 +114,7 @@
 | 🟢 | Driver: San Francisco | `5553087E` | 🖥️ macOS, 📱 iOS | Playable | 🚀 Great | MacBook Pro (M5) | 2026-09-11 |
 | 🟢 | DuckTales Remastered | `584113C6` | 📱 iOS | Playable | 🐢 Poor | iPhone 14 Pro Max | 2026-03-25 |
 | 🟢 | EA SPORTS FIFA 17 | `454109F4` | 📱 iOS | Playable | 👌 OK | iPhone 14 | 2026-11-16 |
-| 🟢 | EA SPORTS FIFA Street | `4541097B` | 📱 iOS | Playable | 👌 OK | iPad Air 13-inch (M3) | 2026-12-20 |
+| 🟢 | EA SPORTS FIFA Street | `4541097B` | 📱 iOS | Playable | 🚀 Great | iPhone 13 Pro Max | 2026-12-22 |
 | 🟢 | Enslaved: Odyssey to the West | `4E4D07F1` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPhone Duo | 2026-12-16 |
 | 🟢 | F.E.A.R: First Encounter Assault Recon | `565507D9` | 📱 iOS | Playable | 👌 OK | iPhone 16 Pro | 2026-03-13 |
 | 🟢 | F1 2010 | `434D082D` | 📱 iOS | Playable | 🐢 Poor | iPhone 16e | 2026-06-03 |
