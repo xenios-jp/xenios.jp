@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T05:47:16.128Z",
+  "generatedAt": "2026-12-22T12:39:01.372Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -744,6 +744,36 @@
             "buildNumber": "9280",
             "buildStage": "stable",
             "commitShort": "`2633e8177`"
+          }
+        }
+      ]
+    },
+    "41560877": {
+      "titleId": "41560877",
+      "issueNumber": 986,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/986",
+      "updatedAt": "2026-12-22",
+      "entries": [
+        {
+          "id": "issue-986",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/986",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-22",
+          "createdAtMs": 1797927715000,
+          "issueNumber": 986,
+          "excerpt": "Works great so far going to have to play it more to make sure it’s fully playable and stable",
+          "images": [],
+          "meta": {
+            "status": "ingame",
+            "perf": "great",
+            "device": "iPhone 18 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 27.3.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "`a743863e5`"
           }
         }
       ]
@@ -5396,6 +5426,114 @@
             "appVersion": "2.3.5",
             "buildNumber": "12326",
             "commitShort": "`0761cac73`"
+          }
+        }
+      ]
+    },
+    "454109BA": {
+      "titleId": "454109BA",
+      "issueNumber": 988,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/988",
+      "updatedAt": "2026-12-22",
+      "entries": [
+        {
+          "id": "comment-7951100145",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/988#issuecomment-7951100145",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-22",
+          "createdAtMs": 1797942978000,
+          "issueNumber": 988,
+          "excerpt": "Title: Battlefield 3 Performance and Thermal Issues on iPhone 15 Pro\n\nDevice: iPhone 15 Pro\niOS: 27.3.1\nXeniOS: 2.4.7\nGame: Battlefield 3\nGPU Backend: Metal\nJIT: Enabled\n\nCompatibility Status: In-Game\n\nActual Performance:\n\n* Approximately 20–30 FPS during gameplay.\n* Significant FPS drops during firefights, explosions, and scenes with many enemies.\n* Performance becomes worse after 5–10 minutes of gameplay.\n* iOS displays a temperature warning during gameplay.\n\nTroubleshooting Already Tested:\n\n* Disabled Async Shader Compilation.\n* Disabled Async Shader Skip Draws.\n* Disabled MetalFX.\n* Tested 640×480 and 1280×720 internal resolutions.\n* Tested anisotropic override set to 0 and Auto (-1).\n* Tested CPU thread User Initiated QoS.\n* Updated XeniOS to version 2.4.7.\n* Retained shader cache.\n\nExpected Result:\n\nImprove CPU and GPU performance, reduce frame-time spikes during combat, and prevent excessive thermal buildup.\n\nA stable 30 FPS would be a good initial target, with 60 FPS as a long-term goal.\n\nRequest:\n\nPlease investigate CPU emulation overhead, Metal GPU rendering performance, shader compilation stuttering, and thermal performance on iPhone 15 Pro.",
+          "images": [],
+          "meta": {
+            "status": "ingame",
+            "perf": "poor",
+            "device": "iPhone 15 Pro",
+            "platform": "iOS",
+            "osVersion": "iOS 27.3.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "`a743863e5`"
+          }
+        },
+        {
+          "id": "issue-988",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/988",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-22",
+          "createdAtMs": 1797938594000,
+          "issueNumber": 988,
+          "excerpt": "20-30 fps",
+          "images": [],
+          "meta": {
+            "status": "ingame",
+            "perf": "poor",
+            "device": "iPhone 15 Pro",
+            "platform": "iOS",
+            "osVersion": "iOS 27.3.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "`a743863e5`"
+          }
+        },
+        {
+          "id": "issue-733",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/733",
+          "author": "xenios-jp",
+          "createdAt": "2026-11-03",
+          "createdAtMs": 1793692498000,
+          "issueNumber": 733,
+          "excerpt": "Holds 30fps for all of 30 seconds 😂",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/454109BA/1793692491073-1.jpg"
+          ],
+          "meta": {
+            "status": "ingame",
+            "perf": "poor",
+            "device": "iPhone 17",
+            "platform": "iOS",
+            "osVersion": "iOS 27.0",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "2.1",
+            "buildNumber": "11215",
+            "buildStage": "stable",
+            "commitShort": "`ff50b1e07`"
+          }
+        }
+      ]
+    },
+    "454108C6": {
+      "titleId": "454108C6",
+      "issueNumber": 987,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/987",
+      "updatedAt": "2026-12-22",
+      "entries": [
+        {
+          "id": "issue-987",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/987",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-22",
+          "createdAtMs": 1797927826000,
+          "issueNumber": 987,
+          "excerpt": "Plays great. Some texture glitches but overall great!",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "Unknown model",
+            "platform": "iOS",
+            "osVersion": "iOS 26.6",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.6",
+            "buildNumber": "12579",
+            "commitShort": "`8f03ffc5c`"
           }
         }
       ]
@@ -15908,40 +16046,6 @@
           "excerpt": "Game is fully playable now but missing metal shining (shaders?) on helmets and some textures on pads/pants",
           "images": [],
           "meta": {}
-        }
-      ]
-    },
-    "454109BA": {
-      "titleId": "454109BA",
-      "issueNumber": 733,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/733",
-      "updatedAt": "2026-11-03",
-      "entries": [
-        {
-          "id": "issue-733",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/733",
-          "author": "xenios-jp",
-          "createdAt": "2026-11-03",
-          "createdAtMs": 1793692498000,
-          "issueNumber": 733,
-          "excerpt": "Holds 30fps for all of 30 seconds 😂",
-          "images": [
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/454109BA/1793692491073-1.jpg"
-          ],
-          "meta": {
-            "status": "ingame",
-            "perf": "poor",
-            "device": "iPhone 17",
-            "platform": "iOS",
-            "osVersion": "iOS 27.0",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "2.1",
-            "buildNumber": "11215",
-            "buildStage": "stable",
-            "commitShort": "`ff50b1e07`"
-          }
         }
       ]
     },

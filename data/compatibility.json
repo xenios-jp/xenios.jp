@@ -23411,17 +23411,53 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17",
+      "device": "iPhone 15 Pro",
       "platform": "ios",
-      "osVersion": "27.0",
+      "osVersion": "27.3.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-03",
-    "issueNumber": 733,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/733",
-    "notes": "Holds 30fps for all of 30 seconds 😂",
+    "updatedAt": "2026-12-22",
+    "issueNumber": 988,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/988",
+    "notes": "Title: Battlefield 3 Performance and Thermal Issues on iPhone 15 Pro\n\nDevice: iPhone 15 Pro\niOS: 27.3.1\nXeniOS: 2.4.7\nGame: Battlefield 3\nGPU Backend: Metal\nJIT: Enabled\n\nCompatibility Status: In-Game\n\nActual Performance:\n\n* Approximately 20–30 FPS during gameplay.\n* Significant FPS drops during firefights, explosions, and scenes with many enemies.\n* Performance becomes worse after 5–10 minutes of gameplay.\n* iOS displays a temperature warning during gameplay.\n\nTroubleshooting Already Tested:\n\n* Disabled Async Shader Compilation.\n* Disabled Async Shader Skip Draws.\n* Disabled MetalFX.\n* Tested 640×480 and 1280×720 internal resolutions.\n* Tested anisotropic override set to 0 and Auto (-1).\n* Tested CPU thread User Initiated QoS.\n* Updated XeniOS to version 2.4.7.\n* Retained shader cache.\n\nExpected Result:\n\nImprove CPU and GPU performance, reduce frame-time spikes during combat, and prevent excessive thermal buildup.\n\nA stable 30 FPS would be a good initial target, with 60 FPS as a long-term goal.\n\nRequest:\n\nPlease investigate CPU emulation overhead, Metal GPU rendering performance, shader compilation stuttering, and thermal performance on iPhone 15 Pro.",
     "reports": [
+      {
+        "device": "iPhone 15 Pro",
+        "platform": "ios",
+        "osVersion": "27.3.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "poor",
+        "date": "2026-12-22",
+        "notes": "Title: Battlefield 3 Performance and Thermal Issues on iPhone 15 Pro\n\nDevice: iPhone 15 Pro\niOS: 27.3.1\nXeniOS: 2.4.7\nGame: Battlefield 3\nGPU Backend: Metal\nJIT: Enabled\n\nCompatibility Status: In-Game\n\nActual Performance:\n\n* Approximately 20–30 FPS during gameplay.\n* Significant FPS drops during firefights, explosions, and scenes with many enemies.\n* Performance becomes worse after 5–10 minutes of gameplay.\n* iOS displays a temperature warning during gameplay.\n\nTroubleshooting Already Tested:\n\n* Disabled Async Shader Compilation.\n* Disabled Async Shader Skip Draws.\n* Disabled MetalFX.\n* Tested 640×480 and 1280×720 internal resolutions.\n* Tested anisotropic override set to 0 and Auto (-1).\n* Tested CPU thread User Initiated QoS.\n* Updated XeniOS to version 2.4.7.\n* Retained shader cache.\n\nExpected Result:\n\nImprove CPU and GPU performance, reduce frame-time spikes during combat, and prevent excessive thermal buildup.\n\nA stable 30 FPS would be a good initial target, with 60 FPS as a long-term goal.\n\nRequest:\n\nPlease investigate CPU emulation overhead, Metal GPU rendering performance, shader compilation stuttering, and thermal performance on iPhone 15 Pro.",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
+      },
+      {
+        "device": "iPhone 15 Pro",
+        "platform": "ios",
+        "osVersion": "27.3.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "poor",
+        "date": "2026-12-22",
+        "notes": "20-30 fps",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
+      },
       {
         "device": "iPhone 17",
         "platform": "ios",
@@ -23448,54 +23484,54 @@
       "all": {
         "status": "ingame",
         "perf": "poor",
-        "notes": "Holds 30fps for all of 30 seconds 😂",
-        "updatedAt": "2026-11-03",
-        "reportCount": 1,
+        "notes": "Title: Battlefield 3 Performance and Thermal Issues on iPhone 15 Pro\n\nDevice: iPhone 15 Pro\niOS: 27.3.1\nXeniOS: 2.4.7\nGame: Battlefield 3\nGPU Backend: Metal\nJIT: Enabled\n\nCompatibility Status: In-Game\n\nActual Performance:\n\n* Approximately 20–30 FPS during gameplay.\n* Significant FPS drops during firefights, explosions, and scenes with many enemies.\n* Performance becomes worse after 5–10 minutes of gameplay.\n* iOS displays a temperature warning during gameplay.\n\nTroubleshooting Already Tested:\n\n* Disabled Async Shader Compilation.\n* Disabled Async Shader Skip Draws.\n* Disabled MetalFX.\n* Tested 640×480 and 1280×720 internal resolutions.\n* Tested anisotropic override set to 0 and Auto (-1).\n* Tested CPU thread User Initiated QoS.\n* Updated XeniOS to version 2.4.7.\n* Retained shader cache.\n\nExpected Result:\n\nImprove CPU and GPU performance, reduce frame-time spikes during combat, and prevent excessive thermal buildup.\n\nA stable 30 FPS would be a good initial target, with 60 FPS as a long-term goal.\n\nRequest:\n\nPlease investigate CPU emulation overhead, Metal GPU rendering performance, shader compilation stuttering, and thermal performance on iPhone 15 Pro.",
+        "updatedAt": "2026-12-22",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPhone 17",
+          "device": "iPhone 15 Pro",
           "platform": "ios",
-          "osVersion": "27.0",
+          "osVersion": "27.3.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "ingame",
           "perf": "poor",
-          "date": "2026-11-03",
-          "notes": "Holds 30fps for all of 30 seconds 😂",
+          "date": "2026-12-22",
+          "notes": "Title: Battlefield 3 Performance and Thermal Issues on iPhone 15 Pro\n\nDevice: iPhone 15 Pro\niOS: 27.3.1\nXeniOS: 2.4.7\nGame: Battlefield 3\nGPU Backend: Metal\nJIT: Enabled\n\nCompatibility Status: In-Game\n\nActual Performance:\n\n* Approximately 20–30 FPS during gameplay.\n* Significant FPS drops during firefights, explosions, and scenes with many enemies.\n* Performance becomes worse after 5–10 minutes of gameplay.\n* iOS displays a temperature warning during gameplay.\n\nTroubleshooting Already Tested:\n\n* Disabled Async Shader Compilation.\n* Disabled Async Shader Skip Draws.\n* Disabled MetalFX.\n* Tested 640×480 and 1280×720 internal resolutions.\n* Tested anisotropic override set to 0 and Auto (-1).\n* Tested CPU thread User Initiated QoS.\n* Updated XeniOS to version 2.4.7.\n* Retained shader cache.\n\nExpected Result:\n\nImprove CPU and GPU performance, reduce frame-time spikes during combat, and prevent excessive thermal buildup.\n\nA stable 30 FPS would be a good initial target, with 60 FPS as a long-term goal.\n\nRequest:\n\nPlease investigate CPU emulation overhead, Metal GPU rendering performance, shader compilation stuttering, and thermal performance on iPhone 15 Pro.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.1",
-            "buildNumber": "11215",
-            "commitShort": "ff50b1e07"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
         "bestReport": {
-          "device": "iPhone 17",
+          "device": "iPhone 15 Pro",
           "platform": "ios",
-          "osVersion": "27.0",
+          "osVersion": "27.3.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "ingame",
           "perf": "poor",
-          "date": "2026-11-03",
-          "notes": "Holds 30fps for all of 30 seconds 😂",
+          "date": "2026-12-22",
+          "notes": "Title: Battlefield 3 Performance and Thermal Issues on iPhone 15 Pro\n\nDevice: iPhone 15 Pro\niOS: 27.3.1\nXeniOS: 2.4.7\nGame: Battlefield 3\nGPU Backend: Metal\nJIT: Enabled\n\nCompatibility Status: In-Game\n\nActual Performance:\n\n* Approximately 20–30 FPS during gameplay.\n* Significant FPS drops during firefights, explosions, and scenes with many enemies.\n* Performance becomes worse after 5–10 minutes of gameplay.\n* iOS displays a temperature warning during gameplay.\n\nTroubleshooting Already Tested:\n\n* Disabled Async Shader Compilation.\n* Disabled Async Shader Skip Draws.\n* Disabled MetalFX.\n* Tested 640×480 and 1280×720 internal resolutions.\n* Tested anisotropic override set to 0 and Auto (-1).\n* Tested CPU thread User Initiated QoS.\n* Updated XeniOS to version 2.4.7.\n* Retained shader cache.\n\nExpected Result:\n\nImprove CPU and GPU performance, reduce frame-time spikes during combat, and prevent excessive thermal buildup.\n\nA stable 30 FPS would be a good initial target, with 60 FPS as a long-term goal.\n\nRequest:\n\nPlease investigate CPU emulation overhead, Metal GPU rendering performance, shader compilation stuttering, and thermal performance on iPhone 15 Pro.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.1",
-            "buildNumber": "11215",
-            "commitShort": "ff50b1e07"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
-        "device": "iPhone 17",
+        "device": "iPhone 15 Pro",
         "platform": "ios",
-        "osVersion": "27.0",
+        "osVersion": "27.3.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.1",
-          "buildNumber": "11215",
-          "commitShort": "ff50b1e07"
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
         }
       }
     }
@@ -92539,17 +92575,19 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone19,3",
+      "device": "iPhone 18 Pro Max",
       "platform": "ios",
       "osVersion": "27.3.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-22",
+    "issueNumber": 986,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/986",
     "notes": "Works great so far going to have to play it more to make sure it’s fully playable and stable",
     "reports": [
       {
-        "device": "iPhone19,3",
+        "device": "iPhone 18 Pro Max",
         "platform": "ios",
         "osVersion": "27.3.1",
         "arch": "arm64",
@@ -92576,7 +92614,7 @@
         "updatedAt": "2026-12-22",
         "reportCount": 1,
         "latestReport": {
-          "device": "iPhone19,3",
+          "device": "iPhone 18 Pro Max",
           "platform": "ios",
           "osVersion": "27.3.1",
           "arch": "arm64",
@@ -92594,7 +92632,7 @@
           }
         },
         "bestReport": {
-          "device": "iPhone19,3",
+          "device": "iPhone 18 Pro Max",
           "platform": "ios",
           "osVersion": "27.3.1",
           "arch": "arm64",
@@ -92611,7 +92649,7 @@
             "commitShort": "a743863e5"
           }
         },
-        "device": "iPhone19,3",
+        "device": "iPhone 18 Pro Max",
         "platform": "ios",
         "osVersion": "27.3.1",
         "arch": "arm64",
@@ -109393,17 +109431,19 @@
       "ios"
     ],
     "lastReport": {
-      "device": "arm64",
+      "device": "Unknown model",
       "platform": "ios",
       "osVersion": "26.6",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-22",
+    "issueNumber": 987,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/987",
     "notes": "Plays great. Some texture glitches but overall great!",
     "reports": [
       {
-        "device": "arm64",
+        "device": "Unknown model",
         "platform": "ios",
         "osVersion": "26.6",
         "arch": "arm64",
@@ -109430,7 +109470,7 @@
         "updatedAt": "2026-12-22",
         "reportCount": 1,
         "latestReport": {
-          "device": "arm64",
+          "device": "Unknown model",
           "platform": "ios",
           "osVersion": "26.6",
           "arch": "arm64",
@@ -109448,7 +109488,7 @@
           }
         },
         "bestReport": {
-          "device": "arm64",
+          "device": "Unknown model",
           "platform": "ios",
           "osVersion": "26.6",
           "arch": "arm64",
@@ -109465,7 +109505,7 @@
             "commitShort": "8f03ffc5c"
           }
         },
-        "device": "arm64",
+        "device": "Unknown model",
         "platform": "ios",
         "osVersion": "26.6",
         "arch": "arm64",
