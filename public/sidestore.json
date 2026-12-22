@@ -22,6 +22,15 @@
       "category": "games",
       "versions": [
         {
+          "version": "2.4.7",
+          "buildVersion": "12582",
+          "date": "2026-12-22T00:55:57Z",
+          "localizedDescription": "### Settings\n\n- The Ko-fi, Discord and GitHub links in Settings now show each service's own icon.\n\n### Fixes\n\n- The Discord links in the app work again. The old invite had expired, so they now open https://xenios.jp/discord, which always leads to the current one.",
+          "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.7-build-12582/xenios_ios_iphone_ipad.ipa",
+          "size": 46913203,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.4.6",
           "buildVersion": "12579",
           "date": "2026-12-21T16:15:47Z",
@@ -224,11 +233,11 @@
           "NSMotionUsageDescription": "Head tracking adjusts spatial audio to your head movement when using the PHASE audio backend with supported headphones."
         }
       },
-      "version": "2.4.6",
-      "versionDate": "2026-12-21T16:15:47Z",
-      "versionDescription": "### Graphics\n\n- GTA V now merges repeated geometry passes it previously drew separately, reducing draw calls and GPU work.\n- If the system takes GPU access away from XeniOS, the game now stops cleanly and asks you to reopen the app instead of hanging.\n\n### Settings\n\n- The FPS counter and its position are now in Settings › Display, as well as in the pause menu.\n\n### Stability\n\n- Fixed a case where XeniOS could fail to close when logging was blocked.\n- XeniOS now reports an error when the Files picker fails to open, and you can retry adding or relinking a folder.\n\n### Diagnostics\n\n- Diagnostics reports now also include CPU time, time spent waiting, and counts and times of system calls and code compiles, as totals for each session. They never include game code or memory contents. If you share diagnostics, XeniOS asks you again before sending these, and Settings › Privacy lists everything that is sent.\n\n### Game patches\n\n- Red Dead Redemption's title menu is visible again with Fill Screen, and the game runs uncapped by default where its timing allows.",
-      "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.6-build-12579/xenios_ios_iphone_ipad.ipa",
-      "size": 46913181
+      "version": "2.4.7",
+      "versionDate": "2026-12-22T00:55:57Z",
+      "versionDescription": "### Settings\n\n- The Ko-fi, Discord and GitHub links in Settings now show each service's own icon.\n\n### Fixes\n\n- The Discord links in the app work again. The old invite had expired, so they now open https://xenios.jp/discord, which always leads to the current one.",
+      "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.7-build-12582/xenios_ios_iphone_ipad.ipa",
+      "size": 46913203
     }
   ],
   "news": []
