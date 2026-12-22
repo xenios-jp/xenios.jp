@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **492 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **494 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **333** · 🔵 In-Game: **60** · 🟡 Intro: **20** · 🟠 Loads: **37** · 🔴 Doesn't Boot: **42**
+> 🟢 Playable: **334** · 🔵 In-Game: **61** · 🟡 Intro: **20** · 🟠 Loads: **37** · 🔴 Doesn't Boot: **42**
 >
-> 📱 iOS: **462** · 🖥️ macOS: **91**
+> 📱 iOS: **464** · 🖥️ macOS: **91**
 
 ## Legend
 
@@ -182,6 +182,7 @@
 | 🟢 | LIMBO | `584109D1` | 📱 iOS | Playable | 🚀 Great | iPhone 16 | 2026-07-15 |
 | 🟢 | Lollipop Chainsaw | `565707D0` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-03-03 |
 | 🟢 | Lost Odyssey | `4D5307FA` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | Unknown model | 2026-12-19 |
+| 🟢 | Madden NFL 10 | `454108C6` | 📱 iOS | Playable | 🚀 Great | arm64 | 2026-12-22 |
 | 🟢 | Madden NFL Arcade | `584109ED` | 📱 iOS | Playable | 👌 OK | iPhone 17 Pro Max | 2026-07-18 |
 | 🟢 | Mafia 2 | `545407E6` | 📱 iOS | Playable | 🚀 Great | iPhone 14 | 2026-03-30 |
 | 🟢 | Majin and the Forsaken Kingdom | `4E4D0816` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-18 |
@@ -382,6 +383,7 @@
 | 🔵 | Guitar Hero World Tour | `4156081A` | 🖥️ macOS, 📱 iOS | In-Game | 👌 OK | MacBook Pro (M4) | 2026-03-22 |
 | 🔵 | Guitar Hero: Greatest Hits | `4156083E` | 🖥️ macOS, 📱 iOS | In-Game | 👌 OK | MacBook Pro (M4) | 2026-03-22 |
 | 🔵 | Guitar Hero: Warriors of Rock | `41560883` | 📱 iOS, 🖥️ macOS | In-Game | 🐢 Poor | iPhone 13 mini | 2026-03-22 |
+| 🔵 | HowToTrainYourDragon | `41560877` | 📱 iOS | In-Game | 🚀 Great | iPhone 18 Pro Max | 2026-12-22 |
 | 🔵 | Inversion | `4E4D0801` | 📱 iOS | In-Game | 👌 OK | iPhone 13 Pro Max | 2026-11-22 |
 | 🔵 | Iron Man | `534507F2` | 📱 iOS | In-Game | 🐢 Poor | iPhone 17 Pro Max | 2026-03-28 |
 | 🔵 | Kingdoms of Amalur: Reckoning | `4541093E` | 📱 iOS | In-Game | 🚀 Great | iPhone Duo | 2026-12-18 |
