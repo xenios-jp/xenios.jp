@@ -2,7 +2,7 @@
 
 > **494 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **334** · 🔵 In-Game: **61** · 🟡 Intro: **20** · 🟠 Loads: **37** · 🔴 Doesn't Boot: **42**
+> 🟢 Playable: **335** · 🔵 In-Game: **60** · 🟡 Intro: **20** · 🟠 Loads: **37** · 🔴 Doesn't Boot: **42**
 >
 > 📱 iOS: **464** · 🖥️ macOS: **91**
 
@@ -336,6 +336,7 @@
 | 🟢 | Transformers: Fall of Cybertron | `4156089C` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-06-24 |
 | 🟢 | Transformers: The Game | `415607F1` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-12-22 |
 | 🟢 | Transformers: War for Cybertron | `4156084C` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-06-24 |
+| 🟢 | Trials HD | `5841095A` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro | 2026-12-22 |
 | 🟢 | Tron | `5841088E` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro | 2026-12-19 |
 | 🟢 | UFC Undisputed 3 | `5451087D` | 📱 iOS | Playable | 👌 OK | iPhone 17 Pro | 2026-12-03 |
 | 🟢 | Ultimate Marvel vs. Capcom 3 | `43430821` | 📱 iOS | Playable | 🐢 Poor | iPhone 17 Pro Max | 2026-06-24 |
@@ -411,7 +412,6 @@
 | 🔵 | The Elder Scrolls V: Skyrim | `425307E6` | 📱 iOS | In-Game | 🚀 Great | iPhone 13 Pro Max | 2026-12-18 |
 | 🔵 | Tom Clancy's Rainbow Six Vegas 2 | `55530807` | 📱 iOS | In-Game | 🐢 Poor | iPhone 17 Pro Max | 2026-11-06 |
 | 🔵 | Tomb Raider Underworld | `534307EC` | 📱 iOS | In-Game | 🐢 Poor | iPad Air 11-inch (M4) | 2026-07-16 |
-| 🔵 | Trials HD | `5841095A` | 📱 iOS | In-Game | 👌 OK | iPhone 17 Pro | 2026-12-20 |
 | 🔵 | UFC Undisputed 2010 | `54510851` | 📱 iOS | In-Game | 🐢 Poor | iPhone 16 | 2026-06-05 |
 | 🔵 | Virtua Tennis 3 | `534507E1` | 📱 iOS | In-Game | 🚀 Great | iPhone 17 Pro Max | 2026-06-18 |
 | 🔵 | WWE SmackDown! Vs Raw 2007 | `545107E0` | 📱 iOS | In-Game | 👌 OK | iPhone 17 | 2026-05-26 |

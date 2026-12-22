@@ -193876,8 +193876,8 @@
     "titleIds": [
       "5841095A"
     ],
-    "status": "ingame",
-    "perf": "ok",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
@@ -193889,11 +193889,29 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
     "issueNumber": 956,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/956",
-    "notes": "Causes xenios to crash after 30 seconds of loading into a level after I updated to v2.4.1 when it worked on v2.3.5",
+    "notes": "The xenios 2.4.6 update fixed all the issues and now it works great!",
     "reports": [
+      {
+        "device": "iPhone 17 Pro",
+        "platform": "ios",
+        "osVersion": "26.4.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-22",
+        "notes": "The xenios 2.4.6 update fixed all the issues and now it works great!",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.6",
+          "buildNumber": "12579",
+          "commitShort": "8f03ffc5c"
+        }
+      },
       {
         "device": "iPhone 17 Pro",
         "platform": "ios",
@@ -193934,27 +193952,27 @@
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "ingame",
-        "perf": "ok",
-        "notes": "Causes xenios to crash after 30 seconds of loading into a level after I updated to v2.4.1 when it worked on v2.3.5",
-        "updatedAt": "2026-12-20",
-        "reportCount": 2,
+        "status": "playable",
+        "perf": "great",
+        "notes": "The xenios 2.4.6 update fixed all the issues and now it works great!",
+        "updatedAt": "2026-12-22",
+        "reportCount": 3,
         "latestReport": {
           "device": "iPhone 17 Pro",
           "platform": "ios",
           "osVersion": "26.4.2",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "ok",
-          "date": "2026-12-20",
-          "notes": "Causes xenios to crash after 30 seconds of loading into a level after I updated to v2.4.1 when it worked on v2.3.5",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-22",
+          "notes": "The xenios 2.4.6 update fixed all the issues and now it works great!",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.1",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
+            "appVersion": "2.4.6",
+            "buildNumber": "12579",
+            "commitShort": "8f03ffc5c"
           }
         },
         "bestReport": {
@@ -193963,16 +193981,16 @@
           "osVersion": "26.4.2",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "ok",
-          "date": "2026-12-20",
-          "notes": "Causes xenios to crash after 30 seconds of loading into a level after I updated to v2.4.1 when it worked on v2.3.5",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-22",
+          "notes": "The xenios 2.4.6 update fixed all the issues and now it works great!",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.1",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
+            "appVersion": "2.4.6",
+            "buildNumber": "12579",
+            "commitShort": "8f03ffc5c"
           }
         },
         "device": "iPhone 17 Pro",
@@ -193981,9 +193999,9 @@
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.1",
-          "buildNumber": "12502",
-          "commitShort": "c60adae7b"
+          "appVersion": "2.4.6",
+          "buildNumber": "12579",
+          "commitShort": "8f03ffc5c"
         }
       }
     }
