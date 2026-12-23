@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:19:09.314Z",
+  "generatedAt": "2026-12-23T12:39:42.915Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -1887,10 +1887,32 @@
     },
     "45410830": {
       "titleId": "45410830",
-      "issueNumber": 565,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/565",
-      "updatedAt": "2026-07-30",
+      "issueNumber": 991,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/991",
+      "updatedAt": "2026-12-22",
       "entries": [
+        {
+          "id": "issue-991",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/991",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-22",
+          "createdAtMs": 1797977261000,
+          "issueNumber": 991,
+          "excerpt": "I mean the performance is medium but it’s mostly stuck at 29 fps",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "ok",
+            "device": "iPhone 18 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.6",
+            "buildNumber": "12579",
+            "commitShort": "`8f03ffc5c`"
+          }
+        },
         {
           "id": "comment-5125859865",
           "type": "comment",
@@ -5430,6 +5452,250 @@
         }
       ]
     },
+    "4E4D0803": {
+      "titleId": "4E4D0803",
+      "issueNumber": 994,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/994",
+      "updatedAt": "2026-12-23",
+      "entries": [
+        {
+          "id": "issue-994",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/994",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-23",
+          "createdAtMs": 1798003172000,
+          "issueNumber": 994,
+          "excerpt": "Game actually loads into a battle and has no graphical errors and runs at 60fps on my phone",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone 13",
+            "platform": "iOS",
+            "osVersion": "iOS 27.0",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.6",
+            "buildNumber": "12579",
+            "commitShort": "`8f03ffc5c`"
+          }
+        },
+        {
+          "id": "comment-4020573162",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/31#issuecomment-4020573162",
+          "author": "xenios-jp",
+          "createdAt": "2026-03-09",
+          "createdAtMs": 1773020471000,
+          "issueNumber": 31,
+          "excerpt": "I get stuck at the intro screen",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4E4D0803/1773020469657-1.jpg"
+          ],
+          "meta": {
+            "status": "loads",
+            "perf": "poor",
+            "device": "iPhone 13 Pro",
+            "platform": "iOS",
+            "osVersion": "iOS 26.3",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "1.0.0",
+            "buildNumber": "9280",
+            "buildStage": "stable",
+            "commitShort": "`2633e8177`"
+          }
+        },
+        {
+          "id": "comment-4015745928",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/31#issuecomment-4015745928",
+          "author": "xenios-jp",
+          "createdAt": "2026-03-02",
+          "createdAtMs": 1772473023000,
+          "issueNumber": 31,
+          "excerpt": "Just played around with some settings and the game seems to boot now. Performance is poor and there are some minor graphical glitches but you can get into a match now",
+          "images": [],
+          "meta": {
+            "status": "ingame",
+            "perf": "poor",
+            "device": "iPad Pro (M2)",
+            "platform": "iOS",
+            "osVersion": "iOS 18.3.1",
+            "gpuBackend": "MSL"
+          }
+        },
+        {
+          "id": "issue-31",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/31",
+          "author": "xenios-jp",
+          "createdAt": "2026-03-02",
+          "createdAtMs": 1772472238000,
+          "issueNumber": 31,
+          "excerpt": "Game has got some graphical issues. I couldn’t get past the cutscene but even the cutscene had some graphical issues",
+          "images": [],
+          "meta": {
+            "status": "intro",
+            "perf": "poor",
+            "device": "iPad Pro (M2)",
+            "platform": "iOS",
+            "osVersion": "iOS 18.3.1",
+            "gpuBackend": "MSL"
+          }
+        }
+      ]
+    },
+    "584112C1": {
+      "titleId": "584112C1",
+      "issueNumber": 993,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/993",
+      "updatedAt": "2026-12-23",
+      "entries": [
+        {
+          "id": "issue-993",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/993",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-23",
+          "createdAtMs": 1797987752000,
+          "issueNumber": 993,
+          "excerpt": "No problems everything works",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone 17 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 27.3",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "`a743863e5`"
+          }
+        }
+      ]
+    },
+    "415608B2": {
+      "titleId": "415608B2",
+      "issueNumber": 992,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/992",
+      "updatedAt": "2026-12-23",
+      "entries": [
+        {
+          "id": "issue-992",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/992",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-23",
+          "createdAtMs": 1797987727000,
+          "issueNumber": 992,
+          "excerpt": "It works great the intro is fixed",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone 17 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 27.3",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "`a743863e5`"
+          }
+        },
+        {
+          "id": "issue-138",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/138",
+          "author": "xenios-jp",
+          "createdAt": "2026-03-09",
+          "createdAtMs": 1773064764000,
+          "issueNumber": 138,
+          "excerpt": "Game loads up, intros are still not really working.\n\nUpon moving past the intro, it will usually appear as a black screen, with the time vortex being the only thing showing, however on some instances, it attempts to render geometry, but it’s all blue. \n\nGame technically functions and can start, move and fight, but there are no visuals aside from text and the pause menu.\n\nLoading screen seems to be fine.",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608B2/1773064759220-1.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608B2/1773064759220-2.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608B2/1773064759220-3.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608B2/1773064759220-4.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608B2/1773064759220-5.jpg"
+          ],
+          "meta": {
+            "status": "loads",
+            "perf": "poor",
+            "device": "iPhone 15 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 26.3",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "1.0.0",
+            "buildNumber": "9280",
+            "buildStage": "stable",
+            "commitShort": "`2633e8177`"
+          }
+        }
+      ]
+    },
+    "584111F1": {
+      "titleId": "584111F1",
+      "issueNumber": 990,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/990",
+      "updatedAt": "2026-12-22",
+      "entries": [
+        {
+          "id": "issue-990",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/990",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-22",
+          "createdAtMs": 1797968930000,
+          "issueNumber": 990,
+          "excerpt": "It’s quite easy to run since it runs just like the sega forever version still really fun",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone 16e",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "`a743863e5`"
+          }
+        }
+      ]
+    },
+    "565507F9": {
+      "titleId": "565507F9",
+      "issueNumber": 989,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/989",
+      "updatedAt": "2026-12-22",
+      "entries": [
+        {
+          "id": "issue-989",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/989",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-22",
+          "createdAtMs": 1797967550000,
+          "issueNumber": 989,
+          "excerpt": "It works great. I’ve had zero issues whatsoever",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone 18 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 27.3.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "`a743863e5`"
+          }
+        }
+      ]
+    },
     "454109BA": {
       "titleId": "454109BA",
       "issueNumber": 988,
@@ -6105,8 +6371,20 @@
       "titleId": "545408A7",
       "issueNumber": 967,
       "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/967",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-23",
       "entries": [
+        {
+          "id": "comment-7992805812",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/967#issuecomment-7992805812",
+          "author": "oberoivaraaa-lang",
+          "createdAt": "2026-12-23",
+          "createdAtMs": 1798029395000,
+          "issueNumber": 967,
+          "excerpt": "I keep getting this error even after resetting everything , and doing anything and everything I could do to try and fix the error but it just doesn’t work. My game files are not corrupted . I’m using an iPhone 16 pro max.\n\n<img width=\"1434\" height=\"660\" alt=\"IMG_6863\" src=\" />",
+          "images": [],
+          "meta": {}
+        },
         {
           "id": "comment-7895662314",
           "type": "comment",
@@ -6220,18 +6498,6 @@
             "buildNumber": "12434",
             "commitShort": "`4c75deaf7`"
           }
-        },
-        {
-          "id": "comment-7649976729",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/818#issuecomment-7649976729",
-          "author": "t15303545-coder",
-          "createdAt": "2026-12-12",
-          "createdAtMs": 1797071444000,
-          "issueNumber": 818,
-          "excerpt": "Am",
-          "images": [],
-          "meta": {}
         }
       ]
     },
@@ -25157,44 +25423,6 @@
         }
       ]
     },
-    "415608B2": {
-      "titleId": "415608B2",
-      "issueNumber": 138,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/138",
-      "updatedAt": "2026-03-09",
-      "entries": [
-        {
-          "id": "issue-138",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/138",
-          "author": "xenios-jp",
-          "createdAt": "2026-03-09",
-          "createdAtMs": 1773064764000,
-          "issueNumber": 138,
-          "excerpt": "Game loads up, intros are still not really working.\n\nUpon moving past the intro, it will usually appear as a black screen, with the time vortex being the only thing showing, however on some instances, it attempts to render geometry, but it’s all blue. \n\nGame technically functions and can start, move and fight, but there are no visuals aside from text and the pause menu.\n\nLoading screen seems to be fine.",
-          "images": [
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608B2/1773064759220-1.jpg",
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608B2/1773064759220-2.jpg",
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608B2/1773064759220-3.jpg",
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608B2/1773064759220-4.jpg",
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608B2/1773064759220-5.jpg"
-          ],
-          "meta": {
-            "status": "loads",
-            "perf": "poor",
-            "device": "iPhone 15 Pro Max",
-            "platform": "iOS",
-            "osVersion": "iOS 26.3",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "1.0.0",
-            "buildNumber": "9280",
-            "buildStage": "stable",
-            "commitShort": "`2633e8177`"
-          }
-        }
-      ]
-    },
     "4D530805": {
       "titleId": "4D530805",
       "issueNumber": 136,
@@ -26251,78 +26479,6 @@
             "device": "iPhone 17",
             "platform": "iOS",
             "osVersion": "iOS 26.3",
-            "gpuBackend": "MSL"
-          }
-        }
-      ]
-    },
-    "4E4D0803": {
-      "titleId": "4E4D0803",
-      "issueNumber": 31,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/31",
-      "updatedAt": "2026-03-09",
-      "entries": [
-        {
-          "id": "comment-4020573162",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/31#issuecomment-4020573162",
-          "author": "xenios-jp",
-          "createdAt": "2026-03-09",
-          "createdAtMs": 1773020471000,
-          "issueNumber": 31,
-          "excerpt": "I get stuck at the intro screen",
-          "images": [
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4E4D0803/1773020469657-1.jpg"
-          ],
-          "meta": {
-            "status": "loads",
-            "perf": "poor",
-            "device": "iPhone 13 Pro",
-            "platform": "iOS",
-            "osVersion": "iOS 26.3",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "1.0.0",
-            "buildNumber": "9280",
-            "buildStage": "stable",
-            "commitShort": "`2633e8177`"
-          }
-        },
-        {
-          "id": "comment-4015745928",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/31#issuecomment-4015745928",
-          "author": "xenios-jp",
-          "createdAt": "2026-03-02",
-          "createdAtMs": 1772473023000,
-          "issueNumber": 31,
-          "excerpt": "Just played around with some settings and the game seems to boot now. Performance is poor and there are some minor graphical glitches but you can get into a match now",
-          "images": [],
-          "meta": {
-            "status": "ingame",
-            "perf": "poor",
-            "device": "iPad Pro (M2)",
-            "platform": "iOS",
-            "osVersion": "iOS 18.3.1",
-            "gpuBackend": "MSL"
-          }
-        },
-        {
-          "id": "issue-31",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/31",
-          "author": "xenios-jp",
-          "createdAt": "2026-03-02",
-          "createdAtMs": 1772472238000,
-          "issueNumber": 31,
-          "excerpt": "Game has got some graphical issues. I couldn’t get past the cutscene but even the cutscene had some graphical issues",
-          "images": [],
-          "meta": {
-            "status": "intro",
-            "perf": "poor",
-            "device": "iPad Pro (M2)",
-            "platform": "iOS",
-            "osVersion": "iOS 18.3.1",
             "gpuBackend": "MSL"
           }
         }
