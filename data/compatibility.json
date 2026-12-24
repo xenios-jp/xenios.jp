@@ -117407,17 +117407,35 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17 Pro",
+      "device": "iPad (A16)",
       "platform": "ios",
-      "osVersion": "26.4.2",
+      "osVersion": "27.4",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-23",
     "issueNumber": 49,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/49",
-    "notes": "Works great I havn't seen any issues",
+    "notes": "With no jit fps runs around 60 on the spawn but when go to the castle it drops to 25 with fill and original res\n\nWith jit it runs 60 fps with some minor lag spikes that I can notice but only last for a second.\n\nI only used jit with no memory extender thing.  (With no title update)",
     "reports": [
+      {
+        "device": "iPad (A16)",
+        "platform": "ios",
+        "osVersion": "27.4",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-23",
+        "notes": "With no jit fps runs around 60 on the spawn but when go to the castle it drops to 25 with fill and original res\n\nWith jit it runs 60 fps with some minor lag spikes that I can notice but only last for a second.\n\nI only used jit with no memory extender thing.  (With no title update)",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
+      },
       {
         "device": "iPhone 17 Pro",
         "platform": "ios",
@@ -117772,54 +117790,54 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Works great I havn't seen any issues",
-        "updatedAt": "2026-12-19",
-        "reportCount": 19,
+        "notes": "With no jit fps runs around 60 on the spawn but when go to the castle it drops to 25 with fill and original res\n\nWith jit it runs 60 fps with some minor lag spikes that I can notice but only last for a second.\n\nI only used jit with no memory extender thing.  (With no title update)",
+        "updatedAt": "2026-12-23",
+        "reportCount": 20,
         "latestReport": {
-          "device": "iPhone 17 Pro",
+          "device": "iPad (A16)",
           "platform": "ios",
-          "osVersion": "26.4.2",
+          "osVersion": "27.4",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-19",
-          "notes": "Works great I havn't seen any issues",
+          "date": "2026-12-23",
+          "notes": "With no jit fps runs around 60 on the spawn but when go to the castle it drops to 25 with fill and original res\n\nWith jit it runs 60 fps with some minor lag spikes that I can notice but only last for a second.\n\nI only used jit with no memory extender thing.  (With no title update)",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.1",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
         "bestReport": {
-          "device": "iPhone 17 Pro",
+          "device": "iPad (A16)",
           "platform": "ios",
-          "osVersion": "26.4.2",
+          "osVersion": "27.4",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-19",
-          "notes": "Works great I havn't seen any issues",
+          "date": "2026-12-23",
+          "notes": "With no jit fps runs around 60 on the spawn but when go to the castle it drops to 25 with fill and original res\n\nWith jit it runs 60 fps with some minor lag spikes that I can notice but only last for a second.\n\nI only used jit with no memory extender thing.  (With no title update)",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.1",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
-        "device": "iPhone 17 Pro",
+        "device": "iPad (A16)",
         "platform": "ios",
-        "osVersion": "26.4.2",
+        "osVersion": "27.4",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.1",
-          "buildNumber": "12502",
-          "commitShort": "c60adae7b"
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
         }
       }
     }
@@ -165674,24 +165692,95 @@
     "titleIds": [
       "464F0803"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 14 Pro Max",
+      "platform": "ios",
+      "osVersion": "27.2",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-23",
+    "notes": "In the beginning it’s 60 fps but it’s dropped to 30 I think the app need update because all the games like that fps drops",
+    "reports": [
+      {
+        "device": "iPhone 14 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-23",
+        "notes": "In the beginning it’s 60 fps but it’s dropped to 30 I think the app need update because all the games like that fps drops",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.6",
+          "buildNumber": "12579",
+          "commitShort": "8f03ffc5c"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "In the beginning it’s 60 fps but it’s dropped to 30 I think the app need update because all the games like that fps drops",
+        "updatedAt": "2026-12-23",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 14 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-23",
+          "notes": "In the beginning it’s 60 fps but it’s dropped to 30 I think the app need update because all the games like that fps drops",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.6",
+            "buildNumber": "12579",
+            "commitShort": "8f03ffc5c"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 14 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-23",
+          "notes": "In the beginning it’s 60 fps but it’s dropped to 30 I think the app need update because all the games like that fps drops",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.6",
+            "buildNumber": "12579",
+            "commitShort": "8f03ffc5c"
+          }
+        },
+        "device": "iPhone 14 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.6",
+          "buildNumber": "12579",
+          "commitShort": "8f03ffc5c"
+        }
       }
     }
   },
@@ -165861,24 +165950,95 @@
     "titleIds": [
       "435907D1"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 14 Pro Max",
+      "platform": "ios",
+      "osVersion": "27.2",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-23",
+    "notes": "As always 60 FPS then drop to 30 fps",
+    "reports": [
+      {
+        "device": "iPhone 14 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-23",
+        "notes": "As always 60 FPS then drop to 30 fps",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.6",
+          "buildNumber": "12579",
+          "commitShort": "8f03ffc5c"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "As always 60 FPS then drop to 30 fps",
+        "updatedAt": "2026-12-23",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 14 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-23",
+          "notes": "As always 60 FPS then drop to 30 fps",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.6",
+            "buildNumber": "12579",
+            "commitShort": "8f03ffc5c"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 14 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-23",
+          "notes": "As always 60 FPS then drop to 30 fps",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.6",
+            "buildNumber": "12579",
+            "commitShort": "8f03ffc5c"
+          }
+        },
+        "device": "iPhone 14 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.6",
+          "buildNumber": "12579",
+          "commitShort": "8f03ffc5c"
+        }
       }
     }
   },
@@ -168348,24 +168508,42 @@
     "titleIds": [
       "4E4D07E0"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16 Pro",
+      "device": "iPhone 15 Pro Max",
       "platform": "ios",
-      "osVersion": "26.4.2",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-04-28",
+    "updatedAt": "2026-12-23",
     "issueNumber": 430,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/430",
-    "notes": "Nothing boots",
+    "notes": "Loaded right up on my device smooth gameplay too!",
     "reports": [
+      {
+        "device": "iPhone 15 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-23",
+        "notes": "Loaded right up on my device smooth gameplay too!",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.6",
+          "buildNumber": "12579",
+          "commitShort": "8f03ffc5c"
+        }
+      },
       {
         "device": "iPhone 16 Pro",
         "platform": "ios",
@@ -168406,56 +168584,56 @@
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "nothing",
-        "perf": "n/a",
-        "notes": "Nothing boots",
-        "updatedAt": "2026-04-28",
-        "reportCount": 2,
+        "status": "playable",
+        "perf": "great",
+        "notes": "Loaded right up on my device smooth gameplay too!",
+        "updatedAt": "2026-12-23",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPhone 16 Pro",
+          "device": "iPhone 15 Pro Max",
           "platform": "ios",
-          "osVersion": "26.4.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-04-28",
-          "notes": "Nothing boots",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-23",
+          "notes": "Loaded right up on my device smooth gameplay too!",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.4.6",
+            "buildNumber": "12579",
+            "commitShort": "8f03ffc5c"
           }
         },
         "bestReport": {
-          "device": "iPhone 16 Pro",
+          "device": "iPhone 15 Pro Max",
           "platform": "ios",
-          "osVersion": "26.4.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-04-28",
-          "notes": "Nothing boots",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-23",
+          "notes": "Loaded right up on my device smooth gameplay too!",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.4.6",
+            "buildNumber": "12579",
+            "commitShort": "8f03ffc5c"
           }
         },
-        "device": "iPhone 16 Pro",
+        "device": "iPhone 15 Pro Max",
         "platform": "ios",
-        "osVersion": "26.4.2",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
+          "appVersion": "2.4.6",
+          "buildNumber": "12579",
+          "commitShort": "8f03ffc5c"
         }
       }
     }
@@ -184653,24 +184831,95 @@
     "titleIds": [
       "534507F1"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 17 Pro Max",
+      "platform": "ios",
+      "osVersion": "27.3",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-23",
+    "notes": "Works great",
+    "reports": [
+      {
+        "device": "iPhone 17 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-23",
+        "notes": "Works great",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "Works great",
+        "updatedAt": "2026-12-23",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 17 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-23",
+          "notes": "Works great",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 17 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-23",
+          "notes": "Works great",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
+          }
+        },
+        "device": "iPhone 17 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
       }
     }
   },

@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **497 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **500 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **341** · 🔵 In-Game: **59** · 🟡 Intro: **19** · 🟠 Loads: **36** · 🔴 Doesn't Boot: **42**
+> 🟢 Playable: **345** · 🔵 In-Game: **59** · 🟡 Intro: **19** · 🟠 Loads: **36** · 🔴 Doesn't Boot: **41**
 >
-> 📱 iOS: **467** · 🖥️ macOS: **91**
+> 📱 iOS: **470** · 🖥️ macOS: **91**
 
 ## Legend
 
@@ -201,7 +201,7 @@
 | 🟢 | Metal Slug 3 | `584108CF` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-06-07 |
 | 🟢 | Metro Last Light | `4B4D07F5` | 🖥️ macOS, 📱 iOS | Playable | 👌 OK | iPad Pro 12.9-inch (M2) | 2026-10-11 |
 | 🟢 | Midnight Club: Los Angeles | `545407F8` | 📱 iOS, 🖥️ macOS | Playable | 🐢 Poor | iPhone 16 Pro Max | 2026-11-08 |
-| 🟢 | Minecraft: Xbox 360 Edition | `4D530A81` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro | 2026-12-19 |
+| 🟢 | Minecraft: Xbox 360 Edition | `4D530A81` | 📱 iOS | Playable | 🚀 Great | iPad (A16) | 2026-12-23 |
 | 🟢 | MINI NINJAS™ (demo) | `53438806` | 📱 iOS | Playable | 👌 OK | iPhone 16 | 2026-07-15 |
 | 🟢 | Mirror's Edge | `45410850` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro | 2026-07-03 |
 | 🟢 | Mortal Kombat Arcade Kollection | `58410B62` | 📱 iOS | Playable | 🐢 Poor | iPhone 17 Pro Max | 2026-06-24 |
@@ -283,7 +283,9 @@
 | 🟢 | Skate 2 | `4541087F` | 📱 iOS, 🖥️ macOS | Playable | 🐢 Poor | iPhone 15 | 2026-12-17 |
 | 🟢 | Skate 3 | `454108E6` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPhone 15 | 2026-12-16 |
 | 🟢 | Sleeping Dogs | `53510811` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-16 |
+| 🟢 | Sniper Elite 3: Ultimate Edition | `464F0803` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Pro Max | 2026-12-23 |
 | 🟢 | Sniper Ghost Warrior 2 | `435907D4` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Pro Max | 2026-12-20 |
+| 🟢 | Sniper: Ghost Warrior | `435907D1` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Pro Max | 2026-12-23 |
 | 🟢 | Sonic & SEGA All-Stars Racing | `53450815` | 🖥️ macOS | Playable | 🚀 Great | MacBook Pro (M1 Pro) | 2026-12-19 |
 | 🟢 | Sonic CD | `584111F1` | 📱 iOS | Playable | 🚀 Great | iPhone 16e | 2026-12-22 |
 | 🟢 | Sonic Generations | `53450848` | 📱 iOS | Playable | 👌 OK | iPhone 13 Pro Max | 2026-09-28 |
@@ -292,6 +294,7 @@
 | 🟢 | Sonic the Hedgehog 4: Episode I | `58410A07` | 📱 iOS | Playable | 🚀 Great | iPhone Air | 2026-12-19 |
 | 🟢 | Sonic the Hedgehog 4: Episode II | `584111F2` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-05-15 |
 | 🟢 | Sonic Unleashed | `53450812` | 📱 iOS | Playable | 👌 OK | iPad (9th generation) | 2026-04-30 |
+| 🟢 | Soulcalibur IV | `4E4D07E0` | 📱 iOS | Playable | 🚀 Great | iPhone 15 Pro Max | 2026-12-23 |
 | 🟢 | Spec Ops - The Line | `54540843` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-18 |
 | 🟢 | Spider Man: Edge Of Time | `415608B2` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-12-23 |
 | 🟢 | Spider-Man: Shattered Dimensions | `41560881` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro | 2026-12-13 |
@@ -317,6 +320,7 @@
 | 🟢 | The Bureau XCOM Declassified | `545407DD` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-18 |
 | 🟢 | The Elder Scrolls 4: Oblivion - Game of the Year Edition | `425307D1` | 📱 iOS | Playable | 👌 OK | iPhone 17 | 2026-12-08 |
 | 🟢 | The Godfather II | `45410866` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-18 |
+| 🟢 | The Incredible Hulk | `534507F1` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-12-23 |
 | 🟢 | The Legend Of Spyro: Dawn Of The Dragon | `565507F9` | 📱 iOS | Playable | 🚀 Great | iPhone 18 Pro Max | 2026-12-22 |
 | 🟢 | The Lord of the Rings: War in the North | `575207EF` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-09-01 |
 | 🟢 | The Orange Box | `4541080F` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-12-11 |
@@ -499,7 +503,6 @@
 | 🔴 | Ninja Gaiden Black (Europe) | `5443000D` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 17 Pro Max | 2026-11-18 |
 | 🔴 | Plants vs Zombies Garden Warfare | `454109C9` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone XS Max | 2026-04-18 |
 | 🔴 | SmackDown vs. RAW 2009 | `54510826` | 📱 iOS | Doesn't Boot | ➖ N/A | iPad (A16) | 2026-03-16 |
-| 🔴 | Soulcalibur IV | `4E4D07E0` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16 Pro | 2026-04-28 |
 | 🔴 | Split/Second | `425607E7` | 🖥️ macOS | Doesn't Boot | ➖ N/A | MacBook Pro (M1) | 2026-04-12 |
 | 🔴 | SpongeBob SquarePants: Underpants Slam | `5841089F` | 📱 iOS | Doesn't Boot | ➖ N/A | iPad Mini (A17 Pro) | 2026-03-15 |
 | 🔴 | Star Ocean: The Last Hope | `535107DD` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16 Pro | 2026-03-03 |
