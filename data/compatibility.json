@@ -23404,8 +23404,8 @@
       "454189C8",
       "454189C7"
     ],
-    "status": "ingame",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "ok",
     "tags": [],
     "platforms": [
       "ios"
@@ -23417,11 +23417,29 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-24",
     "issueNumber": 988,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/988",
-    "notes": "Title: Battlefield 3 Performance and Thermal Issues on iPhone 15 Pro\n\nDevice: iPhone 15 Pro\niOS: 27.3.1\nXeniOS: 2.4.7\nGame: Battlefield 3\nGPU Backend: Metal\nJIT: Enabled\n\nCompatibility Status: In-Game\n\nActual Performance:\n\n* Approximately 20–30 FPS during gameplay.\n* Significant FPS drops during firefights, explosions, and scenes with many enemies.\n* Performance becomes worse after 5–10 minutes of gameplay.\n* iOS displays a temperature warning during gameplay.\n\nTroubleshooting Already Tested:\n\n* Disabled Async Shader Compilation.\n* Disabled Async Shader Skip Draws.\n* Disabled MetalFX.\n* Tested 640×480 and 1280×720 internal resolutions.\n* Tested anisotropic override set to 0 and Auto (-1).\n* Tested CPU thread User Initiated QoS.\n* Updated XeniOS to version 2.4.7.\n* Retained shader cache.\n\nExpected Result:\n\nImprove CPU and GPU performance, reduce frame-time spikes during combat, and prevent excessive thermal buildup.\n\nA stable 30 FPS would be a good initial target, with 60 FPS as a long-term goal.\n\nRequest:\n\nPlease investigate CPU emulation overhead, Metal GPU rendering performance, shader compilation stuttering, and thermal performance on iPhone 15 Pro.",
+    "notes": "Battlefield 3 Recomp – Playable at 30 FPS on iPhone 15 Pro\n\nThe game is now playable at approximately 30 FPS on my iPhone 15 Pro with optimized Xenia configuration settings.\n\nDevice:\n\n* iPhone 15 Pro\n* iOS 27.3.1\n\nXenia Configuration:\n\n* Internal Resolution: 854 × 480\n* Framerate Limit: 30 FPS\n* Anisotropic Override: 0\n* Async Shader Compilation: Enabled\n* Async Shader Skip Draws: Enabled\n* Async Shader VS Interpreter: Enabled\n* MetalFX: Enabled\n* Render Target Path: Performance\n* Shared Memory Zero-Copy: Enabled\n* Guest Scheduler: Enabled\n* Guest Scheduler Quantum: 1000 µs\n* Metal 10-bit Presenter: Disabled\n* MetalFX Jitter: Disabled\n* FPS Overlay: Enabled\n\nPerformance Results:\n\n* Gameplay is now much more stable and playable.\n* Combat performance is relatively stable.\n* Movement and running are significantly smoother.\n* Occasional stuttering may still occur during shader compilation.\n\nConclusion:\n\nWith these configuration adjustments, Battlefield 3 Recomp is playable at around 30 FPS on the iPhone 15 Pro. Further optimization may improve consistency and reduce occasional stuttering.\n\nHopefully, future updates will bring even better performance!",
     "reports": [
+      {
+        "device": "iPhone 15 Pro",
+        "platform": "ios",
+        "osVersion": "27.3.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-24",
+        "notes": "Battlefield 3 Recomp – Playable at 30 FPS on iPhone 15 Pro\n\nThe game is now playable at approximately 30 FPS on my iPhone 15 Pro with optimized Xenia configuration settings.\n\nDevice:\n\n* iPhone 15 Pro\n* iOS 27.3.1\n\nXenia Configuration:\n\n* Internal Resolution: 854 × 480\n* Framerate Limit: 30 FPS\n* Anisotropic Override: 0\n* Async Shader Compilation: Enabled\n* Async Shader Skip Draws: Enabled\n* Async Shader VS Interpreter: Enabled\n* MetalFX: Enabled\n* Render Target Path: Performance\n* Shared Memory Zero-Copy: Enabled\n* Guest Scheduler: Enabled\n* Guest Scheduler Quantum: 1000 µs\n* Metal 10-bit Presenter: Disabled\n* MetalFX Jitter: Disabled\n* FPS Overlay: Enabled\n\nPerformance Results:\n\n* Gameplay is now much more stable and playable.\n* Combat performance is relatively stable.\n* Movement and running are significantly smoother.\n* Occasional stuttering may still occur during shader compilation.\n\nConclusion:\n\nWith these configuration adjustments, Battlefield 3 Recomp is playable at around 30 FPS on the iPhone 15 Pro. Further optimization may improve consistency and reduce occasional stuttering.\n\nHopefully, future updates will bring even better performance!",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
+      },
       {
         "device": "iPhone 15 Pro",
         "platform": "ios",
@@ -23482,21 +23500,21 @@
     ],
     "summaries": {
       "all": {
-        "status": "ingame",
-        "perf": "poor",
-        "notes": "Title: Battlefield 3 Performance and Thermal Issues on iPhone 15 Pro\n\nDevice: iPhone 15 Pro\niOS: 27.3.1\nXeniOS: 2.4.7\nGame: Battlefield 3\nGPU Backend: Metal\nJIT: Enabled\n\nCompatibility Status: In-Game\n\nActual Performance:\n\n* Approximately 20–30 FPS during gameplay.\n* Significant FPS drops during firefights, explosions, and scenes with many enemies.\n* Performance becomes worse after 5–10 minutes of gameplay.\n* iOS displays a temperature warning during gameplay.\n\nTroubleshooting Already Tested:\n\n* Disabled Async Shader Compilation.\n* Disabled Async Shader Skip Draws.\n* Disabled MetalFX.\n* Tested 640×480 and 1280×720 internal resolutions.\n* Tested anisotropic override set to 0 and Auto (-1).\n* Tested CPU thread User Initiated QoS.\n* Updated XeniOS to version 2.4.7.\n* Retained shader cache.\n\nExpected Result:\n\nImprove CPU and GPU performance, reduce frame-time spikes during combat, and prevent excessive thermal buildup.\n\nA stable 30 FPS would be a good initial target, with 60 FPS as a long-term goal.\n\nRequest:\n\nPlease investigate CPU emulation overhead, Metal GPU rendering performance, shader compilation stuttering, and thermal performance on iPhone 15 Pro.",
-        "updatedAt": "2026-12-22",
-        "reportCount": 3,
+        "status": "playable",
+        "perf": "ok",
+        "notes": "Battlefield 3 Recomp – Playable at 30 FPS on iPhone 15 Pro\n\nThe game is now playable at approximately 30 FPS on my iPhone 15 Pro with optimized Xenia configuration settings.\n\nDevice:\n\n* iPhone 15 Pro\n* iOS 27.3.1\n\nXenia Configuration:\n\n* Internal Resolution: 854 × 480\n* Framerate Limit: 30 FPS\n* Anisotropic Override: 0\n* Async Shader Compilation: Enabled\n* Async Shader Skip Draws: Enabled\n* Async Shader VS Interpreter: Enabled\n* MetalFX: Enabled\n* Render Target Path: Performance\n* Shared Memory Zero-Copy: Enabled\n* Guest Scheduler: Enabled\n* Guest Scheduler Quantum: 1000 µs\n* Metal 10-bit Presenter: Disabled\n* MetalFX Jitter: Disabled\n* FPS Overlay: Enabled\n\nPerformance Results:\n\n* Gameplay is now much more stable and playable.\n* Combat performance is relatively stable.\n* Movement and running are significantly smoother.\n* Occasional stuttering may still occur during shader compilation.\n\nConclusion:\n\nWith these configuration adjustments, Battlefield 3 Recomp is playable at around 30 FPS on the iPhone 15 Pro. Further optimization may improve consistency and reduce occasional stuttering.\n\nHopefully, future updates will bring even better performance!",
+        "updatedAt": "2026-12-24",
+        "reportCount": 4,
         "latestReport": {
           "device": "iPhone 15 Pro",
           "platform": "ios",
           "osVersion": "27.3.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-12-22",
-          "notes": "Title: Battlefield 3 Performance and Thermal Issues on iPhone 15 Pro\n\nDevice: iPhone 15 Pro\niOS: 27.3.1\nXeniOS: 2.4.7\nGame: Battlefield 3\nGPU Backend: Metal\nJIT: Enabled\n\nCompatibility Status: In-Game\n\nActual Performance:\n\n* Approximately 20–30 FPS during gameplay.\n* Significant FPS drops during firefights, explosions, and scenes with many enemies.\n* Performance becomes worse after 5–10 minutes of gameplay.\n* iOS displays a temperature warning during gameplay.\n\nTroubleshooting Already Tested:\n\n* Disabled Async Shader Compilation.\n* Disabled Async Shader Skip Draws.\n* Disabled MetalFX.\n* Tested 640×480 and 1280×720 internal resolutions.\n* Tested anisotropic override set to 0 and Auto (-1).\n* Tested CPU thread User Initiated QoS.\n* Updated XeniOS to version 2.4.7.\n* Retained shader cache.\n\nExpected Result:\n\nImprove CPU and GPU performance, reduce frame-time spikes during combat, and prevent excessive thermal buildup.\n\nA stable 30 FPS would be a good initial target, with 60 FPS as a long-term goal.\n\nRequest:\n\nPlease investigate CPU emulation overhead, Metal GPU rendering performance, shader compilation stuttering, and thermal performance on iPhone 15 Pro.",
+          "status": "playable",
+          "perf": "ok",
+          "date": "2026-12-24",
+          "notes": "Battlefield 3 Recomp – Playable at 30 FPS on iPhone 15 Pro\n\nThe game is now playable at approximately 30 FPS on my iPhone 15 Pro with optimized Xenia configuration settings.\n\nDevice:\n\n* iPhone 15 Pro\n* iOS 27.3.1\n\nXenia Configuration:\n\n* Internal Resolution: 854 × 480\n* Framerate Limit: 30 FPS\n* Anisotropic Override: 0\n* Async Shader Compilation: Enabled\n* Async Shader Skip Draws: Enabled\n* Async Shader VS Interpreter: Enabled\n* MetalFX: Enabled\n* Render Target Path: Performance\n* Shared Memory Zero-Copy: Enabled\n* Guest Scheduler: Enabled\n* Guest Scheduler Quantum: 1000 µs\n* Metal 10-bit Presenter: Disabled\n* MetalFX Jitter: Disabled\n* FPS Overlay: Enabled\n\nPerformance Results:\n\n* Gameplay is now much more stable and playable.\n* Combat performance is relatively stable.\n* Movement and running are significantly smoother.\n* Occasional stuttering may still occur during shader compilation.\n\nConclusion:\n\nWith these configuration adjustments, Battlefield 3 Recomp is playable at around 30 FPS on the iPhone 15 Pro. Further optimization may improve consistency and reduce occasional stuttering.\n\nHopefully, future updates will bring even better performance!",
           "screenshots": [],
           "source": "app",
           "build": {
@@ -23511,10 +23529,10 @@
           "osVersion": "27.3.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-12-22",
-          "notes": "Title: Battlefield 3 Performance and Thermal Issues on iPhone 15 Pro\n\nDevice: iPhone 15 Pro\niOS: 27.3.1\nXeniOS: 2.4.7\nGame: Battlefield 3\nGPU Backend: Metal\nJIT: Enabled\n\nCompatibility Status: In-Game\n\nActual Performance:\n\n* Approximately 20–30 FPS during gameplay.\n* Significant FPS drops during firefights, explosions, and scenes with many enemies.\n* Performance becomes worse after 5–10 minutes of gameplay.\n* iOS displays a temperature warning during gameplay.\n\nTroubleshooting Already Tested:\n\n* Disabled Async Shader Compilation.\n* Disabled Async Shader Skip Draws.\n* Disabled MetalFX.\n* Tested 640×480 and 1280×720 internal resolutions.\n* Tested anisotropic override set to 0 and Auto (-1).\n* Tested CPU thread User Initiated QoS.\n* Updated XeniOS to version 2.4.7.\n* Retained shader cache.\n\nExpected Result:\n\nImprove CPU and GPU performance, reduce frame-time spikes during combat, and prevent excessive thermal buildup.\n\nA stable 30 FPS would be a good initial target, with 60 FPS as a long-term goal.\n\nRequest:\n\nPlease investigate CPU emulation overhead, Metal GPU rendering performance, shader compilation stuttering, and thermal performance on iPhone 15 Pro.",
+          "status": "playable",
+          "perf": "ok",
+          "date": "2026-12-24",
+          "notes": "Battlefield 3 Recomp – Playable at 30 FPS on iPhone 15 Pro\n\nThe game is now playable at approximately 30 FPS on my iPhone 15 Pro with optimized Xenia configuration settings.\n\nDevice:\n\n* iPhone 15 Pro\n* iOS 27.3.1\n\nXenia Configuration:\n\n* Internal Resolution: 854 × 480\n* Framerate Limit: 30 FPS\n* Anisotropic Override: 0\n* Async Shader Compilation: Enabled\n* Async Shader Skip Draws: Enabled\n* Async Shader VS Interpreter: Enabled\n* MetalFX: Enabled\n* Render Target Path: Performance\n* Shared Memory Zero-Copy: Enabled\n* Guest Scheduler: Enabled\n* Guest Scheduler Quantum: 1000 µs\n* Metal 10-bit Presenter: Disabled\n* MetalFX Jitter: Disabled\n* FPS Overlay: Enabled\n\nPerformance Results:\n\n* Gameplay is now much more stable and playable.\n* Combat performance is relatively stable.\n* Movement and running are significantly smoother.\n* Occasional stuttering may still occur during shader compilation.\n\nConclusion:\n\nWith these configuration adjustments, Battlefield 3 Recomp is playable at around 30 FPS on the iPhone 15 Pro. Further optimization may improve consistency and reduce occasional stuttering.\n\nHopefully, future updates will bring even better performance!",
           "screenshots": [],
           "source": "app",
           "build": {
@@ -165706,6 +165724,8 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-23",
+    "issueNumber": 998,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/998",
     "notes": "In the beginning it’s 60 fps but it’s dropped to 30 I think the app need update because all the games like that fps drops",
     "reports": [
       {
@@ -165964,6 +165984,8 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-23",
+    "issueNumber": 999,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/999",
     "notes": "As always 60 FPS then drop to 30 fps",
     "reports": [
       {
@@ -168522,8 +168544,8 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-23",
-    "issueNumber": 430,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/430",
+    "issueNumber": 996,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/996",
     "notes": "Loaded right up on my device smooth gameplay too!",
     "reports": [
       {
@@ -184845,6 +184867,8 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-23",
+    "issueNumber": 1000,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1000",
     "notes": "Works great",
     "reports": [
       {

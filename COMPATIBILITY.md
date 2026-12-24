@@ -2,7 +2,7 @@
 
 > **500 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **345** · 🔵 In-Game: **59** · 🟡 Intro: **19** · 🟠 Loads: **36** · 🔴 Doesn't Boot: **41**
+> 🟢 Playable: **346** · 🔵 In-Game: **58** · 🟡 Intro: **19** · 🟠 Loads: **36** · 🔴 Doesn't Boot: **41**
 >
 > 📱 iOS: **470** · 🖥️ macOS: **91**
 
@@ -43,6 +43,7 @@
 | 🟢 | Batman: Arkham City | `57520802` | 📱 iOS | Playable | 👌 OK | iPhone 13 Pro Max | 2026-11-28 |
 | 🟢 | Batman: Arkham Origins | `57520828` | 📱 iOS | Playable | 👌 OK | iPhone 13 Pro Max | 2026-11-26 |
 | 🟢 | BattleBlock Theater | `58410A30` | 📱 iOS | Playable | 🚀 Great | iPhone 13 | 2026-03-10 |
+| 🟢 | Battlefield 4 | `454109BA` | 📱 iOS | Playable | 👌 OK | iPhone 15 Pro | 2026-12-24 |
 | 🟢 | Battlefield: Bad Company 2 | `454108A8` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-18 |
 | 🟢 | Bayonetta | `53450813` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-19 |
 | 🟢 | Ben 10 Ultimate Alien Cosmic Destruction | `445007F7` | 📱 iOS | Playable | 🚀 Great | iPhone 17 | 2026-07-16 |
@@ -368,7 +369,6 @@
 | 🔵 | 2014 FIFA World Cup Brazil | `454109D4` | 📱 iOS | In-Game | 🚀 Great | iPad Pro 11-inch (M4) | 2026-07-10 |
 | 🔵 | Assassin's Creed: Brotherhood | `5553085D` | 📱 iOS | In-Game | 🐢 Poor | iPhone 13 Pro Max | 2026-12-17 |
 | 🔵 | Band Hero | `4156085C` | 🖥️ macOS, 📱 iOS | In-Game | 👌 OK | MacBook Pro (M4) | 2026-03-22 |
-| 🔵 | Battlefield 4 | `454109BA` | 📱 iOS | In-Game | 🐢 Poor | iPhone 15 Pro | 2026-12-22 |
 | 🔵 | Battlefield: Bad Company | `454107F9` | 📱 iOS | In-Game | 🚀 Great | iPhone 15 | 2026-08-05 |
 | 🔵 | BioShock Infinite | `5454085D` | 📱 iOS | In-Game | 👌 OK | iPhone 16 | 2026-06-10 |
 | 🔵 | Crackdown 2 | `4D5308BC` | 📱 iOS, 🖥️ macOS | In-Game | 🐢 Poor | iPhone 18 Pro Max | 2026-12-18 |
