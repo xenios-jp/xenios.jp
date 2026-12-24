@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:43:59.329Z",
+  "generatedAt": "2026-12-24T20:12:44.185Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -9425,8 +9425,30 @@
       "titleId": "545407F2",
       "issueNumber": 912,
       "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/912",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-24",
       "entries": [
+        {
+          "id": "comment-8045007167",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/912#issuecomment-8045007167",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-24",
+          "createdAtMs": 1798143012000,
+          "issueNumber": 912,
+          "excerpt": "Works well but stable 60fps or 30fps is not the best and occasionally stuttering",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "ok",
+            "device": "iPhone 16e",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "`a743863e5`"
+          }
+        },
         {
           "id": "comment-7897090114",
           "type": "comment",
@@ -9529,28 +9551,6 @@
             "status": "playable",
             "perf": "ok",
             "device": "iPhone 16e",
-            "platform": "iOS",
-            "osVersion": "iOS 27.2.1",
-            "gpuBackend": "MSL",
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "`77cc1358b`"
-          }
-        },
-        {
-          "id": "comment-7072189052",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/794#issuecomment-7072189052",
-          "author": "xenios-jp",
-          "createdAt": "2026-11-22",
-          "createdAtMs": 1795310696000,
-          "issueNumber": 794,
-          "excerpt": "It works AMAZING and runs smoothly",
-          "images": [],
-          "meta": {
-            "status": "playable",
-            "perf": "great",
-            "device": "iPhone 18 Pro",
             "platform": "iOS",
             "osVersion": "iOS 27.2.1",
             "gpuBackend": "MSL",

@@ -81698,24 +81698,42 @@
       "545407F2"
     ],
     "status": "playable",
-    "perf": "great",
+    "perf": "ok",
     "tags": [],
     "platforms": [
       "ios",
       "macos"
     ],
     "lastReport": {
-      "device": "iPad Pro 11-inch (M4)",
+      "device": "iPhone 16e",
       "platform": "ios",
       "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-24",
     "issueNumber": 41,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/41",
-    "notes": "Run smoothly, 40-60 fps",
+    "notes": "Works well but stable 60fps or 30fps is not the best  and occasionally stuttering",
     "reports": [
+      {
+        "device": "iPhone 16e",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-24",
+        "notes": "Works well but stable 60fps or 30fps is not the best  and occasionally stuttering",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
+      },
       {
         "device": "iPad Pro 11-inch (M4)",
         "platform": "ios",
@@ -82538,55 +82556,55 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "great",
-        "notes": "Run smoothly, 40-60 fps",
-        "updatedAt": "2026-12-20",
-        "reportCount": 45,
+        "perf": "ok",
+        "notes": "Works well but stable 60fps or 30fps is not the best  and occasionally stuttering",
+        "updatedAt": "2026-12-24",
+        "reportCount": 46,
         "latestReport": {
-          "device": "iPad Pro 11-inch (M4)",
+          "device": "iPhone 16e",
           "platform": "ios",
           "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-12-20",
-          "notes": "Run smoothly, 40-60 fps",
+          "perf": "ok",
+          "date": "2026-12-24",
+          "notes": "Works well but stable 60fps or 30fps is not the best  and occasionally stuttering",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.5",
-            "buildNumber": "12570",
-            "commitShort": "ab7a8608f"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
         "bestReport": {
-          "device": "iPad Pro 11-inch (M4)",
+          "device": "iPhone 16e",
           "platform": "ios",
           "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-12-20",
-          "notes": "Run smoothly, 40-60 fps",
+          "perf": "ok",
+          "date": "2026-12-24",
+          "notes": "Works well but stable 60fps or 30fps is not the best  and occasionally stuttering",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.5",
-            "buildNumber": "12570",
-            "commitShort": "ab7a8608f"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
-        "device": "iPad Pro 11-inch (M4)",
+        "device": "iPhone 16e",
         "platform": "ios",
         "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.5",
-          "buildNumber": "12570",
-          "commitShort": "ab7a8608f"
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
         }
       }
     }
