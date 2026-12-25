@@ -26299,17 +26299,35 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPad Pro 13-inch (M4)",
+      "device": "iPhone 17 Pro",
       "platform": "ios",
-      "osVersion": "26.4",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-06-22",
+    "updatedAt": "2026-12-24",
     "issueNumber": 34,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/34",
-    "notes": "Works fine on iPad Pro M4 16gb ram",
+    "notes": "This is like top 3 best running games. no lags, no stutters, beautiful experience. every now and then things will be untextured but only for a short while. 10/10 experience",
     "reports": [
+      {
+        "device": "iPhone 17 Pro",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-24",
+        "notes": "This is like top 3 best running games. no lags, no stutters, beautiful experience. every now and then things will be untextured but only for a short while. 10/10 experience",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
+      },
       {
         "device": "iPhone 15 Pro Max",
         "platform": "ios",
@@ -26443,54 +26461,54 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Works fine on iPad Pro M4 16gb ram",
-        "updatedAt": "2026-06-22",
-        "reportCount": 7,
+        "notes": "This is like top 3 best running games. no lags, no stutters, beautiful experience. every now and then things will be untextured but only for a short while. 10/10 experience",
+        "updatedAt": "2026-12-24",
+        "reportCount": 8,
         "latestReport": {
-          "device": "iPhone 15 Pro Max",
+          "device": "iPhone 17 Pro",
           "platform": "ios",
-          "osVersion": "26.5",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "great",
-          "date": "2026-06-22",
-          "notes": "Game runs well on the initial accident but it doesnt get pass loading screen after you enter rapture",
-          "screenshots": [],
-          "source": "app",
-          "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
-          }
-        },
-        "bestReport": {
-          "device": "iPad Pro 13-inch (M4)",
-          "platform": "ios",
-          "osVersion": "26.4",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-04-24",
-          "notes": "Works fine on iPad Pro M4 16gb ram",
+          "date": "2026-12-24",
+          "notes": "This is like top 3 best running games. no lags, no stutters, beautiful experience. every now and then things will be untextured but only for a short while. 10/10 experience",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
-        "device": "iPad Pro 13-inch (M4)",
+        "bestReport": {
+          "device": "iPhone 17 Pro",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-24",
+          "notes": "This is like top 3 best running games. no lags, no stutters, beautiful experience. every now and then things will be untextured but only for a short while. 10/10 experience",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
+          }
+        },
+        "device": "iPhone 17 Pro",
         "platform": "ios",
-        "osVersion": "26.4",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
         }
       }
     }
@@ -37317,11 +37335,29 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-25",
     "issueNumber": 117,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/117",
     "notes": "60fps on duo",
     "reports": [
+      {
+        "device": "iPhone 15 Pro",
+        "platform": "ios",
+        "osVersion": "27.3.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "poor",
+        "date": "2026-12-25",
+        "notes": "Crash",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
+      },
       {
         "device": "iPhone Duo",
         "platform": "ios",
@@ -37434,6 +37470,7 @@
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4156081C/1798174178209-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4156081C/1773396303623-1.jpg"
     ],
     "summaries": {
@@ -37441,24 +37478,24 @@
         "status": "playable",
         "perf": "great",
         "notes": "60fps on duo",
-        "updatedAt": "2026-12-18",
-        "reportCount": 6,
+        "updatedAt": "2026-12-25",
+        "reportCount": 7,
         "latestReport": {
-          "device": "iPhone Duo",
+          "device": "iPhone 15 Pro",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "27.3.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "playable",
-          "perf": "great",
-          "date": "2026-12-18",
-          "notes": "60fps on duo",
+          "status": "ingame",
+          "perf": "poor",
+          "date": "2026-12-25",
+          "notes": "Crash",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.1",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
         "bestReport": {

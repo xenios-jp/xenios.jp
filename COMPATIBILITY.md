@@ -50,7 +50,7 @@
 | 🟢 | Ben 10: Vilgax Attacks | `445007F1` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Pro | 2026-12-07 |
 | 🟢 | BINARY DOMAIN | `5345085C` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-16 |
 | 🟢 | Bionic Commando | `434307DD` | 📱 iOS | Playable | 🚀 Great | iPad Pro 12.9-inch (M2) | 2026-10-11 |
-| 🟢 | Bioshock | `545407D8` | 📱 iOS | Playable | 🚀 Great | iPad Pro 13-inch (M4) | 2026-06-22 |
+| 🟢 | Bioshock | `545407D8` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro | 2026-12-24 |
 | 🟢 | Blitz The League | `4D5707D4` | 📱 iOS | Playable | 🐢 Poor | iPhone 16e | 2026-12-12 |
 | 🟢 | Blue Dragon | `4D5307DF` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | Unknown model | 2026-12-19 |
 | 🟢 | Blur | `41560845` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPhone Duo | 2026-12-17 |
@@ -73,7 +73,7 @@
 | 🟢 | Call of Duty: Ghosts | `415608FC` | 📱 iOS | Playable | 👌 OK | iPhone 15 Pro | 2026-12-21 |
 | 🟢 | Call of Duty: Modern Warfare 2 | `41560817` | 📱 iOS | Playable | 🚀 Great | Unknown model | 2026-12-22 |
 | 🟢 | Call Of Duty: Modern Warfare 3 | `415608CB` | 📱 iOS | Playable | 👌 OK | iPhone 16 | 2026-07-07 |
-| 🟢 | Call Of Duty: World At War | `4156081C` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-18 |
+| 🟢 | Call Of Duty: World At War | `4156081C` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-25 |
 | 🟢 | Castle Crashers | `584108B7` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro | 2026-12-19 |
 | 🟢 | Castlevania: Lords of Shadow 2 | `4B4E084D` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPhone Duo | 2026-12-18 |
 | 🟢 | Catherine | `415407D7` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-16 |
