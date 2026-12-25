@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **500 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **501 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **346** · 🔵 In-Game: **58** · 🟡 Intro: **19** · 🟠 Loads: **36** · 🔴 Doesn't Boot: **41**
+> 🟢 Playable: **346** · 🔵 In-Game: **59** · 🟡 Intro: **19** · 🟠 Loads: **36** · 🔴 Doesn't Boot: **41**
 >
-> 📱 iOS: **470** · 🖥️ macOS: **91**
+> 📱 iOS: **471** · 🖥️ macOS: **91**
 
 ## Legend
 
@@ -416,6 +416,7 @@
 | 🔵 | Shift 2 Unleashed | `45410934` | 📱 iOS | In-Game | 🐢 Poor | iPad (A16) | 2026-12-18 |
 | 🔵 | skate. | `45410813` | 📱 iOS | In-Game | 🐢 Poor | iPad Pro (M2) | 2026-03-03 |
 | 🔵 | Sonic & All-Stars Racing Transformed | `5345085D` | 📱 iOS, 🖥️ macOS | In-Game | 🚀 Great | MacBook Pro (M1 Pro) | 2026-12-20 |
+| 🔵 | Soul Calibur V | `4E4D083D` | 📱 iOS | In-Game | 🚀 Great | iPhone 15 Pro Max | 2026-12-25 |
 | 🔵 | Spider-Man 3 | `415607E2` | 📱 iOS | In-Game | 🐢 Poor | iPhone 16 | 2026-07-10 |
 | 🔵 | Terraria: Xbox 360 Edition | `464F0802` | 📱 iOS | In-Game | 🐢 Poor | iPhone 17 Pro | 2026-12-20 |
 | 🔵 | The Elder Scrolls V: Skyrim | `425307E6` | 📱 iOS | In-Game | 🚀 Great | iPhone 13 Pro Max | 2026-12-18 |
