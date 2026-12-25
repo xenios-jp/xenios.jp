@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **501 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **502 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **346** · 🔵 In-Game: **59** · 🟡 Intro: **19** · 🟠 Loads: **36** · 🔴 Doesn't Boot: **41**
+> 🟢 Playable: **348** · 🔵 In-Game: **58** · 🟡 Intro: **19** · 🟠 Loads: **36** · 🔴 Doesn't Boot: **41**
 >
-> 📱 iOS: **471** · 🖥️ macOS: **91**
+> 📱 iOS: **472** · 🖥️ macOS: **91**
 
 ## Legend
 
@@ -36,6 +36,7 @@
 | 🟢 | Assassin's Creed II | `5553083B` | 📱 iOS | Playable | 🐢 Poor | iPhone 18 Pro | 2026-12-16 |
 | 🟢 | Assassin's Creed III | `555308AE` | 📱 iOS | Playable | 🐢 Poor | iPhone 13 Pro Max | 2026-11-27 |
 | 🟢 | Assassin's Creed IV: Black Flag | `555308C2` | 📱 iOS | Playable | 🚀 Great | iPhone 18 Pro | 2026-11-27 |
+| 🟢 | Assassin's Creed: Brotherhood | `5553085D` | 📱 iOS | Playable | 🚀 Great | iPhone 13 Pro Max | 2026-12-25 |
 | 🟢 | Assassin's Creed: Revelations | `55530879` | 📱 iOS | Playable | 👌 OK | iPhone 16 | 2026-03-15 |
 | 🟢 | Asura's Wrath | `43430817` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-16 |
 | 🟢 | Banjo Kazooie: Nuts & Bolts | `4D5307ED` | 📱 iOS | Playable | 🐢 Poor | iPhone 15 Pro Max | 2026-03-08 |
@@ -301,6 +302,7 @@
 | 🟢 | Spider-Man: Shattered Dimensions | `41560881` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro | 2026-12-13 |
 | 🟢 | Spider-Man: Web of Shadows | `41560815` | 🖥️ macOS, 📱 iOS | Playable | 🚀 Great | MacBook Air (M2) | 2026-11-30 |
 | 🟢 | SpongeBob HeroPants | `41560919` | 📱 iOS | Playable | 👌 OK | iPad Mini (A17 Pro) | 2026-03-08 |
+| 🟢 | SpongeBob SquarePants: Robotic Revenge | `41560900` | 📱 iOS | Playable | 🚀 Great | Unknown model | 2026-12-25 |
 | 🟢 | SpongeBob: Truth-Sq. | `54510850` | 📱 iOS | Playable | 🚀 Great | iPad Mini (A17 Pro) | 2026-06-27 |
 | 🟢 | Star Wars: The Force Unleashed | `4C4107D2` | 📱 iOS | Playable | 🚀 Great | iPhone 15 Pro | 2026-03-10 |
 | 🟢 | Star Wars: The Force Unleashed II | `4C4107F2` | 📱 iOS | Playable | 🚀 Great | iPad Pro 12.9-inch (M2) | 2026-11-06 |
@@ -367,7 +369,6 @@
 | 🟢 | Yaris | `5841087F` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Pro Max | 2026-03-23 |
 | 🟢 | Zuma | `584107EF` | 📱 iOS | Playable | 🚀 Great | iPhone 16e | 2026-10-09 |
 | 🔵 | 2014 FIFA World Cup Brazil | `454109D4` | 📱 iOS | In-Game | 🚀 Great | iPad Pro 11-inch (M4) | 2026-07-10 |
-| 🔵 | Assassin's Creed: Brotherhood | `5553085D` | 📱 iOS | In-Game | 🐢 Poor | iPhone 13 Pro Max | 2026-12-17 |
 | 🔵 | Band Hero | `4156085C` | 🖥️ macOS, 📱 iOS | In-Game | 👌 OK | MacBook Pro (M4) | 2026-03-22 |
 | 🔵 | Battlefield: Bad Company | `454107F9` | 📱 iOS | In-Game | 🚀 Great | iPhone 15 | 2026-08-05 |
 | 🔵 | BioShock Infinite | `5454085D` | 📱 iOS | In-Game | 👌 OK | iPhone 16 | 2026-06-10 |

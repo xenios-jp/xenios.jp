@@ -13034,8 +13034,8 @@
     "titleIds": [
       "5553085D"
     ],
-    "status": "ingame",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
@@ -13047,11 +13047,29 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-25",
     "issueNumber": 921,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/921",
-    "notes": "glitch",
+    "notes": "Good",
     "reports": [
+      {
+        "device": "iPhone 13 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-25",
+        "notes": "Good",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
+      },
       {
         "device": "iPhone 13 Pro Max",
         "platform": "ios",
@@ -13074,27 +13092,27 @@
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "ingame",
-        "perf": "poor",
-        "notes": "glitch",
-        "updatedAt": "2026-12-17",
-        "reportCount": 1,
+        "status": "playable",
+        "perf": "great",
+        "notes": "Good",
+        "updatedAt": "2026-12-25",
+        "reportCount": 2,
         "latestReport": {
           "device": "iPhone 13 Pro Max",
           "platform": "ios",
           "osVersion": "27.2",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-12-17",
-          "notes": "glitch",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-25",
+          "notes": "Good",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.0",
-            "buildNumber": "12433",
-            "commitShort": "a32da28d9"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
         "bestReport": {
@@ -13103,16 +13121,16 @@
           "osVersion": "27.2",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-12-17",
-          "notes": "glitch",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-25",
+          "notes": "Good",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.0",
-            "buildNumber": "12433",
-            "commitShort": "a32da28d9"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
         "device": "iPhone 13 Pro Max",
@@ -13121,9 +13139,9 @@
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.0",
-          "buildNumber": "12433",
-          "commitShort": "a32da28d9"
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
         }
       }
     }
@@ -168543,6 +168561,8 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-25",
+    "issueNumber": 1002,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1002",
     "notes": "Loads up good smooth gameplay just some textures missing but all in all still playable",
     "reports": [
       {
@@ -172099,24 +172119,97 @@
     "titleIds": [
       "41560900"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "Unknown model",
+      "platform": "ios",
+      "osVersion": "27.3",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-25",
+    "issueNumber": 1003,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1003",
+    "notes": "No bugs, playable",
+    "reports": [
+      {
+        "device": "Unknown model",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-25",
+        "notes": "No bugs, playable",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "No bugs, playable",
+        "updatedAt": "2026-12-25",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "Unknown model",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-25",
+          "notes": "No bugs, playable",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
+          }
+        },
+        "bestReport": {
+          "device": "Unknown model",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-25",
+          "notes": "No bugs, playable",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
+          }
+        },
+        "device": "Unknown model",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
       }
     }
   },
