@@ -155,7 +155,7 @@
 | 🟢 | Golden Axe: Beast Rider | `534507E5` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-17 |
 | 🟢 | GoldenEye: 007 Reloaded | `415608AF` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-05-09 |
 | 🟢 | Grand Theft Auto IV | `545407F2` | 📱 iOS, 🖥️ macOS | Playable | 👌 OK | iPhone 16e | 2026-12-24 |
-| 🟢 | Grand Theft Auto V | `545408A7` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPad Air 13-inch (M3) | 2026-12-20 |
+| 🟢 | Grand Theft Auto V | `545408A7` | 📱 iOS, 🖥️ macOS | Playable | 👌 OK | iPhone 17e | 2026-12-26 |
 | 🟢 | Grand Theft Auto: San Andreas | `545408B8` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-20 |
 | 🟢 | GRID | `434D07FF` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPhone 16 Pro | 2026-05-31 |
 | 🟢 | Guacamelee Super Turbo Championship Edition | `58411446` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-03-03 |

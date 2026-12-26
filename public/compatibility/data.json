@@ -82704,24 +82704,42 @@
       "545408A7"
     ],
     "status": "playable",
-    "perf": "great",
+    "perf": "ok",
     "tags": [],
     "platforms": [
       "ios",
       "macos"
     ],
     "lastReport": {
-      "device": "iPad Air 13-inch (M3)",
+      "device": "iPhone 17e",
       "platform": "ios",
-      "osVersion": "27.4",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-26",
     "issueNumber": 62,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/62",
-    "notes": "Runs Great than I expected. Nice 30 FPS while diving at top speeds. \nI ❤️ Xenios (Best Xbox 360 Emulator OFT)",
+    "notes": "Works on 17e and up just uh the settings is bipolar making my game from a nice 45 fps to 26/27 fps in stutters real quick just fix audio so it can run better",
     "reports": [
+      {
+        "device": "iPhone 17e",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-26",
+        "notes": "Works on 17e and up just uh the settings is bipolar making my game from a nice 45 fps to 26/27 fps in stutters real quick just fix audio so it can run better",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12434",
+          "commitShort": "4c75deaf7"
+        }
+      },
       {
         "device": "iPad Air 13-inch (M3)",
         "platform": "ios",
@@ -83467,55 +83485,55 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "great",
-        "notes": "Runs Great than I expected. Nice 30 FPS while diving at top speeds. \nI ❤️ Xenios (Best Xbox 360 Emulator OFT)",
-        "updatedAt": "2026-12-20",
-        "reportCount": 40,
+        "perf": "ok",
+        "notes": "Works on 17e and up just uh the settings is bipolar making my game from a nice 45 fps to 26/27 fps in stutters real quick just fix audio so it can run better",
+        "updatedAt": "2026-12-26",
+        "reportCount": 41,
         "latestReport": {
-          "device": "iPad Air 13-inch (M3)",
+          "device": "iPhone 17e",
           "platform": "ios",
-          "osVersion": "27.4",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-12-20",
-          "notes": "Runs Great than I expected. Nice 30 FPS while diving at top speeds. \nI ❤️ Xenios (Best Xbox 360 Emulator OFT)",
+          "perf": "ok",
+          "date": "2026-12-26",
+          "notes": "Works on 17e and up just uh the settings is bipolar making my game from a nice 45 fps to 26/27 fps in stutters real quick just fix audio so it can run better",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.4",
-            "buildNumber": "12561",
-            "commitShort": "268863e64"
+            "appVersion": "2.4.0",
+            "buildNumber": "12434",
+            "commitShort": "4c75deaf7"
           }
         },
         "bestReport": {
-          "device": "iPad Air 13-inch (M3)",
+          "device": "iPhone 17e",
           "platform": "ios",
-          "osVersion": "27.4",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-12-20",
-          "notes": "Runs Great than I expected. Nice 30 FPS while diving at top speeds. \nI ❤️ Xenios (Best Xbox 360 Emulator OFT)",
+          "perf": "ok",
+          "date": "2026-12-26",
+          "notes": "Works on 17e and up just uh the settings is bipolar making my game from a nice 45 fps to 26/27 fps in stutters real quick just fix audio so it can run better",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.4",
-            "buildNumber": "12561",
-            "commitShort": "268863e64"
+            "appVersion": "2.4.0",
+            "buildNumber": "12434",
+            "commitShort": "4c75deaf7"
           }
         },
-        "device": "iPad Air 13-inch (M3)",
+        "device": "iPhone 17e",
         "platform": "ios",
-        "osVersion": "27.4",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.4",
-          "buildNumber": "12561",
-          "commitShort": "268863e64"
+          "appVersion": "2.4.0",
+          "buildNumber": "12434",
+          "commitShort": "4c75deaf7"
         }
       }
     }

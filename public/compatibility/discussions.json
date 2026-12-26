@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:48:03.277Z",
+  "generatedAt": "2026-12-26T04:43:10.758Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -7002,8 +7002,30 @@
       "titleId": "545408A7",
       "issueNumber": 967,
       "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/967",
-      "updatedAt": "2026-12-23",
+      "updatedAt": "2026-12-26",
       "entries": [
+        {
+          "id": "comment-8084738736",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/967#issuecomment-8084738736",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-26",
+          "createdAtMs": 1798260041000,
+          "issueNumber": 967,
+          "excerpt": "Works on 17e and up just uh the settings is bipolar making my game from a nice 45 fps to 26/27 fps in stutters real quick just fix audio so it can run better",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "ok",
+            "device": "iPhone 17e",
+            "platform": "iOS",
+            "osVersion": "iOS 27.3",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.0",
+            "buildNumber": "12434",
+            "commitShort": "`4c75deaf7`"
+          }
+        },
         {
           "id": "comment-7992805812",
           "type": "comment",
@@ -7104,30 +7126,6 @@
             "appVersion": "2.3.5",
             "buildNumber": "12326",
             "commitShort": "`0761cac73`"
-          }
-        },
-        {
-          "id": "comment-7807936064",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/818#issuecomment-7807936064",
-          "author": "xenios-jp",
-          "createdAt": "2026-12-17",
-          "createdAtMs": 1797515134000,
-          "issueNumber": 818,
-          "excerpt": "I dont know what happened but the game just started eating 4gb of ram even in 720p.",
-          "images": [
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1797515126431-1.jpg"
-          ],
-          "meta": {
-            "status": "playable",
-            "perf": "poor",
-            "device": "iPhone 13 Pro Max",
-            "platform": "iOS",
-            "osVersion": "iOS 27.2.1",
-            "gpuBackend": "MSL",
-            "appVersion": "2.4.0",
-            "buildNumber": "12434",
-            "commitShort": "`4c75deaf7`"
           }
         }
       ]
