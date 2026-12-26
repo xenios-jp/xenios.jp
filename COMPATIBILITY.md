@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **504 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **506 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **351** · 🔵 In-Game: **57** · 🟡 Intro: **19** · 🟠 Loads: **36** · 🔴 Doesn't Boot: **41**
+> 🟢 Playable: **354** · 🔵 In-Game: **56** · 🟡 Intro: **19** · 🟠 Loads: **36** · 🔴 Doesn't Boot: **41**
 >
-> 📱 iOS: **474** · 🖥️ macOS: **91**
+> 📱 iOS: **476** · 🖥️ macOS: **91**
 
 ## Legend
 
@@ -59,7 +59,7 @@
 | 🟢 | Bomberman Live | `5841083F` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-06-07 |
 | 🟢 | Boom Boom Rocket | `5841086A` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-12 |
 | 🟢 | Borderlands | `545407E7` | 📱 iOS | Playable | 👌 OK | iPhone 16 Pro | 2026-03-13 |
-| 🟢 | Borderlands 2 | `5454087C` | 📱 iOS | Playable | 👌 OK | iPhone 17 Pro | 2026-12-20 |
+| 🟢 | Borderlands 2 | `5454087C` | 📱 iOS | Playable | 👌 OK | iPhone 17 Pro | 2026-12-26 |
 | 🟢 | Brütal Legend | `454108C5` | 📱 iOS | Playable | 👌 OK | iPhone 18 Pro Max | 2026-11-22 |
 | 🟢 | Bully: Scholarship Edition | `5454081A` | 📱 iOS, 🖥️ macOS | Playable | 🐢 Poor | iPhone 15 Pro Max | 2026-04-22 |
 | 🟢 | Burnout Paradise | `45410806` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-16 |
@@ -135,6 +135,8 @@
 | 🟢 | FIFA 12 | `45410967` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-28 |
 | 🟢 | FIFA 15 | `454109DB` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-21 |
 | 🟢 | FIFA 16 | `454109EE` | 📱 iOS | Playable | 🚀 Great | Unknown model | 2026-12-25 |
+| 🟢 | FIFA 18 | `454109F8` | 📱 iOS | Playable | 🚀 Great | Unknown model | 2026-12-26 |
+| 🟢 | FIFA 19 | `454109F9` | 📱 iOS | Playable | 🚀 Great | Unknown model | 2026-12-26 |
 | 🟢 | Fight Night Champion | `45410915` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-17 |
 | 🟢 | Fight Night Round 4 | `45410894` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-11-14 |
 | 🟢 | Final Fantasy XIII | `535107E4` | 📱 iOS | Playable | 👌 OK | iPhone 17 | 2026-03-18 |
@@ -321,6 +323,7 @@
 | 🟢 | Tekken Tag Tournament 2 | `4E4D0859` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-13 |
 | 🟢 | Tenchu Z | `465307D7` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro | 2026-08-29 |
 | 🟢 | Test Drive Unlimited | `494707D4` | 📱 iOS | Playable | 👌 OK | iPhone 17 Pro Max | 2026-03-27 |
+| 🟢 | Tetris Evolution | `545107D7` | 📱 iOS | Playable | 🚀 Great | Unknown model | 2026-12-26 |
 | 🟢 | The Adventures of Tintin: The Secret of the Unicorn | `55530871` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-24 |
 | 🟢 | The Amazing Spider-Man 2 | `41560905` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-16 |
 | 🟢 | The Bureau XCOM Declassified | `545407DD` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-18 |
@@ -386,7 +389,6 @@
 | 🔵 | Fable 3 | `4D5308D6` | 📱 iOS | In-Game | 🐢 Poor | iPhone 15 Pro Max | 2026-03-09 |
 | 🔵 | Fable Anniversary | `4D530A87` | 📱 iOS | In-Game | 🐢 Poor | iPhone 16 Pro Max | 2026-03-09 |
 | 🔵 | FIFA 14 | `454109C3` | 📱 iOS | In-Game | 👌 OK | iPad Pro 11-inch (M4) | 2026-07-10 |
-| 🔵 | FIFA 19 | `454109F9` | 📱 iOS | In-Game | 🐢 Poor | iPad Air (M2) | 2026-07-19 |
 | 🔵 | Fight Night Round 3 | `454107DE` | 📱 iOS | In-Game | 🐢 Poor | iPhone 16e | 2026-03-10 |
 | 🔵 | Final Fantasy XIII-2 | `53510806` | 📱 iOS | In-Game | 🐢 Poor | iPhone 17 | 2026-12-21 |
 | 🔵 | Frontlines: Fuel of War | `545107D8` | 🖥️ macOS | In-Game | 🐢 Poor | MacBook Neo | 2026-03-19 |

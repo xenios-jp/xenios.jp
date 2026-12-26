@@ -31321,11 +31321,29 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-20",
-    "issueNumber": 904,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/904",
-    "notes": "Everything runs well but the textures break and flash every second and sometimes the audio freezes for a second",
+    "updatedAt": "2026-12-26",
+    "issueNumber": 1009,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1009",
+    "notes": "The ingame textures are still broken in the 2.4.8 update they appear and disappear several times a second its hard to play with it but if you can look past it then it runs good, but the texture flashing is pretty bad.",
     "reports": [
+      {
+        "device": "iPhone 17 Pro",
+        "platform": "ios",
+        "osVersion": "26.4.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-26",
+        "notes": "The ingame textures are still broken in the 2.4.8 update they appear and disappear several times a second its hard to play with it but if you can look past it then it runs good, but the texture flashing is pretty bad.",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.8",
+          "buildNumber": "12689",
+          "commitShort": "c2f705923"
+        }
+      },
       {
         "device": "iPhone 17 Pro",
         "platform": "ios",
@@ -31386,9 +31404,9 @@
       "all": {
         "status": "playable",
         "perf": "ok",
-        "notes": "Everything runs well but the textures break and flash every second and sometimes the audio freezes for a second",
-        "updatedAt": "2026-12-20",
-        "reportCount": 3,
+        "notes": "The ingame textures are still broken in the 2.4.8 update they appear and disappear several times a second its hard to play with it but if you can look past it then it runs good, but the texture flashing is pretty bad.",
+        "updatedAt": "2026-12-26",
+        "reportCount": 4,
         "latestReport": {
           "device": "iPhone 17 Pro",
           "platform": "ios",
@@ -31397,14 +31415,14 @@
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "ok",
-          "date": "2026-12-20",
-          "notes": "Everything runs well but the textures break and flash every second and sometimes the audio freezes for a second",
+          "date": "2026-12-26",
+          "notes": "The ingame textures are still broken in the 2.4.8 update they appear and disappear several times a second its hard to play with it but if you can look past it then it runs good, but the texture flashing is pretty bad.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.1",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
+            "appVersion": "2.4.8",
+            "buildNumber": "12689",
+            "commitShort": "c2f705923"
           }
         },
         "bestReport": {
@@ -31415,14 +31433,14 @@
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "ok",
-          "date": "2026-12-20",
-          "notes": "Everything runs well but the textures break and flash every second and sometimes the audio freezes for a second",
+          "date": "2026-12-26",
+          "notes": "The ingame textures are still broken in the 2.4.8 update they appear and disappear several times a second its hard to play with it but if you can look past it then it runs good, but the texture flashing is pretty bad.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.1",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
+            "appVersion": "2.4.8",
+            "buildNumber": "12689",
+            "commitShort": "c2f705923"
           }
         },
         "device": "iPhone 17 Pro",
@@ -31431,9 +31449,9 @@
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.1",
-          "buildNumber": "12502",
-          "commitShort": "c60adae7b"
+          "appVersion": "2.4.8",
+          "buildNumber": "12689",
+          "commitShort": "c2f705923"
         }
       }
     }
@@ -70184,24 +70202,97 @@
     "titleIds": [
       "454109F8"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "Unknown model",
+      "platform": "ios",
+      "osVersion": "27.3",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-26",
+    "issueNumber": 1007,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1007",
+    "notes": "Very fun",
+    "reports": [
+      {
+        "device": "Unknown model",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-26",
+        "notes": "Very fun",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "Very fun",
+        "updatedAt": "2026-12-26",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "Unknown model",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-26",
+          "notes": "Very fun",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
+          }
+        },
+        "bestReport": {
+          "device": "Unknown model",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-26",
+          "notes": "Very fun",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
+          }
+        },
+        "device": "Unknown model",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
       }
     }
   },
@@ -70212,24 +70303,60 @@
     "titleIds": [
       "454109F9"
     ],
-    "status": "ingame",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPad Air (M2)",
+      "device": "Unknown model",
       "platform": "ios",
-      "osVersion": "27 beta 3",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-07-19",
-    "issueNumber": 450,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/450",
-    "notes": "https://github.com/user-attachments/assets/f8180a37-38b2-4bdd-87fe-e44905a889cb .",
+    "updatedAt": "2026-12-26",
+    "issueNumber": 1010,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1010",
+    "notes": "The graphics are crazy",
     "reports": [
+      {
+        "device": "Unknown model",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-26",
+        "notes": "The graphics are crazy",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
+      },
+      {
+        "device": "Unknown model",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-26",
+        "notes": "Very good quality",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
+      },
       {
         "device": "iPad Air (M2)",
         "platform": "ios",
@@ -70269,53 +70396,56 @@
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "ingame",
-        "perf": "poor",
-        "notes": "https://github.com/user-attachments/assets/f8180a37-38b2-4bdd-87fe-e44905a889cb .",
-        "updatedAt": "2026-07-19",
-        "reportCount": 2,
+        "status": "playable",
+        "perf": "great",
+        "notes": "The graphics are crazy",
+        "updatedAt": "2026-12-26",
+        "reportCount": 4,
         "latestReport": {
-          "device": "iPad Air (M2)",
+          "device": "Unknown model",
           "platform": "ios",
-          "osVersion": "27 beta 3",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-07-19",
-          "notes": "https://github.com/user-attachments/assets/f8180a37-38b2-4bdd-87fe-e44905a889cb .",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-26",
+          "notes": "The graphics are crazy",
           "screenshots": [],
-          "source": "github",
+          "source": "app",
           "build": {
-            "appVersion": "2.1",
-            "buildNumber": "9857"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
         "bestReport": {
-          "device": "iPad Air (M2)",
+          "device": "Unknown model",
           "platform": "ios",
-          "osVersion": "27 beta 3",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-07-19",
-          "notes": "https://github.com/user-attachments/assets/f8180a37-38b2-4bdd-87fe-e44905a889cb .",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-26",
+          "notes": "The graphics are crazy",
           "screenshots": [],
-          "source": "github",
+          "source": "app",
           "build": {
-            "appVersion": "2.1",
-            "buildNumber": "9857"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
-        "device": "iPad Air (M2)",
+        "device": "Unknown model",
         "platform": "ios",
-        "osVersion": "27 beta 3",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.1",
-          "buildNumber": "9857"
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
         }
       }
     }
@@ -98661,6 +98791,8 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-26",
+    "issueNumber": 1005,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1005",
     "notes": "No issues. Runs great",
     "reports": [
       {
@@ -167385,6 +167517,8 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-26",
+    "issueNumber": 1006,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1006",
     "notes": "No graphical issues at all or FPS drops",
     "reports": [
       {
@@ -181629,24 +181763,97 @@
     "titleIds": [
       "545107D7"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "Unknown model",
+      "platform": "ios",
+      "osVersion": "27.3",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-26",
+    "issueNumber": 1008,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1008",
+    "notes": "I got a good high score",
+    "reports": [
+      {
+        "device": "Unknown model",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-26",
+        "notes": "I got a good high score",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "I got a good high score",
+        "updatedAt": "2026-12-26",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "Unknown model",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-26",
+          "notes": "I got a good high score",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
+          }
+        },
+        "bestReport": {
+          "device": "Unknown model",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-26",
+          "notes": "I got a good high score",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
+          }
+        },
+        "device": "Unknown model",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
       }
     }
   },
