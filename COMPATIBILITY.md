@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **502 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **504 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **349** · 🔵 In-Game: **57** · 🟡 Intro: **19** · 🟠 Loads: **36** · 🔴 Doesn't Boot: **41**
+> 🟢 Playable: **351** · 🔵 In-Game: **57** · 🟡 Intro: **19** · 🟠 Loads: **36** · 🔴 Doesn't Boot: **41**
 >
-> 📱 iOS: **472** · 🖥️ macOS: **91**
+> 📱 iOS: **474** · 🖥️ macOS: **91**
 
 ## Legend
 
@@ -174,6 +174,7 @@
 | 🟢 | Hydro Thunder Hurricane | `5841096A` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPhone 17 Pro | 2026-12-19 |
 | 🟢 | Injustice: Gods Among Us | `57520829` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-08-11 |
 | 🟢 | Jet Set Radio XBLA | `58411247` | 📱 iOS | Playable | 🚀 Great | iPhone 13 | 2026-12-09 |
+| 🟢 | JoJo's Bizarre Adventure HD | `5841124E` | 📱 iOS | Playable | 🚀 Great | iPad (A16) | 2026-12-26 |
 | 🟢 | Just Cause 2 | `534307E7` | 📱 iOS | Playable | 🐢 Poor | iPhone 17 Pro | 2026-03-09 |
 | 🟢 | Killer is Dead | `565707D6` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-18 |
 | 🟢 | L.A. Noire | `5454086C` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-27 |
@@ -290,6 +291,7 @@
 | 🟢 | Sniper Ghost Warrior 2 | `435907D4` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Pro Max | 2026-12-20 |
 | 🟢 | Sniper: Ghost Warrior | `435907D1` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Pro Max | 2026-12-23 |
 | 🟢 | Sonic & SEGA All-Stars Racing | `53450815` | 🖥️ macOS | Playable | 🚀 Great | MacBook Pro (M1 Pro) | 2026-12-19 |
+| 🟢 | Sonic Adventure 2 | `58411202` | 📱 iOS | Playable | 🚀 Great | iPad (A16) | 2026-12-26 |
 | 🟢 | Sonic CD | `584111F1` | 📱 iOS | Playable | 🚀 Great | iPhone 16e | 2026-12-22 |
 | 🟢 | Sonic Generations | `53450848` | 📱 iOS | Playable | 👌 OK | iPhone 13 Pro Max | 2026-09-28 |
 | 🟢 | Sonic the Hedgehog | `534507D6` | 📱 iOS | Playable | 👌 OK | iPhone 15 Pro Max | 2026-11-12 |
