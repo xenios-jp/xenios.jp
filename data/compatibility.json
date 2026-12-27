@@ -13280,24 +13280,42 @@
     "titleIds": [
       "584113FC"
     ],
-    "status": "intro",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "ok",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16",
+      "device": "iPhone 14 Pro Max",
       "platform": "ios",
-      "osVersion": "18.3.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-07-15",
-    "issueNumber": 594,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/594",
-    "notes": "O jogo abre, mas rapidamente fecha sozinho 😭 estou achando que é meu IOS 18, preciso atualizar para o IOS 26",
+    "updatedAt": "2026-12-27",
+    "issueNumber": 1015,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1015",
+    "notes": "Runs mostly constant 30 fps it drops when loading the shaders tho second play through should be smoother",
     "reports": [
+      {
+        "device": "iPhone 14 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-27",
+        "notes": "Runs mostly constant 30 fps it drops when loading the shaders tho second play through should be smoother",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
+      },
       {
         "device": "iPhone 16",
         "platform": "ios",
@@ -13336,60 +13354,61 @@
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/584113FC/1798398506632-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/584113FC/1773335893447-1.jpg"
     ],
     "summaries": {
       "all": {
-        "status": "intro",
-        "perf": "poor",
-        "notes": "O jogo abre, mas rapidamente fecha sozinho 😭 estou achando que é meu IOS 18, preciso atualizar para o IOS 26",
-        "updatedAt": "2026-07-15",
-        "reportCount": 2,
+        "status": "playable",
+        "perf": "ok",
+        "notes": "Runs mostly constant 30 fps it drops when loading the shaders tho second play through should be smoother",
+        "updatedAt": "2026-12-27",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPhone 16",
+          "device": "iPhone 14 Pro Max",
           "platform": "ios",
-          "osVersion": "18.3.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "intro",
-          "perf": "poor",
-          "date": "2026-07-15",
-          "notes": "O jogo abre, mas rapidamente fecha sozinho 😭 estou achando que é meu IOS 18, preciso atualizar para o IOS 26",
+          "status": "playable",
+          "perf": "ok",
+          "date": "2026-12-27",
+          "notes": "Runs mostly constant 30 fps it drops when loading the shaders tho second play through should be smoother",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
         "bestReport": {
-          "device": "iPhone 16",
+          "device": "iPhone 14 Pro Max",
           "platform": "ios",
-          "osVersion": "18.3.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "intro",
-          "perf": "poor",
-          "date": "2026-07-15",
-          "notes": "O jogo abre, mas rapidamente fecha sozinho 😭 estou achando que é meu IOS 18, preciso atualizar para o IOS 26",
+          "status": "playable",
+          "perf": "ok",
+          "date": "2026-12-27",
+          "notes": "Runs mostly constant 30 fps it drops when loading the shaders tho second play through should be smoother",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
-        "device": "iPhone 16",
+        "device": "iPhone 14 Pro Max",
         "platform": "ios",
-        "osVersion": "18.3.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
         }
       }
     }
@@ -36256,7 +36275,7 @@
       "415688E7"
     ],
     "status": "playable",
-    "perf": "great",
+    "perf": "ok",
     "tags": [],
     "platforms": [
       "ios"
@@ -36268,11 +36287,29 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-27",
     "issueNumber": 92,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/92",
-    "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
+    "notes": "Crash black ops 2",
     "reports": [
+      {
+        "device": "iPhone 13",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-27",
+        "notes": "Crash black ops 2",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
+      },
       {
         "device": "iPhone 13",
         "platform": "ios",
@@ -36562,14 +36599,17 @@
         }
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608C3/1798394828648-1.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608C3/1798394828648-2.jpg"
+    ],
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "great",
-        "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
-        "updatedAt": "2026-12-20",
-        "reportCount": 16,
+        "perf": "ok",
+        "notes": "Crash black ops 2",
+        "updatedAt": "2026-12-27",
+        "reportCount": 17,
         "latestReport": {
           "device": "iPhone 13",
           "platform": "ios",
@@ -36577,15 +36617,15 @@
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-12-20",
-          "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
+          "perf": "ok",
+          "date": "2026-12-27",
+          "notes": "Crash black ops 2",
           "screenshots": [],
-          "source": "github",
+          "source": "app",
           "build": {
-            "appVersion": "2.4.4",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
         "bestReport": {
@@ -36595,15 +36635,15 @@
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-12-20",
-          "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
+          "perf": "ok",
+          "date": "2026-12-27",
+          "notes": "Crash black ops 2",
           "screenshots": [],
-          "source": "github",
+          "source": "app",
           "build": {
-            "appVersion": "2.4.4",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
         "device": "iPhone 13",
@@ -36612,9 +36652,9 @@
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.4",
-          "buildNumber": "12502",
-          "commitShort": "c60adae7b"
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
         }
       }
     }
@@ -38472,24 +38512,97 @@
     "titleIds": [
       "545107EA"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "macos"
+    ],
+    "lastReport": {
+      "device": "MacBook Air (M3)",
+      "platform": "macos",
+      "osVersion": "27.3",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-27",
+    "issueNumber": 1012,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1012",
+    "notes": "Runs great",
+    "reports": [
+      {
+        "device": "MacBook Air (M3)",
+        "platform": "macos",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-27",
+        "notes": "Runs great",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "Runs great",
+        "updatedAt": "2026-12-27",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "MacBook Air (M3)",
+          "platform": "macos",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-27",
+          "notes": "Runs great",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
+          }
+        },
+        "bestReport": {
+          "device": "MacBook Air (M3)",
+          "platform": "macos",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-27",
+          "notes": "Runs great",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
+          }
+        },
+        "device": "MacBook Air (M3)",
+        "platform": "macos",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
       }
     }
   },
@@ -45414,8 +45527,8 @@
     "titleIds": [
       "4D5308BC"
     ],
-    "status": "ingame",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "ok",
     "tags": [],
     "platforms": [
       "ios",
@@ -45424,15 +45537,33 @@
     "lastReport": {
       "device": "iPhone 18 Pro Max",
       "platform": "ios",
-      "osVersion": "27.3",
+      "osVersion": "27.3.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-27",
     "issueNumber": 927,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/927",
-    "notes": "Tutorial runs smooth 30fps but open world runs at 20ish fps",
+    "notes": "Way better since the latest Xenia update, now 30 with some drops rather than being stuck at 20 still not great but it's playable now",
     "reports": [
+      {
+        "device": "iPhone 18 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.3.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-27",
+        "notes": "Way better since the latest Xenia update, now 30 with some drops rather than being stuck at 20 still not great but it's playable now",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
+      },
       {
         "device": "iPhone 18 Pro Max",
         "platform": "ios",
@@ -45472,56 +45603,56 @@
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "ingame",
-        "perf": "poor",
-        "notes": "Tutorial runs smooth 30fps but open world runs at 20ish fps",
-        "updatedAt": "2026-12-18",
-        "reportCount": 2,
+        "status": "playable",
+        "perf": "ok",
+        "notes": "Way better since the latest Xenia update, now 30 with some drops rather than being stuck at 20 still not great but it's playable now",
+        "updatedAt": "2026-12-27",
+        "reportCount": 3,
         "latestReport": {
           "device": "iPhone 18 Pro Max",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "27.3.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-12-18",
-          "notes": "Tutorial runs smooth 30fps but open world runs at 20ish fps",
+          "status": "playable",
+          "perf": "ok",
+          "date": "2026-12-27",
+          "notes": "Way better since the latest Xenia update, now 30 with some drops rather than being stuck at 20 still not great but it's playable now",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.0",
-            "buildNumber": "12434",
-            "commitShort": "4c75deaf7"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
         "bestReport": {
           "device": "iPhone 18 Pro Max",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "27.3.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-12-18",
-          "notes": "Tutorial runs smooth 30fps but open world runs at 20ish fps",
+          "status": "playable",
+          "perf": "ok",
+          "date": "2026-12-27",
+          "notes": "Way better since the latest Xenia update, now 30 with some drops rather than being stuck at 20 still not great but it's playable now",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.0",
-            "buildNumber": "12434",
-            "commitShort": "4c75deaf7"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
         "device": "iPhone 18 Pro Max",
         "platform": "ios",
-        "osVersion": "27.3",
+        "osVersion": "27.3.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.0",
-          "buildNumber": "12434",
-          "commitShort": "4c75deaf7"
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
         }
       }
     }
@@ -65443,23 +65574,41 @@
       "565507D9"
     ],
     "status": "playable",
-    "perf": "ok",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16 Pro",
+      "device": "iPhone 14 Pro Max",
       "platform": "ios",
-      "osVersion": "26.3.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-03-13",
-    "issueNumber": 245,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/245",
-    "notes": "[Visuals]:\n - Vertical line in the middle of the screen sometimes appears for a split second.\n - Lighting bugs on either side of the screen divided by vertical line mentioned above, usually random, not specific to any spot or looking angle.\n - Buggy textures on FPS hands\n[Audio/Performance]:\n - Explosions, blood splatter, particles and/or volume/smoke may cause slight audio stuttering.\n - Performance drops depending on the environment, amount of enemies and presence of smoke/fog.\n\n[FPS Range After Loading Save]: 10-28\nNo crashes, managed to complete few missions.\n\nAudio for Cutscenes, Loading Screens, Intro, Logos on boot works fine.",
+    "updatedAt": "2026-12-27",
+    "issueNumber": 1013,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1013",
+    "notes": "The game runs at a constant 30 fps",
     "reports": [
+      {
+        "device": "iPhone 14 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-27",
+        "notes": "The game runs at a constant 30 fps",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
+      },
       {
         "device": "iPhone 16 Pro",
         "platform": "ios",
@@ -65485,55 +65634,55 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "ok",
-        "notes": "[Visuals]:\n - Vertical line in the middle of the screen sometimes appears for a split second.\n - Lighting bugs on either side of the screen divided by vertical line mentioned above, usually random, not specific to any spot or looking angle.\n - Buggy textures on FPS hands\n[Audio/Performance]:\n - Explosions, blood splatter, particles and/or volume/smoke may cause slight audio stuttering.\n - Performance drops depending on the environment, amount of enemies and presence of smoke/fog.\n\n[FPS Range After Loading Save]: 10-28\nNo crashes, managed to complete few missions.\n\nAudio for Cutscenes, Loading Screens, Intro, Logos on boot works fine.",
-        "updatedAt": "2026-03-13",
-        "reportCount": 1,
+        "perf": "great",
+        "notes": "The game runs at a constant 30 fps",
+        "updatedAt": "2026-12-27",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 16 Pro",
+          "device": "iPhone 14 Pro Max",
           "platform": "ios",
-          "osVersion": "26.3.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-03-13",
-          "notes": "[Visuals]:\n - Vertical line in the middle of the screen sometimes appears for a split second.\n - Lighting bugs on either side of the screen divided by vertical line mentioned above, usually random, not specific to any spot or looking angle.\n - Buggy textures on FPS hands\n[Audio/Performance]:\n - Explosions, blood splatter, particles and/or volume/smoke may cause slight audio stuttering.\n - Performance drops depending on the environment, amount of enemies and presence of smoke/fog.\n\n[FPS Range After Loading Save]: 10-28\nNo crashes, managed to complete few missions.\n\nAudio for Cutscenes, Loading Screens, Intro, Logos on boot works fine.",
+          "perf": "great",
+          "date": "2026-12-27",
+          "notes": "The game runs at a constant 30 fps",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "9299",
-            "commitShort": "d8c101905"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
         "bestReport": {
-          "device": "iPhone 16 Pro",
+          "device": "iPhone 14 Pro Max",
           "platform": "ios",
-          "osVersion": "26.3.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-03-13",
-          "notes": "[Visuals]:\n - Vertical line in the middle of the screen sometimes appears for a split second.\n - Lighting bugs on either side of the screen divided by vertical line mentioned above, usually random, not specific to any spot or looking angle.\n - Buggy textures on FPS hands\n[Audio/Performance]:\n - Explosions, blood splatter, particles and/or volume/smoke may cause slight audio stuttering.\n - Performance drops depending on the environment, amount of enemies and presence of smoke/fog.\n\n[FPS Range After Loading Save]: 10-28\nNo crashes, managed to complete few missions.\n\nAudio for Cutscenes, Loading Screens, Intro, Logos on boot works fine.",
+          "perf": "great",
+          "date": "2026-12-27",
+          "notes": "The game runs at a constant 30 fps",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "9299",
-            "commitShort": "d8c101905"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
-        "device": "iPhone 16 Pro",
+        "device": "iPhone 14 Pro Max",
         "platform": "ios",
-        "osVersion": "26.3.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.0",
-          "buildNumber": "9299",
-          "commitShort": "d8c101905"
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
         }
       }
     }
@@ -102502,24 +102651,42 @@
     "titleIds": [
       "415607F2"
     ],
-    "status": "loads",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "ok",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 15 Pro Max",
+      "device": "iPhone 14 Pro Max",
       "platform": "ios",
-      "osVersion": "26.3",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-03-17",
-    "issueNumber": 285,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/285",
-    "notes": "Graphical glitches, unable to play",
+    "updatedAt": "2026-12-27",
+    "issueNumber": 1017,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1017",
+    "notes": "It can run on 60 with newer devices but runs perfect on 30 fps",
     "reports": [
+      {
+        "device": "iPhone 14 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-27",
+        "notes": "It can run on 60 with newer devices but runs perfect on 30 fps",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
+      },
       {
         "device": "iPhone 15 Pro Max",
         "platform": "ios",
@@ -102540,60 +102707,61 @@
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415607F2/1798412518250-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415607F2/1773712834037-1.jpg"
     ],
     "summaries": {
       "all": {
-        "status": "loads",
-        "perf": "poor",
-        "notes": "Graphical glitches, unable to play",
-        "updatedAt": "2026-03-17",
-        "reportCount": 1,
+        "status": "playable",
+        "perf": "ok",
+        "notes": "It can run on 60 with newer devices but runs perfect on 30 fps",
+        "updatedAt": "2026-12-27",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 15 Pro Max",
+          "device": "iPhone 14 Pro Max",
           "platform": "ios",
-          "osVersion": "26.3",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "loads",
-          "perf": "poor",
-          "date": "2026-03-17",
-          "notes": "Graphical glitches, unable to play",
+          "status": "playable",
+          "perf": "ok",
+          "date": "2026-12-27",
+          "notes": "It can run on 60 with newer devices but runs perfect on 30 fps",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
         "bestReport": {
-          "device": "iPhone 15 Pro Max",
+          "device": "iPhone 14 Pro Max",
           "platform": "ios",
-          "osVersion": "26.3",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "loads",
-          "perf": "poor",
-          "date": "2026-03-17",
-          "notes": "Graphical glitches, unable to play",
+          "status": "playable",
+          "perf": "ok",
+          "date": "2026-12-27",
+          "notes": "It can run on 60 with newer devices but runs perfect on 30 fps",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
-        "device": "iPhone 15 Pro Max",
+        "device": "iPhone 14 Pro Max",
         "platform": "ios",
-        "osVersion": "26.3",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
         }
       }
     }
@@ -115169,17 +115337,35 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17 Pro",
+      "device": "iPhone 16 Pro",
       "platform": "ios",
-      "osVersion": "26.3.1",
+      "osVersion": "26.5.2",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-03-09",
+    "updatedAt": "2026-12-27",
     "issueNumber": 116,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/116",
-    "notes": "A few graphical glitches. Low fps. Choppy audio",
+    "notes": "Frequent frame drops and visual glitches.",
     "reports": [
+      {
+        "device": "iPhone 16 Pro",
+        "platform": "ios",
+        "osVersion": "26.5.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "poor",
+        "date": "2026-12-27",
+        "notes": "Frequent frame drops and visual glitches.",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
+      },
       {
         "device": "iPhone 17 Pro",
         "platform": "ios",
@@ -115202,6 +115388,9 @@
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798397889266-1.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798397889266-2.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798397889266-3.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1773023288272-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1773023288272-2.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1773023288272-3.jpg"
@@ -115210,58 +115399,54 @@
       "all": {
         "status": "ingame",
         "perf": "poor",
-        "notes": "A few graphical glitches. Low fps. Choppy audio",
-        "updatedAt": "2026-03-09",
-        "reportCount": 1,
+        "notes": "Frequent frame drops and visual glitches.",
+        "updatedAt": "2026-12-27",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 17 Pro",
+          "device": "iPhone 16 Pro",
           "platform": "ios",
-          "osVersion": "26.3.1",
+          "osVersion": "26.5.2",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "ingame",
           "perf": "poor",
-          "date": "2026-03-09",
-          "notes": "A few graphical glitches. Low fps. Choppy audio",
-          "reportedTitleId": "45410828",
-          "reportedTitle": "Mercenaries 2",
+          "date": "2026-12-27",
+          "notes": "Frequent frame drops and visual glitches.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "9280",
-            "commitShort": "2633e8177"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
         "bestReport": {
-          "device": "iPhone 17 Pro",
+          "device": "iPhone 16 Pro",
           "platform": "ios",
-          "osVersion": "26.3.1",
+          "osVersion": "26.5.2",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "ingame",
           "perf": "poor",
-          "date": "2026-03-09",
-          "notes": "A few graphical glitches. Low fps. Choppy audio",
-          "reportedTitleId": "45410828",
-          "reportedTitle": "Mercenaries 2",
+          "date": "2026-12-27",
+          "notes": "Frequent frame drops and visual glitches.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "9280",
-            "commitShort": "2633e8177"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
-        "device": "iPhone 17 Pro",
+        "device": "iPhone 16 Pro",
         "platform": "ios",
-        "osVersion": "26.3.1",
+        "osVersion": "26.5.2",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.0",
-          "buildNumber": "9280",
-          "commitShort": "2633e8177"
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
         }
       }
     }
@@ -144548,7 +144733,8 @@
     "perf": "poor",
     "tags": [],
     "platforms": [
-      "ios"
+      "ios",
+      "macos"
     ],
     "lastReport": {
       "device": "iPhone 17 Pro Max",
@@ -144557,11 +144743,29 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-16",
+    "updatedAt": "2026-12-27",
     "issueNumber": 44,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/44",
     "notes": "Runs between 20-30 fps poorly/ok",
     "reports": [
+      {
+        "device": "MacBook Air (M2)",
+        "platform": "macos",
+        "osVersion": "26.7.4",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "ok",
+        "date": "2026-12-27",
+        "notes": "The Audio cuts out a lot/ stutters",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
+      },
       {
         "device": "iPhone 16 Pro Max",
         "platform": "ios",
@@ -144692,24 +144896,24 @@
         "status": "playable",
         "perf": "poor",
         "notes": "Runs between 20-30 fps poorly/ok",
-        "updatedAt": "2026-11-16",
-        "reportCount": 7,
+        "updatedAt": "2026-12-27",
+        "reportCount": 8,
         "latestReport": {
-          "device": "iPhone 16 Pro Max",
-          "platform": "ios",
-          "osVersion": "26.2",
+          "device": "MacBook Air (M2)",
+          "platform": "macos",
+          "osVersion": "26.7.4",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "ingame",
           "perf": "ok",
-          "date": "2026-11-16",
-          "notes": "The game is running it glitches when there’s massive amounts of destruction \n\nThen after sometime it just freezes on a random frame",
+          "date": "2026-12-27",
+          "notes": "The Audio cuts out a lot/ stutters",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
         "bestReport": {
@@ -192523,6 +192727,8 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-27",
+    "issueNumber": 1011,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1011",
     "notes": "Overheats and doesn’t get past the first loading screen after selecting skater",
     "reports": [
       {
