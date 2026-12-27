@@ -192509,24 +192509,95 @@
       "415607DD",
       "41560810"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "intro",
+    "perf": "poor",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 17",
+      "platform": "ios",
+      "osVersion": "27.3",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-27",
+    "notes": "Overheats and doesn’t get past the first loading screen after selecting skater",
+    "reports": [
+      {
+        "device": "iPhone 17",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "intro",
+        "perf": "poor",
+        "date": "2026-12-27",
+        "notes": "Overheats and doesn’t get past the first loading screen after selecting skater",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "intro",
+        "perf": "poor",
+        "notes": "Overheats and doesn’t get past the first loading screen after selecting skater",
+        "updatedAt": "2026-12-27",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 17",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "intro",
+          "perf": "poor",
+          "date": "2026-12-27",
+          "notes": "Overheats and doesn’t get past the first loading screen after selecting skater",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 17",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "intro",
+          "perf": "poor",
+          "date": "2026-12-27",
+          "notes": "Overheats and doesn’t get past the first loading screen after selecting skater",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
+          }
+        },
+        "device": "iPhone 17",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
       }
     }
   },

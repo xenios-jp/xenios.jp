@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **506 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **507 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **354** · 🔵 In-Game: **56** · 🟡 Intro: **19** · 🟠 Loads: **36** · 🔴 Doesn't Boot: **41**
+> 🟢 Playable: **354** · 🔵 In-Game: **56** · 🟡 Intro: **20** · 🟠 Loads: **36** · 🔴 Doesn't Boot: **41**
 >
-> 📱 iOS: **476** · 🖥️ macOS: **91**
+> 📱 iOS: **477** · 🖥️ macOS: **91**
 
 ## Legend
 
@@ -447,6 +447,7 @@
 | 🟡 | Tales of Vesperia | `4E4D07E9` | 📱 iOS | Intro | 🐢 Poor | iPhone 16 Pro | 2026-03-03 |
 | 🟡 | Test Drive Unlimited 2 | `49470804` | 📱 iOS | Intro | 🐢 Poor | iPhone 15 | 2026-03-28 |
 | 🟡 | The Evil Within | `425307F4` | 📱 iOS | Intro | 🐢 Poor | iPhone 17 Pro Max | 2026-12-19 |
+| 🟡 | Tony Hawk's Project 8 | `415607DD` | 📱 iOS | Intro | 🐢 Poor | iPhone 17 | 2026-12-27 |
 | 🟡 | Two Worlds | `535007D4` | 📱 iOS | Intro | 🐢 Poor | iPhone 16 Pro Max | 2026-03-09 |
 | 🟡 | WWE 13 | `545108B4` | 📱 iOS | Intro | 🐢 Poor | iPhone 15 Pro | 2026-03-29 |
 | 🟠 | AC/DC LIVE: Rock Band | `45410889` | 🖥️ macOS | Loads | 🚀 Great | MacBook Pro (M4) | 2026-03-23 |
