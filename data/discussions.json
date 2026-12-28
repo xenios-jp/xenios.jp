@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:48:01.087Z",
+  "generatedAt": "2026-12-28T22:28:39.707Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -5538,6 +5538,58 @@
         }
       ]
     },
+    "4A3007D3": {
+      "titleId": "4A3007D3",
+      "issueNumber": 1022,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1022",
+      "updatedAt": "2026-12-28",
+      "entries": [
+        {
+          "id": "issue-1022",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/1022",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-28",
+          "createdAtMs": 1798481480000,
+          "issueNumber": 1022,
+          "excerpt": "Played smooth and stable 60fps\nXeniOS with LocalDevVPN Built-in JIT",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone 16 Pro",
+            "platform": "iOS",
+            "osVersion": "iOS 27.3.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "`c746871b7`"
+          }
+        },
+        {
+          "id": "issue-895",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/895",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-15",
+          "createdAtMs": 1797296368000,
+          "issueNumber": 895,
+          "excerpt": "NICE",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPad (A16)",
+            "platform": "iOS",
+            "osVersion": "iOS 27.0.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "`0761cac73`"
+          }
+        }
+      ]
+    },
     "4A3007D1": {
       "titleId": "4A3007D1",
       "issueNumber": 1021,
@@ -7940,6 +7992,30 @@
       "updatedAt": "2026-12-28",
       "entries": [
         {
+          "id": "comment-8166303622",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/967#issuecomment-8166303622",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-28",
+          "createdAtMs": 1798496763000,
+          "issueNumber": 967,
+          "excerpt": "Sniper Doesn’t go full screen when on full screen",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1798496758303-1.jpg"
+          ],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPad Air 13-inch (M3)",
+            "platform": "iOS",
+            "osVersion": "iOS 27.4",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "`c746871b7`"
+          }
+        },
+        {
           "id": "comment-8137886170",
           "type": "comment",
           "url": "https://github.com/xenios-jp/game-compatibility/issues/967#issuecomment-8137886170",
@@ -8041,28 +8117,6 @@
             "appVersion": "2.4.2",
             "buildNumber": "12542",
             "commitShort": "`744149324`"
-          }
-        },
-        {
-          "id": "issue-967",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/967",
-          "author": "xenios-jp",
-          "createdAt": "2026-12-20",
-          "createdAtMs": 1797734681000,
-          "issueNumber": 967,
-          "excerpt": "stable 30 fps throughout city and all. 60 fps fluctuates for a bit but is also usable and enjoyable. didn't much test 120 as it is excessive and unnecessary stress. the few times i used it though it did have some dips but was usable.",
-          "images": [],
-          "meta": {
-            "status": "playable",
-            "perf": "great",
-            "device": "iPad Pro 11-inch (M5)",
-            "platform": "iOS",
-            "osVersion": "iOS 27.3",
-            "gpuBackend": "MSL",
-            "appVersion": "2.4.1",
-            "buildNumber": "12502",
-            "commitShort": "`c60adae7b`"
           }
         }
       ]
@@ -11512,36 +11566,6 @@
             "buildNumber": "9288",
             "buildStage": "stable",
             "commitShort": "`056d2f64d`"
-          }
-        }
-      ]
-    },
-    "4A3007D3": {
-      "titleId": "4A3007D3",
-      "issueNumber": 895,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/895",
-      "updatedAt": "2026-12-15",
-      "entries": [
-        {
-          "id": "issue-895",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/895",
-          "author": "xenios-jp",
-          "createdAt": "2026-12-15",
-          "createdAtMs": 1797296368000,
-          "issueNumber": 895,
-          "excerpt": "NICE",
-          "images": [],
-          "meta": {
-            "status": "playable",
-            "perf": "great",
-            "device": "iPad (A16)",
-            "platform": "iOS",
-            "osVersion": "iOS 27.0.1",
-            "gpuBackend": "MSL",
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "`0761cac73`"
           }
         }
       ]

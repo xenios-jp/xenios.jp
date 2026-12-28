@@ -259,7 +259,7 @@
 | 🟢 | Pro Evolution Soccer 2015 / PES 2015 | `4B4E085F` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-26 |
 | 🟢 | Pro Evolution Soccer 2016 / PES 2016 | `4B4E0861` | 📱 iOS | Playable | 🐢 Poor | iPhone 16e | 2026-04-25 |
 | 🟢 | Pro Evolution Soccer 2017 | `4A3007D1` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Plus | 2026-12-28 |
-| 🟢 | Pro Evolution Soccer 2018 | `4A3007D3` | 📱 iOS | Playable | 🚀 Great | iPad (A16) | 2026-12-15 |
+| 🟢 | Pro Evolution Soccer 2018 | `4A3007D3` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro | 2026-12-28 |
 | 🟢 | Project Gotham Racing 4 | `4D5307F9` | 📱 iOS, 🖥️ macOS | Playable | 👌 OK | iPhone 17 Pro Max | 2026-11-12 |
 | 🟢 | PROTOTYPE | `4156084E` | 📱 iOS, 🖥️ macOS | Playable | 🐢 Poor | iPhone 17 Pro Max | 2026-12-27 |
 | 🟢 | PROTOTYPE 2 | `415608A7` | 📱 iOS | Playable | 👌 OK | iPhone 18 Pro Max | 2026-12-28 |

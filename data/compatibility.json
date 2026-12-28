@@ -83110,8 +83110,26 @@
     "updatedAt": "2026-12-28",
     "issueNumber": 62,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/62",
-    "notes": "Runs Fantastic, 30-40 FPS while driving, and sometimes 60 FPS while on cutscenes or walking around the city. Back then, I had major problems. The screen went black whenever the loading screen was finished. But now, GTA V ran perfectly on my M3 Chip and I’m glad it worked.",
+    "notes": "Sniper Doesn’t go full screen when on full screen",
     "reports": [
+      {
+        "device": "iPad Air 13-inch (M3)",
+        "platform": "ios",
+        "osVersion": "27.4",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-28",
+        "notes": "Sniper Doesn’t go full screen when on full screen",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
+      },
       {
         "device": "iPad Air 13-inch (M3)",
         "platform": "ios",
@@ -83869,6 +83887,7 @@
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1798496758303-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1798428398728-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1797791513414-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1797515126431-1.jpg",
@@ -83887,16 +83906,15 @@
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1776600642715-2.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1776600642715-3.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1776600642715-4.jpg",
-      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1775270340275-1.jpg",
-      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774665519540-1.jpg"
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1775270340275-1.jpg"
     ],
     "summaries": {
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Runs Fantastic, 30-40 FPS while driving, and sometimes 60 FPS while on cutscenes or walking around the city. Back then, I had major problems. The screen went black whenever the loading screen was finished. But now, GTA V ran perfectly on my M3 Chip and I’m glad it worked.",
+        "notes": "Sniper Doesn’t go full screen when on full screen",
         "updatedAt": "2026-12-28",
-        "reportCount": 42,
+        "reportCount": 43,
         "latestReport": {
           "device": "iPad Air 13-inch (M3)",
           "platform": "ios",
@@ -83906,13 +83924,13 @@
           "status": "playable",
           "perf": "great",
           "date": "2026-12-28",
-          "notes": "Runs Fantastic, 30-40 FPS while driving, and sometimes 60 FPS while on cutscenes or walking around the city. Back then, I had major problems. The screen went black whenever the loading screen was finished. But now, GTA V ran perfectly on my M3 Chip and I’m glad it worked.",
+          "notes": "Sniper Doesn’t go full screen when on full screen",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.8",
-            "buildNumber": "12689",
-            "commitShort": "c2f705923"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
         "bestReport": {
@@ -83924,13 +83942,13 @@
           "status": "playable",
           "perf": "great",
           "date": "2026-12-28",
-          "notes": "Runs Fantastic, 30-40 FPS while driving, and sometimes 60 FPS while on cutscenes or walking around the city. Back then, I had major problems. The screen went black whenever the loading screen was finished. But now, GTA V ran perfectly on my M3 Chip and I’m glad it worked.",
+          "notes": "Sniper Doesn’t go full screen when on full screen",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.8",
-            "buildNumber": "12689",
-            "commitShort": "c2f705923"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
         "device": "iPad Air 13-inch (M3)",
@@ -83939,9 +83957,9 @@
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.8",
-          "buildNumber": "12689",
-          "commitShort": "c2f705923"
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
         }
       }
     }
@@ -144143,17 +144161,35 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPad (A16)",
+      "device": "iPhone 16 Pro",
       "platform": "ios",
-      "osVersion": "27.0.1",
+      "osVersion": "27.3.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-15",
-    "issueNumber": 895,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/895",
-    "notes": "NICE",
+    "updatedAt": "2026-12-28",
+    "issueNumber": 1022,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1022",
+    "notes": "Played smooth and stable 60fps\nXeniOS with LocalDevVPN Built-in JIT",
     "reports": [
+      {
+        "device": "iPhone 16 Pro",
+        "platform": "ios",
+        "osVersion": "27.3.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-28",
+        "notes": "Played smooth and stable 60fps\nXeniOS with LocalDevVPN Built-in JIT",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
+      },
       {
         "device": "iPad (A16)",
         "platform": "ios",
@@ -144178,54 +144214,54 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "NICE",
-        "updatedAt": "2026-12-15",
-        "reportCount": 1,
+        "notes": "Played smooth and stable 60fps\nXeniOS with LocalDevVPN Built-in JIT",
+        "updatedAt": "2026-12-28",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPad (A16)",
+          "device": "iPhone 16 Pro",
           "platform": "ios",
-          "osVersion": "27.0.1",
+          "osVersion": "27.3.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-15",
-          "notes": "NICE",
+          "date": "2026-12-28",
+          "notes": "Played smooth and stable 60fps\nXeniOS with LocalDevVPN Built-in JIT",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
         "bestReport": {
-          "device": "iPad (A16)",
+          "device": "iPhone 16 Pro",
           "platform": "ios",
-          "osVersion": "27.0.1",
+          "osVersion": "27.3.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-15",
-          "notes": "NICE",
+          "date": "2026-12-28",
+          "notes": "Played smooth and stable 60fps\nXeniOS with LocalDevVPN Built-in JIT",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
-        "device": "iPad (A16)",
+        "device": "iPhone 16 Pro",
         "platform": "ios",
-        "osVersion": "27.0.1",
+        "osVersion": "27.3.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
         }
       }
     }
