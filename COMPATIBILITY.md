@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **510 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **511 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **359** · 🔵 In-Game: **55** · 🟡 Intro: **19** · 🟠 Loads: **35** · 🔴 Doesn't Boot: **42**
+> 🟢 Playable: **360** · 🔵 In-Game: **55** · 🟡 Intro: **19** · 🟠 Loads: **35** · 🔴 Doesn't Boot: **42**
 >
-> 📱 iOS: **479** · 🖥️ macOS: **93**
+> 📱 iOS: **480** · 🖥️ macOS: **93**
 
 ## Legend
 
@@ -81,6 +81,7 @@
 | 🟢 | Castlevania: Lords of Shadow 2 | `4B4E084D` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPhone Duo | 2026-12-18 |
 | 🟢 | Catherine | `415407D7` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-16 |
 | 🟢 | Civilization Revolution | `545407E5` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro | 2026-03-14 |
+| 🟢 | Clash of The Titans | `4E4D081B` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-12-28 |
 | 🟢 | College Hoops 2K8 | `54540818` | 📱 iOS | Playable | 🐢 Poor | iPhone 15 | 2026-08-11 |
 | 🟢 | Condemned: Criminal Origins | `534507D2` | 📱 iOS | Playable | 👌 OK | iPhone 17 | 2026-04-22 |
 | 🟢 | Contra | `58410818` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-06-07 |
@@ -139,7 +140,7 @@
 | 🟢 | FIFA 15 | `454109DB` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-21 |
 | 🟢 | FIFA 16 | `454109EE` | 📱 iOS | Playable | 🚀 Great | Unknown model | 2026-12-25 |
 | 🟢 | FIFA 18 | `454109F8` | 📱 iOS | Playable | 🚀 Great | Unknown model | 2026-12-26 |
-| 🟢 | FIFA 19 | `454109F9` | 📱 iOS | Playable | 🚀 Great | Unknown model | 2026-12-26 |
+| 🟢 | FIFA 19 | `454109F9` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro | 2026-12-28 |
 | 🟢 | Fight Night Champion | `45410915` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-17 |
 | 🟢 | Fight Night Round 4 | `45410894` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-11-14 |
 | 🟢 | Final Fantasy XIII | `535107E4` | 📱 iOS | Playable | 👌 OK | iPhone 17 | 2026-03-18 |
@@ -257,7 +258,7 @@
 | 🟢 | Pro Evolution Soccer 2014 / PES 2014 | `4B4E0856` | 📱 iOS | Playable | 🚀 Great | iPad Air 13-inch | 2026-11-19 |
 | 🟢 | Pro Evolution Soccer 2015 / PES 2015 | `4B4E085F` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-26 |
 | 🟢 | Pro Evolution Soccer 2016 / PES 2016 | `4B4E0861` | 📱 iOS | Playable | 🐢 Poor | iPhone 16e | 2026-04-25 |
-| 🟢 | Pro Evolution Soccer 2017 | `4A3007D1` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Plus | 2026-11-20 |
+| 🟢 | Pro Evolution Soccer 2017 | `4A3007D1` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Plus | 2026-12-28 |
 | 🟢 | Pro Evolution Soccer 2018 | `4A3007D3` | 📱 iOS | Playable | 🚀 Great | iPad (A16) | 2026-12-15 |
 | 🟢 | Project Gotham Racing 4 | `4D5307F9` | 📱 iOS, 🖥️ macOS | Playable | 👌 OK | iPhone 17 Pro Max | 2026-11-12 |
 | 🟢 | PROTOTYPE | `4156084E` | 📱 iOS, 🖥️ macOS | Playable | 🐢 Poor | iPhone 17 Pro Max | 2026-12-27 |

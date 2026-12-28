@@ -42089,24 +42089,97 @@
     "titleIds": [
       "4E4D081B"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 17 Pro Max",
+      "platform": "ios",
+      "osVersion": "27.3",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-28",
+    "issueNumber": 1020,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1020",
+    "notes": "Works good",
+    "reports": [
+      {
+        "device": "iPhone 17 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-28",
+        "notes": "Works good",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.8",
+          "buildNumber": "12689",
+          "commitShort": "c2f705923"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "Works good",
+        "updatedAt": "2026-12-28",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 17 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-28",
+          "notes": "Works good",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.8",
+            "buildNumber": "12689",
+            "commitShort": "c2f705923"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 17 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-28",
+          "notes": "Works good",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.8",
+            "buildNumber": "12689",
+            "commitShort": "c2f705923"
+          }
+        },
+        "device": "iPhone 17 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.8",
+          "buildNumber": "12689",
+          "commitShort": "c2f705923"
+        }
       }
     }
   },
@@ -70477,17 +70550,35 @@
       "ios"
     ],
     "lastReport": {
-      "device": "Unknown model",
+      "device": "iPhone 16 Pro",
       "platform": "ios",
-      "osVersion": "27.3",
+      "osVersion": "27.3.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-28",
     "issueNumber": 1010,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1010",
-    "notes": "The graphics are crazy",
+    "notes": "Played smooth and 60fps stable\nA18 16 Pro Built in JIT when signed with Development certification, LocalDevVPN. Full setup",
     "reports": [
+      {
+        "device": "iPhone 16 Pro",
+        "platform": "ios",
+        "osVersion": "27.3.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-28",
+        "notes": "Played smooth and 60fps stable\nA18 16 Pro Built in JIT when signed with Development certification, LocalDevVPN. Full setup",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
+      },
       {
         "device": "Unknown model",
         "platform": "ios",
@@ -70560,59 +70651,61 @@
         }
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/454109F9/1798472700841-1.jpg"
+    ],
     "summaries": {
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "The graphics are crazy",
-        "updatedAt": "2026-12-26",
-        "reportCount": 4,
+        "notes": "Played smooth and 60fps stable\nA18 16 Pro Built in JIT when signed with Development certification, LocalDevVPN. Full setup",
+        "updatedAt": "2026-12-28",
+        "reportCount": 5,
         "latestReport": {
-          "device": "Unknown model",
+          "device": "iPhone 16 Pro",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "27.3.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-26",
-          "notes": "The graphics are crazy",
+          "date": "2026-12-28",
+          "notes": "Played smooth and 60fps stable\nA18 16 Pro Built in JIT when signed with Development certification, LocalDevVPN. Full setup",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.7",
-            "buildNumber": "12582",
-            "commitShort": "a743863e5"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
         "bestReport": {
-          "device": "Unknown model",
+          "device": "iPhone 16 Pro",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "27.3.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-26",
-          "notes": "The graphics are crazy",
+          "date": "2026-12-28",
+          "notes": "Played smooth and 60fps stable\nA18 16 Pro Built in JIT when signed with Development certification, LocalDevVPN. Full setup",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.7",
-            "buildNumber": "12582",
-            "commitShort": "a743863e5"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
-        "device": "Unknown model",
+        "device": "iPhone 16 Pro",
         "platform": "ios",
-        "osVersion": "27.3",
+        "osVersion": "27.3.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.7",
-          "buildNumber": "12582",
-          "commitShort": "a743863e5"
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
         }
       }
     }
@@ -143915,11 +144008,29 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-20",
-    "issueNumber": 802,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/802",
+    "updatedAt": "2026-12-28",
+    "issueNumber": 1021,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1021",
     "notes": "tbh it works so good",
     "reports": [
+      {
+        "device": "iPhone 16 Pro",
+        "platform": "ios",
+        "osVersion": "27.3.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "loads",
+        "perf": "great",
+        "date": "2026-12-28",
+        "notes": "60fps achievement",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.8",
+          "buildNumber": "12689",
+          "commitShort": "c2f705923"
+        }
+      },
       {
         "device": "iPhone 14 Plus",
         "platform": "ios",
@@ -143957,30 +144068,33 @@
         }
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4A3007D1/1798469529459-1.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4A3007D1/1798469529459-2.jpg"
+    ],
     "summaries": {
       "all": {
         "status": "playable",
         "perf": "great",
         "notes": "tbh it works so good",
-        "updatedAt": "2026-11-20",
-        "reportCount": 2,
+        "updatedAt": "2026-12-28",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPhone 14 Plus",
+          "device": "iPhone 16 Pro",
           "platform": "ios",
-          "osVersion": "27.0",
+          "osVersion": "27.3.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "playable",
+          "status": "loads",
           "perf": "great",
-          "date": "2026-11-20",
-          "notes": "tbh it works so good",
+          "date": "2026-12-28",
+          "notes": "60fps achievement",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.4.8",
+            "buildNumber": "12689",
+            "commitShort": "c2f705923"
           }
         },
         "bestReport": {
@@ -145060,17 +145174,19 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone19,3",
+      "device": "iPhone 18 Pro Max",
       "platform": "ios",
       "osVersion": "27.3.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-28",
+    "issueNumber": 1019,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1019",
     "notes": "When first loading the game had stutters, but it soon got a lot better had it at 30 frames and my phone got pretty warm/hot in a few minutes, but was still playable, played again trying it with jit enabled was playing pretty good in the beginning, but then after 9ish minutes it started to stutter, and by 12 minutes my phone got hot (technically still was playable)",
     "reports": [
       {
-        "device": "iPhone19,3",
+        "device": "iPhone 18 Pro Max",
         "platform": "ios",
         "osVersion": "27.3.1",
         "arch": "arm64",
@@ -145097,7 +145213,7 @@
         "updatedAt": "2026-12-28",
         "reportCount": 1,
         "latestReport": {
-          "device": "iPhone19,3",
+          "device": "iPhone 18 Pro Max",
           "platform": "ios",
           "osVersion": "27.3.1",
           "arch": "arm64",
@@ -145115,7 +145231,7 @@
           }
         },
         "bestReport": {
-          "device": "iPhone19,3",
+          "device": "iPhone 18 Pro Max",
           "platform": "ios",
           "osVersion": "27.3.1",
           "arch": "arm64",
@@ -145132,7 +145248,7 @@
             "commitShort": "c746871b7"
           }
         },
-        "device": "iPhone19,3",
+        "device": "iPhone 18 Pro Max",
         "platform": "ios",
         "osVersion": "27.3.1",
         "arch": "arm64",
