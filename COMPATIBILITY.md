@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **508 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **509 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **358** · 🔵 In-Game: **55** · 🟡 Intro: **19** · 🟠 Loads: **35** · 🔴 Doesn't Boot: **41**
+> 🟢 Playable: **358** · 🔵 In-Game: **55** · 🟡 Intro: **19** · 🟠 Loads: **35** · 🔴 Doesn't Boot: **42**
 >
-> 📱 iOS: **477** · 🖥️ macOS: **93**
+> 📱 iOS: **478** · 🖥️ macOS: **93**
 
 ## Legend
 
@@ -160,7 +160,7 @@
 | 🟢 | Golden Axe: Beast Rider | `534507E5` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-17 |
 | 🟢 | GoldenEye: 007 Reloaded | `415608AF` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-05-09 |
 | 🟢 | Grand Theft Auto IV | `545407F2` | 📱 iOS, 🖥️ macOS | Playable | 👌 OK | iPhone 16e | 2026-12-24 |
-| 🟢 | Grand Theft Auto V | `545408A7` | 📱 iOS, 🖥️ macOS | Playable | 👌 OK | iPhone 17e | 2026-12-26 |
+| 🟢 | Grand Theft Auto V | `545408A7` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPad Air 13-inch (M3) | 2026-12-28 |
 | 🟢 | Grand Theft Auto: San Andreas | `545408B8` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-20 |
 | 🟢 | GRID | `434D07FF` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPhone 16 Pro | 2026-05-31 |
 | 🟢 | Guacamelee Super Turbo Championship Edition | `58411446` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-03-03 |
@@ -499,6 +499,7 @@
 | 🔴 | GRID 2 | `434D0844` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16e | 2026-06-09 |
 | 🔴 | Harry Potter and the Deathly Hallows: Part 1 | `454108F9` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16 | 2026-04-16 |
 | 🔴 | Harry Potter and the Half-Blood Prince | `454107FA` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16 | 2026-04-16 |
+| 🔴 | Hitman HD Trilogy (Disk 1 - Hitman 2: Silent Assassin and Hitman: Contracts) | `5351081C` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 14 Plus | 2026-12-28 |
 | 🔴 | Joy Ride Turbo | `5841125E` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16 | 2026-07-15 |
 | 🔴 | Kane & Lynch 2: Dog Days | `534307F8` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 13 Pro Max | 2026-08-04 |
 | 🔴 | LEGO Star Wars: The Force Awakens | `57520851` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 14 | 2026-03-16 |

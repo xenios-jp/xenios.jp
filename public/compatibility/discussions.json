@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:35:32.232Z",
+  "generatedAt": "2026-12-28T03:29:08.655Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -5538,6 +5538,36 @@
         }
       ]
     },
+    "5351081C": {
+      "titleId": "5351081C",
+      "issueNumber": 1018,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1018",
+      "updatedAt": "2026-12-28",
+      "entries": [
+        {
+          "id": "issue-1018",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/1018",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-28",
+          "createdAtMs": 1798419762000,
+          "issueNumber": 1018,
+          "excerpt": "No compatible.",
+          "images": [],
+          "meta": {
+            "status": "nothing",
+            "perf": "n/a",
+            "device": "iPhone 14 Plus",
+            "platform": "iOS",
+            "osVersion": "iOS 27.3",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "`c746871b7`"
+          }
+        }
+      ]
+    },
     "415607F2": {
       "titleId": "415607F2",
       "issueNumber": 1017,
@@ -7724,8 +7754,32 @@
       "titleId": "545408A7",
       "issueNumber": 967,
       "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/967",
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-28",
       "entries": [
+        {
+          "id": "comment-8137886170",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/967#issuecomment-8137886170",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-28",
+          "createdAtMs": 1798428403000,
+          "issueNumber": 967,
+          "excerpt": "Runs Fantastic, 30-40 FPS while driving, and sometimes 60 FPS while on cutscenes or walking around the city. Back then, I had major problems. The screen went black whenever the loading screen was finished. But now, GTA V ran perfectly on my M3 Chip and I’m glad it worked.",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1798428398728-1.jpg"
+          ],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPad Air 13-inch (M3)",
+            "platform": "iOS",
+            "osVersion": "iOS 27.4",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.8",
+            "buildNumber": "12689",
+            "commitShort": "`c2f705923`"
+          }
+        },
         {
           "id": "comment-8084738736",
           "type": "comment",
@@ -7826,28 +7880,6 @@
             "appVersion": "2.4.1",
             "buildNumber": "12502",
             "commitShort": "`c60adae7b`"
-          }
-        },
-        {
-          "id": "comment-7816679847",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/818#issuecomment-7816679847",
-          "author": "xenios-jp",
-          "createdAt": "2026-12-17",
-          "createdAtMs": 1797532558000,
-          "issueNumber": 818,
-          "excerpt": "Low power mode 20-30 fps on duo\n60fps full power",
-          "images": [],
-          "meta": {
-            "status": "playable",
-            "perf": "great",
-            "device": "iPhone Duo",
-            "platform": "iOS",
-            "osVersion": "iOS 27.3",
-            "gpuBackend": "MSL",
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "`0761cac73`"
           }
         }
       ]
