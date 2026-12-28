@@ -60,7 +60,7 @@
 | 🟢 | Bomberman Live | `5841083F` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-06-07 |
 | 🟢 | Boom Boom Rocket | `5841086A` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-12 |
 | 🟢 | Borderlands | `545407E7` | 📱 iOS | Playable | 👌 OK | iPhone 16 Pro | 2026-03-13 |
-| 🟢 | Borderlands 2 | `5454087C` | 📱 iOS | Playable | 👌 OK | iPhone 17 Pro | 2026-12-26 |
+| 🟢 | Borderlands 2 | `5454087C` | 📱 iOS | Playable | 👌 OK | iPhone 17 Pro | 2026-12-28 |
 | 🟢 | Brütal Legend | `454108C5` | 📱 iOS | Playable | 👌 OK | iPhone 18 Pro Max | 2026-11-22 |
 | 🟢 | Bully: Scholarship Edition | `5454081A` | 📱 iOS, 🖥️ macOS | Playable | 🐢 Poor | iPhone 15 Pro Max | 2026-04-22 |
 | 🟢 | Burnout Paradise | `45410806` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-16 |

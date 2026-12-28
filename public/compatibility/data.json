@@ -31340,11 +31340,29 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-28",
     "issueNumber": 1009,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1009",
-    "notes": "The ingame textures are still broken in the 2.4.8 update they appear and disappear several times a second its hard to play with it but if you can look past it then it runs good, but the texture flashing is pretty bad.",
+    "notes": "The textures are still broken in the 2.4.9 update. They still flash really fast and in some point it makes it really hard to play.",
     "reports": [
+      {
+        "device": "iPhone 17 Pro",
+        "platform": "ios",
+        "osVersion": "26.4.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-28",
+        "notes": "The textures are still broken in the 2.4.9 update. They still flash really fast and in some point it makes it really hard to play.",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
+      },
       {
         "device": "iPhone 17 Pro",
         "platform": "ios",
@@ -31423,9 +31441,9 @@
       "all": {
         "status": "playable",
         "perf": "ok",
-        "notes": "The ingame textures are still broken in the 2.4.8 update they appear and disappear several times a second its hard to play with it but if you can look past it then it runs good, but the texture flashing is pretty bad.",
-        "updatedAt": "2026-12-26",
-        "reportCount": 4,
+        "notes": "The textures are still broken in the 2.4.9 update. They still flash really fast and in some point it makes it really hard to play.",
+        "updatedAt": "2026-12-28",
+        "reportCount": 5,
         "latestReport": {
           "device": "iPhone 17 Pro",
           "platform": "ios",
@@ -31434,14 +31452,14 @@
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "ok",
-          "date": "2026-12-26",
-          "notes": "The ingame textures are still broken in the 2.4.8 update they appear and disappear several times a second its hard to play with it but if you can look past it then it runs good, but the texture flashing is pretty bad.",
+          "date": "2026-12-28",
+          "notes": "The textures are still broken in the 2.4.9 update. They still flash really fast and in some point it makes it really hard to play.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.8",
-            "buildNumber": "12689",
-            "commitShort": "c2f705923"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
         "bestReport": {
@@ -31452,14 +31470,14 @@
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "ok",
-          "date": "2026-12-26",
-          "notes": "The ingame textures are still broken in the 2.4.8 update they appear and disappear several times a second its hard to play with it but if you can look past it then it runs good, but the texture flashing is pretty bad.",
+          "date": "2026-12-28",
+          "notes": "The textures are still broken in the 2.4.9 update. They still flash really fast and in some point it makes it really hard to play.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.8",
-            "buildNumber": "12689",
-            "commitShort": "c2f705923"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
         "device": "iPhone 17 Pro",
@@ -31468,9 +31486,9 @@
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.8",
-          "buildNumber": "12689",
-          "commitShort": "c2f705923"
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
         }
       }
     }
