@@ -1,6 +1,68 @@
 {
-  "generatedAt": "2026-12-27T03:54:01Z",
+  "generatedAt": "2026-12-28T22:58:57Z",
   "builds": [
+    {
+      "buildId": "ios-release-2.4.10-12751",
+      "channel": "release",
+      "official": true,
+      "appVersion": "2.4.10",
+      "buildNumber": "12751",
+      "stage": "stable",
+      "commitShort": "3f27e51c4",
+      "publishedAt": "2026-12-28T20:32:44Z",
+      "label": "2.4.10-12751",
+      "notes": "Official CI release build published from xenios-jp/XeniOS.",
+      "sourceLabel": "GitHub Release",
+      "sourceUrl": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.4.10-build-12751",
+      "artifacts": [
+        {
+          "id": "ios-arm64-ipa-xenios-ios-iphone-ipad-ipa",
+          "name": "XeniOS for iPhone / iPad",
+          "label": "iPhone / iPad (IPA)",
+          "platform": "ios",
+          "arch": "arm64",
+          "kind": "ipa",
+          "downloadUrl": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.10-build-12751/xenios_ios_iphone_ipad.ipa",
+          "sha256": "7e30608e6f7f9c526a27421c0165aecb5362ad954fadc1a06ce0a4ca092737a9",
+          "sizeBytes": 54205986,
+          "sizeLabel": "52 MB"
+        }
+      ],
+      "platform": "ios",
+      "id": "ios-release-ios-release-2.4.10-12751",
+      "submittedBy": "GitHub Actions"
+    },
+    {
+      "buildId": "macos-release-2.4.10-12751",
+      "channel": "release",
+      "official": true,
+      "appVersion": "2.4.10",
+      "buildNumber": "12751",
+      "stage": "stable",
+      "commitShort": "3f27e51c4",
+      "publishedAt": "2026-12-28T20:32:44Z",
+      "label": "2.4.10-12751",
+      "notes": "Official CI release build published from xenios-jp/XeniOS.",
+      "sourceLabel": "GitHub Release",
+      "sourceUrl": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.4.10-build-12751",
+      "artifacts": [
+        {
+          "id": "macos-arm64-dmg-xenios-macos-apple-silicon-dmg",
+          "name": "XeniOS for Apple Silicon",
+          "label": "Apple Silicon",
+          "platform": "macos",
+          "arch": "arm64",
+          "kind": "dmg",
+          "downloadUrl": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.10-build-12751/xenios_macos_apple_silicon.dmg",
+          "sha256": "93f454308fc30bfb52000972ad81a0bf041a586465855c668513ffdf187b2199",
+          "sizeBytes": 33429812,
+          "sizeLabel": "32 MB"
+        }
+      ],
+      "platform": "macos",
+      "id": "macos-release-macos-release-2.4.10-12751",
+      "submittedBy": "GitHub Actions"
+    },
     {
       "buildId": "ios-release-2.4.9-12718",
       "channel": "release",
