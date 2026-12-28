@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **509 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **510 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **358** · 🔵 In-Game: **55** · 🟡 Intro: **19** · 🟠 Loads: **35** · 🔴 Doesn't Boot: **42**
+> 🟢 Playable: **359** · 🔵 In-Game: **55** · 🟡 Intro: **19** · 🟠 Loads: **35** · 🔴 Doesn't Boot: **42**
 >
-> 📱 iOS: **478** · 🖥️ macOS: **93**
+> 📱 iOS: **479** · 🖥️ macOS: **93**
 
 ## Legend
 
@@ -261,6 +261,7 @@
 | 🟢 | Pro Evolution Soccer 2018 | `4A3007D3` | 📱 iOS | Playable | 🚀 Great | iPad (A16) | 2026-12-15 |
 | 🟢 | Project Gotham Racing 4 | `4D5307F9` | 📱 iOS, 🖥️ macOS | Playable | 👌 OK | iPhone 17 Pro Max | 2026-11-12 |
 | 🟢 | PROTOTYPE | `4156084E` | 📱 iOS, 🖥️ macOS | Playable | 🐢 Poor | iPhone 17 Pro Max | 2026-12-27 |
+| 🟢 | PROTOTYPE 2 | `415608A7` | 📱 iOS | Playable | 👌 OK | iPhone 18 Pro Max | 2026-12-28 |
 | 🟢 | Pure | `425607D9` | 📱 iOS | Playable | 👌 OK | iPad Pro 11-inch (5th generation) | 2026-12-20 |
 | 🟢 | Quantum of Solace | `415607FF` | 📱 iOS | Playable | 👌 OK | iPad Pro 12.9-inch (M2) | 2026-03-11 |
 | 🟢 | Race Pro | `494707E4` | 📱 iOS | Playable | 🚀 Great | iPad (A16) | 2026-12-18 |

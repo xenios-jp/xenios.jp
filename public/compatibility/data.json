@@ -145053,24 +145053,95 @@
     "titleIds": [
       "415608A7"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "ok",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone19,3",
+      "platform": "ios",
+      "osVersion": "27.3.1",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-28",
+    "notes": "When first loading the game had stutters, but it soon got a lot better had it at 30 frames and my phone got pretty warm/hot in a few minutes, but was still playable, played again trying it with jit enabled was playing pretty good in the beginning, but then after 9ish minutes it started to stutter, and by 12 minutes my phone got hot (technically still was playable)",
+    "reports": [
+      {
+        "device": "iPhone19,3",
+        "platform": "ios",
+        "osVersion": "27.3.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-28",
+        "notes": "When first loading the game had stutters, but it soon got a lot better had it at 30 frames and my phone got pretty warm/hot in a few minutes, but was still playable, played again trying it with jit enabled was playing pretty good in the beginning, but then after 9ish minutes it started to stutter, and by 12 minutes my phone got hot (technically still was playable)",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "ok",
+        "notes": "When first loading the game had stutters, but it soon got a lot better had it at 30 frames and my phone got pretty warm/hot in a few minutes, but was still playable, played again trying it with jit enabled was playing pretty good in the beginning, but then after 9ish minutes it started to stutter, and by 12 minutes my phone got hot (technically still was playable)",
+        "updatedAt": "2026-12-28",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone19,3",
+          "platform": "ios",
+          "osVersion": "27.3.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "ok",
+          "date": "2026-12-28",
+          "notes": "When first loading the game had stutters, but it soon got a lot better had it at 30 frames and my phone got pretty warm/hot in a few minutes, but was still playable, played again trying it with jit enabled was playing pretty good in the beginning, but then after 9ish minutes it started to stutter, and by 12 minutes my phone got hot (technically still was playable)",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone19,3",
+          "platform": "ios",
+          "osVersion": "27.3.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "ok",
+          "date": "2026-12-28",
+          "notes": "When first loading the game had stutters, but it soon got a lot better had it at 30 frames and my phone got pretty warm/hot in a few minutes, but was still playable, played again trying it with jit enabled was playing pretty good in the beginning, but then after 9ish minutes it started to stutter, and by 12 minutes my phone got hot (technically still was playable)",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
+          }
+        },
+        "device": "iPhone19,3",
+        "platform": "ios",
+        "osVersion": "27.3.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
       }
     }
   },
