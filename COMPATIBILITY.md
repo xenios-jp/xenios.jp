@@ -74,7 +74,7 @@
 | 🟢 | Call of Duty: Black Ops III | `4156091D` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-19 |
 | 🟢 | Call of Duty: Ghosts | `415608FC` | 📱 iOS | Playable | 👌 OK | iPhone 15 Pro | 2026-12-21 |
 | 🟢 | Call of Duty: Modern Warfare 2 | `41560817` | 📱 iOS | Playable | 🚀 Great | Unknown model | 2026-12-22 |
-| 🟢 | Call Of Duty: Modern Warfare 3 | `415608CB` | 📱 iOS | Playable | 👌 OK | iPhone 16 | 2026-07-07 |
+| 🟢 | Call Of Duty: Modern Warfare 3 | `415608CB` | 📱 iOS | Playable | 🚀 Great | iPhone 17 | 2026-12-29 |
 | 🟢 | Call Of Duty: World At War | `4156081C` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-25 |
 | 🟢 | Cars | `545107EA` | 🖥️ macOS | Playable | 🚀 Great | MacBook Air (M3) | 2026-12-27 |
 | 🟢 | Castle Crashers | `584108B7` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro | 2026-12-19 |
@@ -394,7 +394,7 @@
 | 🔵 | Dragon Ball Xenoverse | `4E4D0862` | 📱 iOS | In-Game | 👌 OK | iPhone 14 | 2026-12-07 |
 | 🔵 | El Shaddai | `494F07D1` | 📱 iOS | In-Game | 🐢 Poor | iPhone 17 Pro Max | 2026-06-18 |
 | 🔵 | Fable 3 | `4D5308D6` | 📱 iOS | In-Game | 🐢 Poor | iPhone 15 Pro Max | 2026-03-09 |
-| 🔵 | Fable Anniversary | `4D530A87` | 📱 iOS | In-Game | 🐢 Poor | iPhone 16 Pro Max | 2026-03-09 |
+| 🔵 | Fable Anniversary | `4D530A87` | 📱 iOS | In-Game | 🐢 Poor | iPhone 16 Pro | 2026-12-29 |
 | 🔵 | FIFA 14 | `454109C3` | 📱 iOS | In-Game | 👌 OK | iPad Pro 11-inch (M4) | 2026-07-10 |
 | 🔵 | Fight Night Round 3 | `454107DE` | 📱 iOS | In-Game | 🐢 Poor | iPhone 16e | 2026-03-10 |
 | 🔵 | Final Fantasy XIII-2 | `53510806` | 📱 iOS | In-Game | 🐢 Poor | iPhone 17 | 2026-12-21 |

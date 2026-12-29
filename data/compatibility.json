@@ -37260,23 +37260,41 @@
       "415688E6"
     ],
     "status": "playable",
-    "perf": "ok",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16",
+      "device": "iPhone 17",
       "platform": "ios",
-      "osVersion": "26.5",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-07-07",
+    "updatedAt": "2026-12-29",
     "issueNumber": 494,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/494",
-    "notes": "Weird colorful graphical artifacts only tested special ops mode besides from that ran ok.",
+    "notes": "Plays really well. Starts to overheat after about 10 minutes of play.",
     "reports": [
+      {
+        "device": "iPhone 17",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-29",
+        "notes": "Plays really well. Starts to overheat after about 10 minutes of play.",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.10",
+          "buildNumber": "12751",
+          "commitShort": "3f27e51c4"
+        }
+      },
       {
         "device": "iPhone 14 Plus",
         "platform": "ios",
@@ -37351,60 +37369,61 @@
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608CB/1798535575764-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608CB/1781801091761-1.jpg"
     ],
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "ok",
-        "notes": "Weird colorful graphical artifacts only tested special ops mode besides from that ran ok.",
-        "updatedAt": "2026-07-07",
-        "reportCount": 4,
+        "perf": "great",
+        "notes": "Plays really well. Starts to overheat after about 10 minutes of play.",
+        "updatedAt": "2026-12-29",
+        "reportCount": 5,
         "latestReport": {
-          "device": "iPhone 14 Plus",
+          "device": "iPhone 17",
           "platform": "ios",
-          "osVersion": "26.5",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-07-07",
-          "notes": "Played on an older hardware than recommended (A15 chip).Had to use vulkan to get ingame but poor performance (5-10 fps) decreasing resolution and other settings of the xenia config slightly helped but still unplayable.",
-          "screenshots": [],
-          "source": "app",
-          "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
-          }
-        },
-        "bestReport": {
-          "device": "iPhone 16",
-          "platform": "ios",
-          "osVersion": "26.5",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-06-22",
-          "notes": "Weird colorful graphical artifacts only tested special ops mode besides from that ran ok.",
+          "perf": "great",
+          "date": "2026-12-29",
+          "notes": "Plays really well. Starts to overheat after about 10 minutes of play.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.4.10",
+            "buildNumber": "12751",
+            "commitShort": "3f27e51c4"
           }
         },
-        "device": "iPhone 16",
+        "bestReport": {
+          "device": "iPhone 17",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-29",
+          "notes": "Plays really well. Starts to overheat after about 10 minutes of play.",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.10",
+            "buildNumber": "12751",
+            "commitShort": "3f27e51c4"
+          }
+        },
+        "device": "iPhone 17",
         "platform": "ios",
-        "osVersion": "26.5",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.4.10",
+          "buildNumber": "12751",
+          "commitShort": "3f27e51c4"
         }
       }
     }
@@ -66634,17 +66653,35 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16 Pro Max",
+      "device": "iPhone 16 Pro",
       "platform": "ios",
-      "osVersion": "26.3.1",
+      "osVersion": "26.5.2",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-03-09",
+    "updatedAt": "2026-12-29",
     "issueNumber": 133,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/133",
-    "notes": "Crash after 2min, a lot of bug graphic",
+    "notes": "Low FPS, unable to main consistent 30fps.",
     "reports": [
+      {
+        "device": "iPhone 16 Pro",
+        "platform": "ios",
+        "osVersion": "26.5.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "poor",
+        "date": "2026-12-29",
+        "notes": "Low FPS, unable to main consistent 30fps.",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.10",
+          "buildNumber": "12751",
+          "commitShort": "3f27e51c4"
+        }
+      },
       {
         "device": "iPhone 16 Pro Max",
         "platform": "ios",
@@ -66664,59 +66701,62 @@
         }
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4D530A87/1798532433650-1.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4D530A87/1798532433650-2.jpg"
+    ],
     "summaries": {
       "all": {
         "status": "ingame",
         "perf": "poor",
-        "notes": "Crash after 2min, a lot of bug graphic",
-        "updatedAt": "2026-03-09",
-        "reportCount": 1,
+        "notes": "Low FPS, unable to main consistent 30fps.",
+        "updatedAt": "2026-12-29",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone 16 Pro",
           "platform": "ios",
-          "osVersion": "26.3.1",
+          "osVersion": "26.5.2",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "ingame",
           "perf": "poor",
-          "date": "2026-03-09",
-          "notes": "Crash after 2min, a lot of bug graphic",
+          "date": "2026-12-29",
+          "notes": "Low FPS, unable to main consistent 30fps.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "9280",
-            "commitShort": "2633e8177"
+            "appVersion": "2.4.10",
+            "buildNumber": "12751",
+            "commitShort": "3f27e51c4"
           }
         },
         "bestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone 16 Pro",
           "platform": "ios",
-          "osVersion": "26.3.1",
+          "osVersion": "26.5.2",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "ingame",
           "perf": "poor",
-          "date": "2026-03-09",
-          "notes": "Crash after 2min, a lot of bug graphic",
+          "date": "2026-12-29",
+          "notes": "Low FPS, unable to main consistent 30fps.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "9280",
-            "commitShort": "2633e8177"
+            "appVersion": "2.4.10",
+            "buildNumber": "12751",
+            "commitShort": "3f27e51c4"
           }
         },
-        "device": "iPhone 16 Pro Max",
+        "device": "iPhone 16 Pro",
         "platform": "ios",
-        "osVersion": "26.3.1",
+        "osVersion": "26.5.2",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.0",
-          "buildNumber": "9280",
-          "commitShort": "2633e8177"
+          "appVersion": "2.4.10",
+          "buildNumber": "12751",
+          "commitShort": "3f27e51c4"
         }
       }
     }
