@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T06:22:56.042Z",
+  "generatedAt": "2026-12-29T19:11:40.474Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -5590,6 +5590,217 @@
             "appVersion": "2.3.5",
             "buildNumber": "12326",
             "commitShort": "`0761cac73`"
+          }
+        }
+      ]
+    },
+    "415608CB": {
+      "titleId": "415608CB",
+      "issueNumber": 1026,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1026",
+      "updatedAt": "2026-12-29",
+      "entries": [
+        {
+          "id": "issue-1026",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/1026",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-29",
+          "createdAtMs": 1798535581000,
+          "issueNumber": 1026,
+          "excerpt": "Plays really well. Starts to overheat after about 10 minutes of play.",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608CB/1798535575764-1.jpg"
+          ],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone 17",
+            "platform": "iOS",
+            "osVersion": "iOS 27.3",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.10",
+            "buildNumber": "12751",
+            "commitShort": "`3f27e51c4`"
+          }
+        },
+        {
+          "id": "comment-4908372683",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/494#issuecomment-4908372683",
+          "author": "xenios-jp",
+          "createdAt": "2026-07-07",
+          "createdAtMs": 1783456169000,
+          "issueNumber": 494,
+          "excerpt": "Played on an older hardware than recommended (A15 chip).Had to use vulkan to get ingame but poor performance (5-10 fps) decreasing resolution and other settings of the xenia config slightly helped but still unplayable.",
+          "images": [],
+          "meta": {
+            "status": "ingame",
+            "perf": "poor",
+            "device": "iPhone 14 Plus",
+            "platform": "iOS",
+            "osVersion": "iOS 26.5",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "2.0.1",
+            "buildNumber": "9730",
+            "buildStage": "stable",
+            "commitShort": "`57c3ca140`"
+          }
+        },
+        {
+          "id": "comment-4772943152",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/494#issuecomment-4772943152",
+          "author": "xenios-jp",
+          "createdAt": "2026-06-22",
+          "createdAtMs": 1782161586000,
+          "issueNumber": 494,
+          "excerpt": "Weird colorful graphical artifacts only tested special ops mode besides from that ran ok.",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "ok",
+            "device": "iPhone 16",
+            "platform": "iOS",
+            "osVersion": "iOS 26.5",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "2.0.1",
+            "buildNumber": "9730",
+            "buildStage": "stable",
+            "commitShort": "`57c3ca140`"
+          }
+        },
+        {
+          "id": "comment-4744183604",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/494#issuecomment-4744183604",
+          "author": "xenios-jp",
+          "createdAt": "2026-06-18",
+          "createdAtMs": 1781801095000,
+          "issueNumber": 494,
+          "excerpt": "Fps fluctuates quite a bit but I can see this could definitely be playable with more patches. Definitely a lot of graphical glitches but nothing that made it unplayable.",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608CB/1781801091761-1.jpg"
+          ],
+          "meta": {
+            "status": "playable",
+            "perf": "ok",
+            "device": "iPhone 15 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 26.1",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "2.0.1",
+            "buildNumber": "9730",
+            "buildStage": "stable",
+            "commitShort": "`57c3ca140`"
+          }
+        },
+        {
+          "id": "issue-494",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/494",
+          "author": "xenios-jp",
+          "createdAt": "2026-06-11",
+          "createdAtMs": 1781142102000,
+          "issueNumber": 494,
+          "excerpt": "The game runs AMAZINGLY at first there’s graphical issues but just walk around the map and it gets better and better it runs 30-50 fps. it’s up there with sonic unleashed to run 50 fps on A chip devices.",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone 15 Pro",
+            "platform": "iOS",
+            "osVersion": "iOS 26.3",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "2.0.1",
+            "buildNumber": "9730",
+            "buildStage": "stable",
+            "commitShort": "`57c3ca140`"
+          }
+        }
+      ]
+    },
+    "4D530A87": {
+      "titleId": "4D530A87",
+      "issueNumber": 1025,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1025",
+      "updatedAt": "2026-12-29",
+      "entries": [
+        {
+          "id": "comment-8196741287",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/1025#issuecomment-8196741287",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-29",
+          "createdAtMs": 1798571323000,
+          "issueNumber": 1025,
+          "excerpt": "Game performs worse after update 2.4.11, can’t get above 20 fps with player movement. Standing still hovers anywhere from 20-30fps",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4D530A87/1798571317855-1.jpg"
+          ],
+          "meta": {
+            "status": "ingame",
+            "perf": "poor",
+            "device": "iPhone 16 Pro",
+            "platform": "iOS",
+            "osVersion": "iOS 26.5.2",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.11",
+            "buildNumber": "12759",
+            "commitShort": "`3542f0304`"
+          }
+        },
+        {
+          "id": "issue-1025",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/1025",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-29",
+          "createdAtMs": 1798532440000,
+          "issueNumber": 1025,
+          "excerpt": "Low FPS, unable to main consistent 30fps.",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4D530A87/1798532433650-1.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4D530A87/1798532433650-2.jpg"
+          ],
+          "meta": {
+            "status": "ingame",
+            "perf": "poor",
+            "device": "iPhone 16 Pro",
+            "platform": "iOS",
+            "osVersion": "iOS 26.5.2",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.10",
+            "buildNumber": "12751",
+            "commitShort": "`3f27e51c4`"
+          }
+        },
+        {
+          "id": "issue-133",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/133",
+          "author": "xenios-jp",
+          "createdAt": "2026-03-09",
+          "createdAtMs": 1773059118000,
+          "issueNumber": 133,
+          "excerpt": "Crash after 2min, a lot of bug graphic",
+          "images": [],
+          "meta": {
+            "status": "ingame",
+            "perf": "poor",
+            "device": "iPhone 16 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 26.3.1",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "1.0.0",
+            "buildNumber": "9280",
+            "buildStage": "stable",
+            "commitShort": "`2633e8177`"
           }
         }
       ]
@@ -21481,112 +21692,6 @@
         }
       ]
     },
-    "415608CB": {
-      "titleId": "415608CB",
-      "issueNumber": 494,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/494",
-      "updatedAt": "2026-07-07",
-      "entries": [
-        {
-          "id": "comment-4908372683",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/494#issuecomment-4908372683",
-          "author": "xenios-jp",
-          "createdAt": "2026-07-07",
-          "createdAtMs": 1783456169000,
-          "issueNumber": 494,
-          "excerpt": "Played on an older hardware than recommended (A15 chip).Had to use vulkan to get ingame but poor performance (5-10 fps) decreasing resolution and other settings of the xenia config slightly helped but still unplayable.",
-          "images": [],
-          "meta": {
-            "status": "ingame",
-            "perf": "poor",
-            "device": "iPhone 14 Plus",
-            "platform": "iOS",
-            "osVersion": "iOS 26.5",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "buildStage": "stable",
-            "commitShort": "`57c3ca140`"
-          }
-        },
-        {
-          "id": "comment-4772943152",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/494#issuecomment-4772943152",
-          "author": "xenios-jp",
-          "createdAt": "2026-06-22",
-          "createdAtMs": 1782161586000,
-          "issueNumber": 494,
-          "excerpt": "Weird colorful graphical artifacts only tested special ops mode besides from that ran ok.",
-          "images": [],
-          "meta": {
-            "status": "playable",
-            "perf": "ok",
-            "device": "iPhone 16",
-            "platform": "iOS",
-            "osVersion": "iOS 26.5",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "buildStage": "stable",
-            "commitShort": "`57c3ca140`"
-          }
-        },
-        {
-          "id": "comment-4744183604",
-          "type": "comment",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/494#issuecomment-4744183604",
-          "author": "xenios-jp",
-          "createdAt": "2026-06-18",
-          "createdAtMs": 1781801095000,
-          "issueNumber": 494,
-          "excerpt": "Fps fluctuates quite a bit but I can see this could definitely be playable with more patches. Definitely a lot of graphical glitches but nothing that made it unplayable.",
-          "images": [
-            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608CB/1781801091761-1.jpg"
-          ],
-          "meta": {
-            "status": "playable",
-            "perf": "ok",
-            "device": "iPhone 15 Pro Max",
-            "platform": "iOS",
-            "osVersion": "iOS 26.1",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "buildStage": "stable",
-            "commitShort": "`57c3ca140`"
-          }
-        },
-        {
-          "id": "issue-494",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/494",
-          "author": "xenios-jp",
-          "createdAt": "2026-06-11",
-          "createdAtMs": 1781142102000,
-          "issueNumber": 494,
-          "excerpt": "The game runs AMAZINGLY at first there’s graphical issues but just walk around the map and it gets better and better it runs 30-50 fps. it’s up there with sonic unleashed to run 50 fps on A chip devices.",
-          "images": [],
-          "meta": {
-            "status": "playable",
-            "perf": "great",
-            "device": "iPhone 15 Pro",
-            "platform": "iOS",
-            "osVersion": "iOS 26.3",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "buildStage": "stable",
-            "commitShort": "`57c3ca140`"
-          }
-        }
-      ]
-    },
     "5454085D": {
       "titleId": "5454085D",
       "issueNumber": 491,
@@ -26464,38 +26569,6 @@
           ],
           "meta": {
             "status": "intro",
-            "perf": "poor",
-            "device": "iPhone 16 Pro Max",
-            "platform": "iOS",
-            "osVersion": "iOS 26.3.1",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "1.0.0",
-            "buildNumber": "9280",
-            "buildStage": "stable",
-            "commitShort": "`2633e8177`"
-          }
-        }
-      ]
-    },
-    "4D530A87": {
-      "titleId": "4D530A87",
-      "issueNumber": 133,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/133",
-      "updatedAt": "2026-03-09",
-      "entries": [
-        {
-          "id": "issue-133",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/133",
-          "author": "xenios-jp",
-          "createdAt": "2026-03-09",
-          "createdAtMs": 1773059118000,
-          "issueNumber": 133,
-          "excerpt": "Crash after 2min, a lot of bug graphic",
-          "images": [],
-          "meta": {
-            "status": "ingame",
             "perf": "poor",
             "device": "iPhone 16 Pro Max",
             "platform": "iOS",
