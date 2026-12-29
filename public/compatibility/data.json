@@ -110586,24 +110586,42 @@
     "titleIds": [
       "454109F2"
     ],
-    "status": "intro",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPad Air 11-inch (M3)",
+      "device": "iPhone 18 Pro",
       "platform": "ios",
-      "osVersion": "18.5",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-04-04",
-    "issueNumber": 388,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/388",
-    "notes": "Screen goes black",
+    "updatedAt": "2026-12-29",
+    "issueNumber": 1024,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1024",
+    "notes": "Got pretty solid gameplay with 30-60 fps",
     "reports": [
+      {
+        "device": "iPhone 18 Pro",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-29",
+        "notes": "Got pretty solid gameplay with 30-60 fps",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.10",
+          "buildNumber": "12751",
+          "commitShort": "3f27e51c4"
+        }
+      },
       {
         "device": "iPad Air 11-inch (M3)",
         "platform": "ios",
@@ -110626,56 +110644,56 @@
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "intro",
-        "perf": "poor",
-        "notes": "Screen goes black",
-        "updatedAt": "2026-04-04",
-        "reportCount": 1,
+        "status": "playable",
+        "perf": "great",
+        "notes": "Got pretty solid gameplay with 30-60 fps",
+        "updatedAt": "2026-12-29",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPad Air 11-inch (M3)",
+          "device": "iPhone 18 Pro",
           "platform": "ios",
-          "osVersion": "18.5",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "intro",
-          "perf": "poor",
-          "date": "2026-04-04",
-          "notes": "Screen goes black",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-29",
+          "notes": "Got pretty solid gameplay with 30-60 fps",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.4.10",
+            "buildNumber": "12751",
+            "commitShort": "3f27e51c4"
           }
         },
         "bestReport": {
-          "device": "iPad Air 11-inch (M3)",
+          "device": "iPhone 18 Pro",
           "platform": "ios",
-          "osVersion": "18.5",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "intro",
-          "perf": "poor",
-          "date": "2026-04-04",
-          "notes": "Screen goes black",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-29",
+          "notes": "Got pretty solid gameplay with 30-60 fps",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.4.10",
+            "buildNumber": "12751",
+            "commitShort": "3f27e51c4"
           }
         },
-        "device": "iPad Air 11-inch (M3)",
+        "device": "iPhone 18 Pro",
         "platform": "ios",
-        "osVersion": "18.5",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
+          "appVersion": "2.4.10",
+          "buildNumber": "12751",
+          "commitShort": "3f27e51c4"
         }
       }
     }
@@ -112514,24 +112532,97 @@
     "titleIds": [
       "58411228"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 13 Pro Max",
+      "platform": "ios",
+      "osVersion": "27.2.1",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-29",
+    "issueNumber": 1023,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1023",
+    "notes": "Very good on a15 chip 60fps",
+    "reports": [
+      {
+        "device": "iPhone 13 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-29",
+        "notes": "Very good on a15 chip 60fps",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "Very good on a15 chip 60fps",
+        "updatedAt": "2026-12-29",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 13 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-29",
+          "notes": "Very good on a15 chip 60fps",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 13 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-29",
+          "notes": "Very good on a15 chip 60fps",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
+          }
+        },
+        "device": "iPhone 13 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
       }
     }
   },
@@ -115563,11 +115654,29 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-29",
     "issueNumber": 116,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/116",
-    "notes": "Frequent frame drops and visual glitches.",
+    "notes": "Frequent frame drops in game, cannot maintain solid 30fps. Sometimes drops into the single digits, hovers around 23-28 occasionally reaching 30-38 for a few seconds.",
     "reports": [
+      {
+        "device": "iPhone 16 Pro",
+        "platform": "ios",
+        "osVersion": "26.5.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "poor",
+        "date": "2026-12-29",
+        "notes": "Frequent frame drops in game, cannot maintain solid 30fps. Sometimes drops into the single digits, hovers around 23-28 occasionally reaching 30-38 for a few seconds.",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.10",
+          "buildNumber": "12751",
+          "commitShort": "3f27e51c4"
+        }
+      },
       {
         "device": "iPhone 16 Pro",
         "platform": "ios",
@@ -115608,6 +115717,9 @@
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798525155174-1.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798525155174-2.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798525155174-3.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798397889266-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798397889266-2.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798397889266-3.jpg",
@@ -115619,9 +115731,9 @@
       "all": {
         "status": "ingame",
         "perf": "poor",
-        "notes": "Frequent frame drops and visual glitches.",
-        "updatedAt": "2026-12-27",
-        "reportCount": 2,
+        "notes": "Frequent frame drops in game, cannot maintain solid 30fps. Sometimes drops into the single digits, hovers around 23-28 occasionally reaching 30-38 for a few seconds.",
+        "updatedAt": "2026-12-29",
+        "reportCount": 3,
         "latestReport": {
           "device": "iPhone 16 Pro",
           "platform": "ios",
@@ -115630,14 +115742,14 @@
           "gpuBackend": "msl",
           "status": "ingame",
           "perf": "poor",
-          "date": "2026-12-27",
-          "notes": "Frequent frame drops and visual glitches.",
+          "date": "2026-12-29",
+          "notes": "Frequent frame drops in game, cannot maintain solid 30fps. Sometimes drops into the single digits, hovers around 23-28 occasionally reaching 30-38 for a few seconds.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.9",
-            "buildNumber": "12718",
-            "commitShort": "c746871b7"
+            "appVersion": "2.4.10",
+            "buildNumber": "12751",
+            "commitShort": "3f27e51c4"
           }
         },
         "bestReport": {
@@ -115648,14 +115760,14 @@
           "gpuBackend": "msl",
           "status": "ingame",
           "perf": "poor",
-          "date": "2026-12-27",
-          "notes": "Frequent frame drops and visual glitches.",
+          "date": "2026-12-29",
+          "notes": "Frequent frame drops in game, cannot maintain solid 30fps. Sometimes drops into the single digits, hovers around 23-28 occasionally reaching 30-38 for a few seconds.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.9",
-            "buildNumber": "12718",
-            "commitShort": "c746871b7"
+            "appVersion": "2.4.10",
+            "buildNumber": "12751",
+            "commitShort": "3f27e51c4"
           }
         },
         "device": "iPhone 16 Pro",
@@ -115664,9 +115776,9 @@
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.9",
-          "buildNumber": "12718",
-          "commitShort": "c746871b7"
+          "appVersion": "2.4.10",
+          "buildNumber": "12751",
+          "commitShort": "3f27e51c4"
         }
       }
     }

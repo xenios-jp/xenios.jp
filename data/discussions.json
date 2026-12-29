@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:28:39.707Z",
+  "generatedAt": "2026-12-29T06:22:56.042Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -1849,8 +1849,34 @@
       "titleId": "45410828",
       "issueNumber": 1014,
       "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1014",
-      "updatedAt": "2026-12-27",
+      "updatedAt": "2026-12-29",
       "entries": [
+        {
+          "id": "comment-8176547758",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/1014#issuecomment-8176547758",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-29",
+          "createdAtMs": 1798525163000,
+          "issueNumber": 1014,
+          "excerpt": "Frequent frame drops in game, cannot maintain solid 30fps. Sometimes drops into the single digits, hovers around 23-28 occasionally reaching 30-38 for a few seconds.",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798525155174-1.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798525155174-2.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798525155174-3.jpg"
+          ],
+          "meta": {
+            "status": "ingame",
+            "perf": "poor",
+            "device": "iPhone 16 Pro",
+            "platform": "iOS",
+            "osVersion": "iOS 26.5.2",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.10",
+            "buildNumber": "12751",
+            "commitShort": "`3f27e51c4`"
+          }
+        },
         {
           "id": "issue-1014",
           "type": "issue",
@@ -5320,6 +5346,36 @@
         }
       ]
     },
+    "58411228": {
+      "titleId": "58411228",
+      "issueNumber": 1023,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1023",
+      "updatedAt": "2026-12-29",
+      "entries": [
+        {
+          "id": "issue-1023",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/1023",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-29",
+          "createdAtMs": 1798510423000,
+          "issueNumber": 1023,
+          "excerpt": "Very good on a15 chip 60fps",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone 13 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "`c746871b7`"
+          }
+        }
+      ]
+    },
     "58411247": {
       "titleId": "58411247",
       "issueNumber": 885,
@@ -5534,6 +5590,60 @@
             "appVersion": "2.3.5",
             "buildNumber": "12326",
             "commitShort": "`0761cac73`"
+          }
+        }
+      ]
+    },
+    "454109F2": {
+      "titleId": "454109F2",
+      "issueNumber": 1024,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1024",
+      "updatedAt": "2026-12-29",
+      "entries": [
+        {
+          "id": "issue-1024",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/1024",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-29",
+          "createdAtMs": 1798517508000,
+          "issueNumber": 1024,
+          "excerpt": "Got pretty solid gameplay with 30-60 fps",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone 18 Pro",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.10",
+            "buildNumber": "12751",
+            "commitShort": "`3f27e51c4`"
+          }
+        },
+        {
+          "id": "issue-388",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/388",
+          "author": "xenios-jp",
+          "createdAt": "2026-04-04",
+          "createdAtMs": 1775272281000,
+          "issueNumber": 388,
+          "excerpt": "Screen goes black",
+          "images": [],
+          "meta": {
+            "status": "intro",
+            "perf": "poor",
+            "device": "iPad Air 11-inch (M3)",
+            "platform": "iOS",
+            "osVersion": "iOS 18.5",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "1.0.1",
+            "buildNumber": "9288",
+            "buildStage": "stable",
+            "commitShort": "`056d2f64d`"
           }
         }
       ]
@@ -23060,38 +23170,6 @@
           "images": [],
           "meta": {
             "status": "loads",
-            "perf": "poor",
-            "device": "iPad Air 11-inch (M3)",
-            "platform": "iOS",
-            "osVersion": "iOS 18.5",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "buildStage": "stable",
-            "commitShort": "`056d2f64d`"
-          }
-        }
-      ]
-    },
-    "454109F2": {
-      "titleId": "454109F2",
-      "issueNumber": 388,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/388",
-      "updatedAt": "2026-04-04",
-      "entries": [
-        {
-          "id": "issue-388",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/388",
-          "author": "xenios-jp",
-          "createdAt": "2026-04-04",
-          "createdAtMs": 1775272281000,
-          "issueNumber": 388,
-          "excerpt": "Screen goes black",
-          "images": [],
-          "meta": {
-            "status": "intro",
             "perf": "poor",
             "device": "iPad Air 11-inch (M3)",
             "platform": "iOS",

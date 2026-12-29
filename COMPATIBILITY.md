@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **511 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **512 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **360** · 🔵 In-Game: **55** · 🟡 Intro: **19** · 🟠 Loads: **35** · 🔴 Doesn't Boot: **42**
+> 🟢 Playable: **362** · 🔵 In-Game: **55** · 🟡 Intro: **18** · 🟠 Loads: **35** · 🔴 Doesn't Boot: **42**
 >
-> 📱 iOS: **480** · 🖥️ macOS: **93**
+> 📱 iOS: **481** · 🖥️ macOS: **93**
 
 ## Legend
 
@@ -196,10 +196,12 @@
 | 🟢 | Lollipop Chainsaw | `565707D0` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-03-03 |
 | 🟢 | Lost Odyssey | `4D5307FA` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | Unknown model | 2026-12-19 |
 | 🟢 | Madden NFL 10 | `454108C6` | 📱 iOS | Playable | 🚀 Great | Unknown model | 2026-12-22 |
+| 🟢 | Madden NFL 17 | `454109F2` | 📱 iOS | Playable | 🚀 Great | iPhone 18 Pro | 2026-12-29 |
 | 🟢 | Madden NFL Arcade | `584109ED` | 📱 iOS | Playable | 👌 OK | iPhone 17 Pro Max | 2026-07-18 |
 | 🟢 | Mafia 2 | `545407E6` | 📱 iOS | Playable | 🚀 Great | iPhone 14 | 2026-03-30 |
 | 🟢 | Majin and the Forsaken Kingdom | `4E4D0816` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-18 |
 | 🟢 | Marble Blast Ultra | `584107D7` | 📱 iOS | Playable | 👌 OK | iPhone 16 Pro Max | 2026-05-27 |
+| 🟢 | Mark of the Ninja | `58411228` | 📱 iOS | Playable | 🚀 Great | iPhone 13 Pro Max | 2026-12-29 |
 | 🟢 | Marvel Ultimate Alliance 2 | `4156082F` | 📱 iOS | Playable | 👌 OK | iPhone 13 Pro | 2026-03-09 |
 | 🟢 | Marvel Ultimate Alliance Gold Edition | `415607DA` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro | 2026-11-08 |
 | 🟢 | Max Payne 3 | `5454086B` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-20 |
@@ -410,7 +412,7 @@
 | 🔵 | LEGO Movie Videogame | `57520841` | 📱 iOS | In-Game | 👌 OK | iPhone 17 Pro | 2026-12-19 |
 | 🔵 | Madden NFL 11 | `454108FE` | 📱 iOS | In-Game | 👌 OK | iPhone 13 | 2026-12-07 |
 | 🔵 | Madden NFL 16 | `454109EB` | 🖥️ macOS | In-Game | 👌 OK | MacBook Neo | 2026-10-08 |
-| 🔵 | Mercenaries 2: World in Flames | `45410828` | 📱 iOS | In-Game | 🐢 Poor | iPhone 16 Pro | 2026-12-27 |
+| 🔵 | Mercenaries 2: World in Flames | `45410828` | 📱 iOS | In-Game | 🐢 Poor | iPhone 16 Pro | 2026-12-29 |
 | 🔵 | Middle Earth: Shadow of Mordor | `5752082C` | 📱 iOS | In-Game | 🐢 Poor | iPhone 17 Pro Max | 2026-06-12 |
 | 🔵 | MS.PAC-MAN | `58410837` | 📱 iOS | In-Game | 🚀 Great | iPhone 16 | 2026-07-15 |
 | 🔵 | NBA 2K11 | `5454087A` | 📱 iOS | In-Game | 👌 OK | iPhone 16e | 2026-03-10 |
@@ -443,7 +445,6 @@
 | 🟡 | DOOM 3 BFG Edition | `425307F1` | 📱 iOS | Intro | 🚀 Great | iPhone 16 Pro | 2026-03-03 |
 | 🟡 | Lego Batman 2: DC Super Heroes | `57520817` | 📱 iOS | Intro | 🐢 Poor | iPhone 13 | 2026-06-11 |
 | 🟡 | Lego Lord of the Rings | `5752081D` | 📱 iOS | Intro | 🐢 Poor | iPhone 16e | 2026-06-15 |
-| 🟡 | Madden NFL 17 | `454109F2` | 📱 iOS | Intro | 🐢 Poor | iPad Air 11-inch (M3) | 2026-04-04 |
 | 🟡 | Naruto Shippuden: UNS 3 Full Burst | `4E4D085C` | 📱 iOS | Intro | 🐢 Poor | iPhone 15 Pro Max | 2026-03-13 |
 | 🟡 | PopCap Collection | `504787D8` | 📱 iOS | Intro | 🚀 Great | iPhone 13 Pro | 2026-09-10 |
 | 🟡 | Silent Hill: HD Collection | `4B4E0845` | 📱 iOS | Intro | 🚀 Great | iPad Pro 11-inch (M5) | 2026-03-31 |
