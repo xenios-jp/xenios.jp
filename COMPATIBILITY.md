@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **514 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **515 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **366** · 🔵 In-Game: **54** · 🟡 Intro: **18** · 🟠 Loads: **36** · 🔴 Doesn't Boot: **40**
+> 🟢 Playable: **367** · 🔵 In-Game: **54** · 🟡 Intro: **18** · 🟠 Loads: **36** · 🔴 Doesn't Boot: **40**
 >
-> 📱 iOS: **483** · 🖥️ macOS: **93**
+> 📱 iOS: **484** · 🖥️ macOS: **93**
 
 ## Legend
 
@@ -184,6 +184,7 @@
 | 🟢 | Jet Set Radio XBLA | `58411247` | 📱 iOS | Playable | 🚀 Great | iPhone 13 | 2026-12-09 |
 | 🟢 | JoJo's Bizarre Adventure HD | `5841124E` | 📱 iOS | Playable | 🚀 Great | iPad (A16) | 2026-12-26 |
 | 🟢 | Just Cause 2 | `534307E7` | 📱 iOS | Playable | 🐢 Poor | iPhone 17 Pro | 2026-03-09 |
+| 🟢 | Kane & Lynch: Dead Men | `534307E0` | 📱 iOS | Playable | 👌 OK | iPad Pro 12.9-inch (5th generation) | 2026-12-30 |
 | 🟢 | Killer is Dead | `565707D6` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-18 |
 | 🟢 | Kung Fu Panda | `415607F2` | 📱 iOS | Playable | 👌 OK | iPhone 14 Pro Max | 2026-12-27 |
 | 🟢 | L.A. Noire | `5454086C` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-27 |
