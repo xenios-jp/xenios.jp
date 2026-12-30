@@ -22,6 +22,15 @@
       "category": "games",
       "versions": [
         {
+          "version": "2.4.12",
+          "buildVersion": "12763",
+          "date": "2026-12-30T14:10:52Z",
+          "localizedDescription": "### Speed\n\n- Ninja Gaiden II and some other games need less processor power.\n\n### Minecraft\n\n- The Performance patch now makes water, lighting, players and menus faster to draw. How much you gain depends on your version of the game.\n\n### Stability\n\n- When you play without JIT, some errors in a game no longer close the whole app. It stays open and shows what went wrong.\n\n### Known issues\n\n- Linked network folders may appear empty on some devices.",
+          "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.12-build-12763/xenios_ios_iphone_ipad.ipa",
+          "size": 54221174,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.4.11",
           "buildVersion": "12759",
           "date": "2026-12-29T16:25:38Z",
@@ -278,11 +287,11 @@
           "NSMotionUsageDescription": "Head tracking adjusts spatial audio to your head movement when using the PHASE audio backend with supported headphones."
         }
       },
-      "version": "2.4.11",
-      "versionDate": "2026-12-29T16:25:38Z",
-      "versionDescription": "### Speed\n\n- Grand Theft Auto V runs faster.\n\n### Saving\n\n- Fixed a rare case in which a new save could be lost or cut off.\n- Fixed rare cases in which a game could freeze or crash while it closed a save or an add-on.\n\n### Minecraft\n\n- Fixed crashes in older versions of the game when split screen players leave or join again.\n\n### Patches\n\n- A game's Patches tab shows one switch for each patch, and only the patches for your version of the game.\n\n### Known issues\n\n- Shaders are rebuilt once after this update, so the first start of each game may stutter briefly.\n- Linked network folders may appear empty on some devices.",
-      "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.11-build-12759/xenios_ios_iphone_ipad.ipa",
-      "size": 54201854
+      "version": "2.4.12",
+      "versionDate": "2026-12-30T14:10:52Z",
+      "versionDescription": "### Speed\n\n- Ninja Gaiden II and some other games need less processor power.\n\n### Minecraft\n\n- The Performance patch now makes water, lighting, players and menus faster to draw. How much you gain depends on your version of the game.\n\n### Stability\n\n- When you play without JIT, some errors in a game no longer close the whole app. It stays open and shows what went wrong.\n\n### Known issues\n\n- Linked network folders may appear empty on some devices.",
+      "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.12-build-12763/xenios_ios_iphone_ipad.ipa",
+      "size": 54221174
     }
   ],
   "news": []
