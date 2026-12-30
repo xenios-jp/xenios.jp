@@ -185023,17 +185023,35 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17 Pro Max",
+      "device": "iPhone 13 Pro Max",
       "platform": "ios",
-      "osVersion": "26.4.2",
+      "osVersion": "27.0.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-30",
     "issueNumber": 953,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/953",
-    "notes": "The game load perfect but the grafics looks like crashed.",
+    "notes": "So glitchy",
     "reports": [
+      {
+        "device": "iPhone 13 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.0.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "intro",
+        "perf": "poor",
+        "date": "2026-12-30",
+        "notes": "So glitchy",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.8",
+          "buildNumber": "12689",
+          "commitShort": "c2f705923"
+        }
+      },
       {
         "device": "iPhone 16e",
         "platform": "ios",
@@ -185094,54 +185112,54 @@
       "all": {
         "status": "intro",
         "perf": "poor",
-        "notes": "The game load perfect but the grafics looks like crashed.",
-        "updatedAt": "2026-12-19",
-        "reportCount": 3,
+        "notes": "So glitchy",
+        "updatedAt": "2026-12-30",
+        "reportCount": 4,
         "latestReport": {
-          "device": "iPhone 16e",
+          "device": "iPhone 13 Pro Max",
           "platform": "ios",
-          "osVersion": "27.0",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "loads",
-          "perf": "poor",
-          "date": "2026-12-19",
-          "notes": "the game loaded but there were glitches all over the screen when the the game started",
-          "screenshots": [],
-          "source": "app",
-          "build": {
-            "appVersion": "2.4.1",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
-          }
-        },
-        "bestReport": {
-          "device": "iPhone 17 Pro Max",
-          "platform": "ios",
-          "osVersion": "26.4.2",
+          "osVersion": "27.0.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "intro",
           "perf": "poor",
-          "date": "2026-05-09",
-          "notes": "The game load perfect but the grafics looks like crashed.",
+          "date": "2026-12-30",
+          "notes": "So glitchy",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.4.8",
+            "buildNumber": "12689",
+            "commitShort": "c2f705923"
           }
         },
-        "device": "iPhone 17 Pro Max",
+        "bestReport": {
+          "device": "iPhone 13 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.0.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "intro",
+          "perf": "poor",
+          "date": "2026-12-30",
+          "notes": "So glitchy",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.8",
+            "buildNumber": "12689",
+            "commitShort": "c2f705923"
+          }
+        },
+        "device": "iPhone 13 Pro Max",
         "platform": "ios",
-        "osVersion": "26.4.2",
+        "osVersion": "27.0.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
+          "appVersion": "2.4.8",
+          "buildNumber": "12689",
+          "commitShort": "c2f705923"
         }
       }
     }
