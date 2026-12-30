@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **513 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **514 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **365** · 🔵 In-Game: **54** · 🟡 Intro: **18** · 🟠 Loads: **35** · 🔴 Doesn't Boot: **41**
+> 🟢 Playable: **366** · 🔵 In-Game: **54** · 🟡 Intro: **18** · 🟠 Loads: **36** · 🔴 Doesn't Boot: **40**
 >
-> 📱 iOS: **482** · 🖥️ macOS: **93**
+> 📱 iOS: **483** · 🖥️ macOS: **93**
 
 ## Legend
 
@@ -48,6 +48,7 @@
 | 🟢 | Battlefield 4 | `454109BA` | 📱 iOS | Playable | 👌 OK | iPhone 15 Pro | 2026-12-24 |
 | 🟢 | Battlefield: Bad Company 2 | `454108A8` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-18 |
 | 🟢 | Bayonetta | `53450813` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-19 |
+| 🟢 | Ben 10 Omniverse 2 | `44500808` | 📱 iOS | Playable | 🚀 Great | iPhone 17 | 2026-12-30 |
 | 🟢 | Ben 10 Ultimate Alien Cosmic Destruction | `445007F7` | 📱 iOS | Playable | 🚀 Great | iPhone 17 | 2026-07-16 |
 | 🟢 | Ben 10: Vilgax Attacks | `445007F1` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Pro | 2026-12-07 |
 | 🟢 | BINARY DOMAIN | `5345085C` | 📱 iOS | Playable | 🚀 Great | iPhone Duo | 2026-12-16 |
@@ -263,7 +264,7 @@
 | 🟢 | Pro Evolution Soccer 2015 / PES 2015 | `4B4E085F` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-26 |
 | 🟢 | Pro Evolution Soccer 2016 / PES 2016 | `4B4E0861` | 📱 iOS | Playable | 🐢 Poor | iPhone 16e | 2026-04-25 |
 | 🟢 | Pro Evolution Soccer 2017 | `4A3007D1` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Plus | 2026-12-28 |
-| 🟢 | Pro Evolution Soccer 2018 | `4A3007D3` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro | 2026-12-28 |
+| 🟢 | Pro Evolution Soccer 2018 | `4A3007D3` | 📱 iOS | Playable | 👌 OK | iPhone 13 | 2026-12-30 |
 | 🟢 | Project Gotham Racing 4 | `4D5307F9` | 📱 iOS, 🖥️ macOS | Playable | 👌 OK | iPhone 17 Pro Max | 2026-11-12 |
 | 🟢 | PROTOTYPE | `4156084E` | 📱 iOS, 🖥️ macOS | Playable | 🐢 Poor | iPhone 17 Pro Max | 2026-12-27 |
 | 🟢 | PROTOTYPE 2 | `415608A7` | 📱 iOS | Playable | 👌 OK | iPhone 18 Pro Max | 2026-12-28 |
@@ -491,6 +492,7 @@
 | 🟠 | Transformers: Devastation | `41560923` | 📱 iOS | Loads | 🐢 Poor | iPhone 17 Pro Max | 2026-06-25 |
 | 🟠 | Tron: Evolution | `425607ED` | 📱 iOS | Loads | 👌 OK | iPhone 15 Pro Max | 2026-03-09 |
 | 🟠 | WWE 12 | `54510890` | 📱 iOS | Loads | 👌 OK | iPhone 15 Pro | 2026-03-11 |
+| 🟠 | WWE 2K15 | `545408B6` | 📱 iOS, 🖥️ macOS | Loads | 🚀 Great | iPhone 17 | 2026-12-30 |
 | 🟠 | WWE Smackdown vs. Raw 2011 | `5451085D` | 📱 iOS | Loads | 🐢 Poor | iPhone 17 | 2026-05-26 |
 | 🔴 | 2006 FIFA World Cup | `454107E6` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16 Pro | 2026-07-26 |
 | 🔴 | ACE COMBAT 6 Fires of Liberation | `4E4D07D1` | 📱 iOS | Doesn't Boot | ➖ N/A | iPad Pro 11-inch (5th generation) | 2026-05-20 |
@@ -529,7 +531,6 @@
 | 🔴 | The Wolf Among Us | `443607D5` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16 Pro | 2026-03-20 |
 | 🔴 | Title FFED2000 | `FFED2000` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 17 Pro | 2026-12-19 |
 | 🔴 | Voodoo Vince | `4D53005F` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16 Pro Max | 2026-11-20 |
-| 🔴 | WWE 2K15 | `545408B6` | 🖥️ macOS, 📱 iOS | Doesn't Boot | ➖ N/A | MacBook Neo | 2026-10-08 |
 | 🔴 | WWE 2K17 | `545408BA` | 🖥️ macOS | Doesn't Boot | ➖ N/A | MacBook Pro (M1) | 2026-05-31 |
 | 🔴 | XBLA Unplugged | `4D5387FC` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 17 Pro Max | 2026-08-09 |
 | 🔴 | お姉チャンバラZ ～カグラ～ | `445007F4` | 🖥️ macOS | Doesn't Boot | ➖ N/A | MacBook Pro (M1) | 2026-04-12 |

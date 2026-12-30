@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:35:50.338Z",
+  "generatedAt": "2026-12-30T19:42:39.444Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -1459,6 +1459,36 @@
             "appVersion": "2.3.3",
             "buildNumber": "11940",
             "commitShort": "`77cc1358b`"
+          }
+        }
+      ]
+    },
+    "44500808": {
+      "titleId": "44500808",
+      "issueNumber": 1032,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1032",
+      "updatedAt": "2026-12-30",
+      "entries": [
+        {
+          "id": "issue-1032",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/1032",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-30",
+          "createdAtMs": 1798640020000,
+          "issueNumber": 1032,
+          "excerpt": "In “the core of the problem” there is one section right before the running segment the textures didn’t load for like a second when about to go into the fight segment.Only happed once",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone 17",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.11",
+            "buildNumber": "12759",
+            "commitShort": "`3542f0304`"
           }
         }
       ]
@@ -5642,6 +5672,60 @@
         }
       ]
     },
+    "545408B6": {
+      "titleId": "545408B6",
+      "issueNumber": 1031,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1031",
+      "updatedAt": "2026-12-30",
+      "entries": [
+        {
+          "id": "issue-1031",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/1031",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-30",
+          "createdAtMs": 1798639220000,
+          "issueNumber": 1031,
+          "excerpt": "After defeating an opponent, the menu that should allow me to restart or exit doesn't appear, the characters and the referee just stand there, even though the match has ended.",
+          "images": [],
+          "meta": {
+            "status": "loads",
+            "perf": "great",
+            "device": "iPhone 17",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.11",
+            "buildNumber": "12759",
+            "commitShort": "`3542f0304`"
+          }
+        },
+        {
+          "id": "issue-189",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/189",
+          "author": "xenios-jp",
+          "createdAt": "2026-03-11",
+          "createdAtMs": 1773196816000,
+          "issueNumber": 189,
+          "excerpt": "Game won’t boot.",
+          "images": [],
+          "meta": {
+            "status": "nothing",
+            "perf": "n/a",
+            "device": "iPhone 16 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 26.2",
+            "gpuBackend": "MSL",
+            "buildChannel": "self-built",
+            "appVersion": "1.0.0",
+            "buildNumber": "9280",
+            "buildStage": "stable",
+            "commitShort": "`2633e8177`"
+          }
+        }
+      ]
+    },
     "545408B0": {
       "titleId": "545408B0",
       "issueNumber": 1030,
@@ -5997,8 +6081,32 @@
       "titleId": "4A3007D3",
       "issueNumber": 1022,
       "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1022",
-      "updatedAt": "2026-12-28",
+      "updatedAt": "2026-12-30",
       "entries": [
+        {
+          "id": "comment-8232484055",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/1022#issuecomment-8232484055",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-30",
+          "createdAtMs": 1798659612000,
+          "issueNumber": 1022,
+          "excerpt": "Ok",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4A3007D3/1798659605015-1.jpg"
+          ],
+          "meta": {
+            "status": "playable",
+            "perf": "ok",
+            "device": "iPhone 13",
+            "platform": "iOS",
+            "osVersion": "iOS 27.0",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.8",
+            "buildNumber": "12689",
+            "commitShort": "`c2f705923`"
+          }
+        },
         {
           "id": "issue-1022",
           "type": "issue",
@@ -26079,38 +26187,6 @@
             "device": "iPhone 16 Pro Max",
             "platform": "iOS",
             "osVersion": "iOS 18.6",
-            "gpuBackend": "MSL",
-            "buildChannel": "self-built",
-            "appVersion": "1.0.0",
-            "buildNumber": "9280",
-            "buildStage": "stable",
-            "commitShort": "`2633e8177`"
-          }
-        }
-      ]
-    },
-    "545408B6": {
-      "titleId": "545408B6",
-      "issueNumber": 189,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/189",
-      "updatedAt": "2026-10-08",
-      "entries": [
-        {
-          "id": "issue-189",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/189",
-          "author": "xenios-jp",
-          "createdAt": "2026-03-11",
-          "createdAtMs": 1773196816000,
-          "issueNumber": 189,
-          "excerpt": "Game won’t boot.",
-          "images": [],
-          "meta": {
-            "status": "nothing",
-            "perf": "n/a",
-            "device": "iPhone 16 Pro Max",
-            "platform": "iOS",
-            "osVersion": "iOS 26.2",
             "gpuBackend": "MSL",
             "buildChannel": "self-built",
             "appVersion": "1.0.0",

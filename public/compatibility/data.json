@@ -25112,24 +25112,97 @@
     "titleIds": [
       "44500808"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
-    "platforms": [],
-    "lastReport": null,
-    "updatedAt": "",
-    "notes": "",
-    "reports": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 17",
+      "platform": "ios",
+      "osVersion": "27.2.1",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-30",
+    "issueNumber": 1032,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1032",
+    "notes": "In “the core of the problem” there is one section right before the running segment the textures didn’t load for like a second when about to go into the fight segment.Only happed once",
+    "reports": [
+      {
+        "device": "iPhone 17",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-30",
+        "notes": "In “the core of the problem” there is one section right before the running segment the textures didn’t load for like a second when about to go into the fight segment.Only happed once",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.11",
+          "buildNumber": "12759",
+          "commitShort": "3542f0304"
+        }
+      }
+    ],
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
+        "status": "playable",
+        "perf": "great",
+        "notes": "In “the core of the problem” there is one section right before the running segment the textures didn’t load for like a second when about to go into the fight segment.Only happed once",
+        "updatedAt": "2026-12-30",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 17",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-30",
+          "notes": "In “the core of the problem” there is one section right before the running segment the textures didn’t load for like a second when about to go into the fight segment.Only happed once",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.11",
+            "buildNumber": "12759",
+            "commitShort": "3542f0304"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 17",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-30",
+          "notes": "In “the core of the problem” there is one section right before the running segment the textures didn’t load for like a second when about to go into the fight segment.Only happed once",
+          "screenshots": [],
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.11",
+            "buildNumber": "12759",
+            "commitShort": "3542f0304"
+          }
+        },
+        "device": "iPhone 17",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.11",
+          "buildNumber": "12759",
+          "commitShort": "3542f0304"
+        }
       }
     }
   },
@@ -144458,23 +144531,41 @@
       "4A3087D4"
     ],
     "status": "playable",
-    "perf": "great",
+    "perf": "ok",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16 Pro",
+      "device": "iPhone 13",
       "platform": "ios",
-      "osVersion": "27.3.1",
+      "osVersion": "27.0",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-30",
     "issueNumber": 1022,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1022",
-    "notes": "Played smooth and stable 60fps\nXeniOS with LocalDevVPN Built-in JIT",
+    "notes": "Ok",
     "reports": [
+      {
+        "device": "iPhone 13",
+        "platform": "ios",
+        "osVersion": "27.0",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-30",
+        "notes": "Ok",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.8",
+          "buildNumber": "12689",
+          "commitShort": "c2f705923"
+        }
+      },
       {
         "device": "iPhone 16 Pro",
         "platform": "ios",
@@ -144512,59 +144603,61 @@
         }
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4A3007D3/1798659605015-1.jpg"
+    ],
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "great",
-        "notes": "Played smooth and stable 60fps\nXeniOS with LocalDevVPN Built-in JIT",
-        "updatedAt": "2026-12-28",
-        "reportCount": 2,
+        "perf": "ok",
+        "notes": "Ok",
+        "updatedAt": "2026-12-30",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPhone 16 Pro",
+          "device": "iPhone 13",
           "platform": "ios",
-          "osVersion": "27.3.1",
+          "osVersion": "27.0",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-12-28",
-          "notes": "Played smooth and stable 60fps\nXeniOS with LocalDevVPN Built-in JIT",
+          "perf": "ok",
+          "date": "2026-12-30",
+          "notes": "Ok",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.9",
-            "buildNumber": "12718",
-            "commitShort": "c746871b7"
+            "appVersion": "2.4.8",
+            "buildNumber": "12689",
+            "commitShort": "c2f705923"
           }
         },
         "bestReport": {
-          "device": "iPhone 16 Pro",
+          "device": "iPhone 13",
           "platform": "ios",
-          "osVersion": "27.3.1",
+          "osVersion": "27.0",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-12-28",
-          "notes": "Played smooth and stable 60fps\nXeniOS with LocalDevVPN Built-in JIT",
+          "perf": "ok",
+          "date": "2026-12-30",
+          "notes": "Ok",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.9",
-            "buildNumber": "12718",
-            "commitShort": "c746871b7"
+            "appVersion": "2.4.8",
+            "buildNumber": "12689",
+            "commitShort": "c2f705923"
           }
         },
-        "device": "iPhone 16 Pro",
+        "device": "iPhone 13",
         "platform": "ios",
-        "osVersion": "27.3.1",
+        "osVersion": "27.0",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.9",
-          "buildNumber": "12718",
-          "commitShort": "c746871b7"
+          "appVersion": "2.4.8",
+          "buildNumber": "12689",
+          "commitShort": "c2f705923"
         }
       }
     }
@@ -207229,25 +207322,43 @@
     "titleIds": [
       "545408B6"
     ],
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "loads",
+    "perf": "great",
     "tags": [],
     "platforms": [
-      "macos",
-      "ios"
+      "ios",
+      "macos"
     ],
     "lastReport": {
-      "device": "MacBook Neo",
-      "platform": "macos",
-      "osVersion": "27.1",
+      "device": "iPhone 17",
+      "platform": "ios",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-10-08",
-    "issueNumber": 189,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/189",
-    "notes": "Game shows black screen, and faint WWE logo on the bottom right.\n\nDoesn't load into any menus, nor have any visual/audio inputs.",
+    "updatedAt": "2026-12-30",
+    "issueNumber": 1031,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1031",
+    "notes": "After defeating an opponent, the menu that should allow me to restart or exit doesn't appear, the characters and the referee just stand there, even though the match has ended.",
     "reports": [
+      {
+        "device": "iPhone 17",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "loads",
+        "perf": "great",
+        "date": "2026-12-30",
+        "notes": "After defeating an opponent, the menu that should allow me to restart or exit doesn't appear, the characters and the referee just stand there, even though the match has ended.",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.11",
+          "buildNumber": "12759",
+          "commitShort": "3542f0304"
+        }
+      },
       {
         "device": "MacBook Neo",
         "platform": "macos",
@@ -207287,53 +207398,56 @@
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "nothing",
-        "perf": "n/a",
-        "notes": "Game shows black screen, and faint WWE logo on the bottom right.\n\nDoesn't load into any menus, nor have any visual/audio inputs.",
-        "updatedAt": "2026-10-08",
-        "reportCount": 2,
+        "status": "loads",
+        "perf": "great",
+        "notes": "After defeating an opponent, the menu that should allow me to restart or exit doesn't appear, the characters and the referee just stand there, even though the match has ended.",
+        "updatedAt": "2026-12-30",
+        "reportCount": 3,
         "latestReport": {
-          "device": "MacBook Neo",
-          "platform": "macos",
-          "osVersion": "27.1",
+          "device": "iPhone 17",
+          "platform": "ios",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-10-08",
-          "notes": "Game shows black screen, and faint WWE logo on the bottom right.\n\nDoesn't load into any menus, nor have any visual/audio inputs.",
+          "status": "loads",
+          "perf": "great",
+          "date": "2026-12-30",
+          "notes": "After defeating an opponent, the menu that should allow me to restart or exit doesn't appear, the characters and the referee just stand there, even though the match has ended.",
           "screenshots": [],
-          "source": "github",
+          "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730"
+            "appVersion": "2.4.11",
+            "buildNumber": "12759",
+            "commitShort": "3542f0304"
           }
         },
         "bestReport": {
-          "device": "MacBook Neo",
-          "platform": "macos",
-          "osVersion": "27.1",
+          "device": "iPhone 17",
+          "platform": "ios",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-10-08",
-          "notes": "Game shows black screen, and faint WWE logo on the bottom right.\n\nDoesn't load into any menus, nor have any visual/audio inputs.",
+          "status": "loads",
+          "perf": "great",
+          "date": "2026-12-30",
+          "notes": "After defeating an opponent, the menu that should allow me to restart or exit doesn't appear, the characters and the referee just stand there, even though the match has ended.",
           "screenshots": [],
-          "source": "github",
+          "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730"
+            "appVersion": "2.4.11",
+            "buildNumber": "12759",
+            "commitShort": "3542f0304"
           }
         },
-        "device": "MacBook Neo",
-        "platform": "macos",
-        "osVersion": "27.1",
+        "device": "iPhone 17",
+        "platform": "ios",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730"
+          "appVersion": "2.4.11",
+          "buildNumber": "12759",
+          "commitShort": "3542f0304"
         }
       }
     }
