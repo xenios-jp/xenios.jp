@@ -75085,7 +75085,7 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone19,2",
+      "device": "iPhone 18 Pro",
       "platform": "ios",
       "osVersion": "27.4",
       "arch": "arm64",
@@ -75097,7 +75097,7 @@
     "notes": "Light enjoy / fun and easy",
     "reports": [
       {
-        "device": "iPhone19,2",
+        "device": "iPhone 18 Pro",
         "platform": "ios",
         "osVersion": "27.4",
         "arch": "arm64",
@@ -75162,7 +75162,7 @@
         "updatedAt": "2026-12-30",
         "reportCount": 3,
         "latestReport": {
-          "device": "iPhone19,2",
+          "device": "iPhone 18 Pro",
           "platform": "ios",
           "osVersion": "27.4",
           "arch": "arm64",
@@ -75180,7 +75180,7 @@
           }
         },
         "bestReport": {
-          "device": "iPhone19,2",
+          "device": "iPhone 18 Pro",
           "platform": "ios",
           "osVersion": "27.4",
           "arch": "arm64",
@@ -75197,7 +75197,7 @@
             "commitShort": "c2f705923"
           }
         },
-        "device": "iPhone19,2",
+        "device": "iPhone 18 Pro",
         "platform": "ios",
         "osVersion": "27.4",
         "arch": "arm64",
@@ -118356,23 +118356,41 @@
       "58411437"
     ],
     "status": "playable",
-    "perf": "great",
+    "perf": "ok",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPad (A16)",
+      "device": "iPhone 18 Pro",
       "platform": "ios",
-      "osVersion": "27.4",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-30",
     "issueNumber": 49,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/49",
-    "notes": "With no jit fps runs around 60 on the spawn but when go to the castle it drops to 25 with fill and original res\n\nWith jit it runs 60 fps with some minor lag spikes that I can notice but only last for a second.\n\nI only used jit with no memory extender thing.  (With no title update)",
+    "notes": "I tried to load anything that wasn’t TU0 and it just loads indefinitely or only lets me play tutorial world.",
     "reports": [
+      {
+        "device": "iPhone 18 Pro",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-30",
+        "notes": "I tried to load anything that wasn’t TU0 and it just loads indefinitely or only lets me play tutorial world.",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.10",
+          "buildNumber": "12751",
+          "commitShort": "3f27e51c4"
+        }
+      },
       {
         "device": "iPad (A16)",
         "platform": "ios",
@@ -118734,6 +118752,10 @@
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/584111F7/1798637581965-1.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/584111F7/1798637581965-2.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/584111F7/1798637581965-3.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/584111F7/1798637581965-4.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/584111F7/1795512316090-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/584111F7/1774368552785-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/584111F7/1773166296409-1.jpg",
@@ -118744,55 +118766,55 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "great",
-        "notes": "With no jit fps runs around 60 on the spawn but when go to the castle it drops to 25 with fill and original res\n\nWith jit it runs 60 fps with some minor lag spikes that I can notice but only last for a second.\n\nI only used jit with no memory extender thing.  (With no title update)",
-        "updatedAt": "2026-12-23",
-        "reportCount": 20,
+        "perf": "ok",
+        "notes": "I tried to load anything that wasn’t TU0 and it just loads indefinitely or only lets me play tutorial world.",
+        "updatedAt": "2026-12-30",
+        "reportCount": 21,
         "latestReport": {
-          "device": "iPad (A16)",
+          "device": "iPhone 18 Pro",
           "platform": "ios",
-          "osVersion": "27.4",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-12-23",
-          "notes": "With no jit fps runs around 60 on the spawn but when go to the castle it drops to 25 with fill and original res\n\nWith jit it runs 60 fps with some minor lag spikes that I can notice but only last for a second.\n\nI only used jit with no memory extender thing.  (With no title update)",
+          "perf": "ok",
+          "date": "2026-12-30",
+          "notes": "I tried to load anything that wasn’t TU0 and it just loads indefinitely or only lets me play tutorial world.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.7",
-            "buildNumber": "12582",
-            "commitShort": "a743863e5"
+            "appVersion": "2.4.10",
+            "buildNumber": "12751",
+            "commitShort": "3f27e51c4"
           }
         },
         "bestReport": {
-          "device": "iPad (A16)",
+          "device": "iPhone 18 Pro",
           "platform": "ios",
-          "osVersion": "27.4",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-12-23",
-          "notes": "With no jit fps runs around 60 on the spawn but when go to the castle it drops to 25 with fill and original res\n\nWith jit it runs 60 fps with some minor lag spikes that I can notice but only last for a second.\n\nI only used jit with no memory extender thing.  (With no title update)",
+          "perf": "ok",
+          "date": "2026-12-30",
+          "notes": "I tried to load anything that wasn’t TU0 and it just loads indefinitely or only lets me play tutorial world.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.7",
-            "buildNumber": "12582",
-            "commitShort": "a743863e5"
+            "appVersion": "2.4.10",
+            "buildNumber": "12751",
+            "commitShort": "3f27e51c4"
           }
         },
-        "device": "iPad (A16)",
+        "device": "iPhone 18 Pro",
         "platform": "ios",
-        "osVersion": "27.4",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.7",
-          "buildNumber": "12582",
-          "commitShort": "a743863e5"
+          "appVersion": "2.4.10",
+          "buildNumber": "12751",
+          "commitShort": "3f27e51c4"
         }
       }
     }
@@ -126055,17 +126077,19 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone19,7",
+      "device": "iPhone 18 Pro Max",
       "platform": "ios",
       "osVersion": "27.2",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-30",
+    "issueNumber": 1030,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1030",
     "notes": "Goods on ip 18 pro max",
     "reports": [
       {
-        "device": "iPhone19,7",
+        "device": "iPhone 18 Pro Max",
         "platform": "ios",
         "osVersion": "27.2",
         "arch": "arm64",
@@ -126094,7 +126118,7 @@
         "updatedAt": "2026-12-30",
         "reportCount": 1,
         "latestReport": {
-          "device": "iPhone19,7",
+          "device": "iPhone 18 Pro Max",
           "platform": "ios",
           "osVersion": "27.2",
           "arch": "arm64",
@@ -126112,7 +126136,7 @@
           }
         },
         "bestReport": {
-          "device": "iPhone19,7",
+          "device": "iPhone 18 Pro Max",
           "platform": "ios",
           "osVersion": "27.2",
           "arch": "arm64",
@@ -126129,7 +126153,7 @@
             "commitShort": "c746871b7"
           }
         },
-        "device": "iPhone19,7",
+        "device": "iPhone 18 Pro Max",
         "platform": "ios",
         "osVersion": "27.2",
         "arch": "arm64",
