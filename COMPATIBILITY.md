@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **512 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **513 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **363** · 🔵 In-Game: **54** · 🟡 Intro: **18** · 🟠 Loads: **35** · 🔴 Doesn't Boot: **42**
+> 🟢 Playable: **365** · 🔵 In-Game: **54** · 🟡 Intro: **18** · 🟠 Loads: **35** · 🔴 Doesn't Boot: **41**
 >
-> 📱 iOS: **481** · 🖥️ macOS: **93**
+> 📱 iOS: **482** · 🖥️ macOS: **93**
 
 ## Legend
 
@@ -147,6 +147,7 @@
 | 🟢 | FlatOut: Ultimate Carnage | `454D07D2` | 🖥️ macOS | Playable | 🚀 Great | Mac mini (M4) | 2026-05-29 |
 | 🟢 | Forza Horizon | `4D5309C9` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPad (A16) | 2026-11-13 |
 | 🟢 | Forza Horizon 2 | `4D530AA4` | 📱 iOS | Playable | 🚀 Great | iPhone 18 Pro Max | 2026-12-20 |
+| 🟢 | Forza Horizon 2 Presents Fast & Furious | `4D530AB5` | 📱 iOS | Playable | 🚀 Great | iPhone 18 Pro | 2026-12-30 |
 | 🟢 | Forza Motorsport 2 | `4D5307EA` | 📱 iOS | Playable | 🚀 Great | iPad Air 11-inch (M3) | 2026-03-20 |
 | 🟢 | Forza Motorsport 4 | `4D530910` | 📱 iOS | Playable | 👌 OK | iPad (A16) | 2026-12-19 |
 | 🟢 | Fruit Ninja Kinect | `58410B79` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-06-07 |
@@ -228,6 +229,7 @@
 | 🟢 | Naruto: The Broken Bond | `55530825` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPhone 16 | 2026-07-09 |
 | 🟢 | NBA 2K10 | `54540852` | 📱 iOS, 🖥️ macOS | Playable | 🐢 Poor | iPhone 16e | 2026-07-20 |
 | 🟢 | NBA 2K10 Draft Combine | `584109D8` | 📱 iOS | Playable | 🐢 Poor | iPhone 16e | 2026-06-07 |
+| 🟢 | NBA 2K14 | `545408B0` | 📱 iOS | Playable | 🚀 Great | iPhone 18 Pro Max | 2026-12-30 |
 | 🟢 | NBA JAM | `4541094C` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-07-18 |
 | 🟢 | NBA Live 06 | `454107D8` | 📱 iOS | Playable | 👌 OK | iPhone 16e | 2026-03-10 |
 | 🟢 | NBA Street Homecourt | `454107F7` | 📱 iOS | Playable | 🚀 Great | iPhone 16e | 2026-06-07 |
@@ -498,7 +500,6 @@
 | 🔴 | Far Cry: Instincts Predator | `555307DC` | 🖥️ macOS | Doesn't Boot | ➖ N/A | Mac mini (M1) | 2026-03-16 |
 | 🔴 | FIFA 13 | `45410998` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 17 Pro | 2026-06-17 |
 | 🔴 | Final Exam | `584113F3` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16 | 2026-07-15 |
-| 🔴 | Forza Horizon 2 Presents Fast & Furious | `4D530AB5` | 📱 iOS | Doesn't Boot | ➖ N/A | iPad 10 | 2026-03-08 |
 | 🔴 | GRID 2 | `434D0844` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16e | 2026-06-09 |
 | 🔴 | Harry Potter and the Deathly Hallows: Part 1 | `454108F9` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16 | 2026-04-16 |
 | 🔴 | Harry Potter and the Half-Blood Prince | `454107FA` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16 | 2026-04-16 |
