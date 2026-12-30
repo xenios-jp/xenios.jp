@@ -2,7 +2,7 @@
 
 > **512 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **362** · 🔵 In-Game: **55** · 🟡 Intro: **18** · 🟠 Loads: **35** · 🔴 Doesn't Boot: **42**
+> 🟢 Playable: **363** · 🔵 In-Game: **54** · 🟡 Intro: **18** · 🟠 Loads: **35** · 🔴 Doesn't Boot: **42**
 >
 > 📱 iOS: **481** · 🖥️ macOS: **93**
 
@@ -276,6 +276,7 @@
 | 🟢 | Remember Me | `4343082F` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPhone Duo | 2026-12-19 |
 | 🟢 | Resident Evil 4 | `4343081C` | 📱 iOS | Playable | 🚀 Great | iPad Pro 11-inch (M2) | 2026-11-15 |
 | 🟢 | Resident Evil 5 | `434307D4` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-12-07 |
+| 🟢 | Resident Evil 6 | `43430819` | 📱 iOS | Playable | 🚀 Great | iPhone 13 Pro Max | 2026-12-30 |
 | 🟢 | Resident Evil HD Remastered | `43430841` | 📱 iOS | Playable | 🚀 Great | iPhone 15 | 2026-11-21 |
 | 🟢 | Resident Evil Revelations | `43430833` | 📱 iOS | Playable | 👌 OK | iPhone 16 | 2026-06-15 |
 | 🟢 | Resident Evil: Operation Raccoon City | `4343081D` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-14 |
@@ -412,7 +413,7 @@
 | 🔵 | LEGO Movie Videogame | `57520841` | 📱 iOS | In-Game | 👌 OK | iPhone 17 Pro | 2026-12-19 |
 | 🔵 | Madden NFL 11 | `454108FE` | 📱 iOS | In-Game | 👌 OK | iPhone 13 | 2026-12-07 |
 | 🔵 | Madden NFL 16 | `454109EB` | 🖥️ macOS | In-Game | 👌 OK | MacBook Neo | 2026-10-08 |
-| 🔵 | Mercenaries 2: World in Flames | `45410828` | 📱 iOS | In-Game | 🐢 Poor | iPhone 16 Pro | 2026-12-29 |
+| 🔵 | Mercenaries 2: World in Flames | `45410828` | 📱 iOS | In-Game | 🐢 Poor | iPhone 16 Pro | 2026-12-30 |
 | 🔵 | Middle Earth: Shadow of Mordor | `5752082C` | 📱 iOS | In-Game | 🐢 Poor | iPhone 17 Pro Max | 2026-06-12 |
 | 🔵 | MS.PAC-MAN | `58410837` | 📱 iOS | In-Game | 🚀 Great | iPhone 16 | 2026-07-15 |
 | 🔵 | NBA 2K11 | `5454087A` | 📱 iOS | In-Game | 👌 OK | iPhone 16e | 2026-03-10 |
@@ -422,7 +423,6 @@
 | 🔵 | Persona 4 Arena | `453907D2` | 📱 iOS | In-Game | 🚀 Great | iPhone 17 Pro Max | 2026-06-18 |
 | 🔵 | Pinball Arcade | `5841121D` | 📱 iOS | In-Game | 🐢 Poor | iPhone 13 | 2026-03-10 |
 | 🔵 | Pro Evolution Soccer 2010 / PES 2010 | `4B4E0801` | 📱 iOS | In-Game | 👌 OK | iPhone 17 Pro Max | 2026-06-20 |
-| 🔵 | Resident Evil 6 | `43430819` | 📱 iOS | In-Game | 👌 OK | iPhone 15 | 2026-11-21 |
 | 🔵 | Resident Evil Code: Veronica X | `43430822` | 📱 iOS | In-Game | 🐢 Poor | iPad (A16) | 2026-04-05 |
 | 🔵 | Rockstar Games Presents Table Tennis | `545407DF` | 🖥️ macOS | In-Game | 🐢 Poor | MacBook Pro (M1) | 2026-04-18 |
 | 🔵 | Shift 2 Unleashed | `45410934` | 📱 iOS | In-Game | 🐢 Poor | iPad (A16) | 2026-12-18 |

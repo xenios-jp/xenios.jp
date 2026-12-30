@@ -115713,11 +115713,29 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-29",
+    "updatedAt": "2026-12-30",
     "issueNumber": 116,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/116",
-    "notes": "Frequent frame drops in game, cannot maintain solid 30fps. Sometimes drops into the single digits, hovers around 23-28 occasionally reaching 30-38 for a few seconds.",
+    "notes": "Safe house had better performance in recent update 2.4.11, Still has inconsistent frames ranging from 20-30 sometimes reach 40 depending if device is running hot.",
     "reports": [
+      {
+        "device": "iPhone 16 Pro",
+        "platform": "ios",
+        "osVersion": "26.5.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "poor",
+        "date": "2026-12-30",
+        "notes": "Safe house had better performance in recent update 2.4.11, Still has inconsistent frames ranging from 20-30 sometimes reach 40 depending if device is running hot.",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.11",
+          "buildNumber": "12759",
+          "commitShort": "3542f0304"
+        }
+      },
       {
         "device": "iPhone 16 Pro",
         "platform": "ios",
@@ -115776,6 +115794,9 @@
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798613744037-1.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798613744037-2.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798613744037-3.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798525155174-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798525155174-2.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798525155174-3.jpg",
@@ -115790,9 +115811,9 @@
       "all": {
         "status": "ingame",
         "perf": "poor",
-        "notes": "Frequent frame drops in game, cannot maintain solid 30fps. Sometimes drops into the single digits, hovers around 23-28 occasionally reaching 30-38 for a few seconds.",
-        "updatedAt": "2026-12-29",
-        "reportCount": 3,
+        "notes": "Safe house had better performance in recent update 2.4.11, Still has inconsistent frames ranging from 20-30 sometimes reach 40 depending if device is running hot.",
+        "updatedAt": "2026-12-30",
+        "reportCount": 4,
         "latestReport": {
           "device": "iPhone 16 Pro",
           "platform": "ios",
@@ -115801,14 +115822,14 @@
           "gpuBackend": "msl",
           "status": "ingame",
           "perf": "poor",
-          "date": "2026-12-29",
-          "notes": "Frequent frame drops in game, cannot maintain solid 30fps. Sometimes drops into the single digits, hovers around 23-28 occasionally reaching 30-38 for a few seconds.",
+          "date": "2026-12-30",
+          "notes": "Safe house had better performance in recent update 2.4.11, Still has inconsistent frames ranging from 20-30 sometimes reach 40 depending if device is running hot.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.10",
-            "buildNumber": "12751",
-            "commitShort": "3f27e51c4"
+            "appVersion": "2.4.11",
+            "buildNumber": "12759",
+            "commitShort": "3542f0304"
           }
         },
         "bestReport": {
@@ -115819,14 +115840,14 @@
           "gpuBackend": "msl",
           "status": "ingame",
           "perf": "poor",
-          "date": "2026-12-29",
-          "notes": "Frequent frame drops in game, cannot maintain solid 30fps. Sometimes drops into the single digits, hovers around 23-28 occasionally reaching 30-38 for a few seconds.",
+          "date": "2026-12-30",
+          "notes": "Safe house had better performance in recent update 2.4.11, Still has inconsistent frames ranging from 20-30 sometimes reach 40 depending if device is running hot.",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.4.10",
-            "buildNumber": "12751",
-            "commitShort": "3f27e51c4"
+            "appVersion": "2.4.11",
+            "buildNumber": "12759",
+            "commitShort": "3542f0304"
           }
         },
         "device": "iPhone 16 Pro",
@@ -115835,9 +115856,9 @@
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.10",
-          "buildNumber": "12751",
-          "commitShort": "3f27e51c4"
+          "appVersion": "2.4.11",
+          "buildNumber": "12759",
+          "commitShort": "3542f0304"
         }
       }
     }
@@ -152230,24 +152251,42 @@
       "43438836",
       "4343882D"
     ],
-    "status": "ingame",
-    "perf": "ok",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 15",
+      "device": "iPhone 13 Pro Max",
       "platform": "ios",
-      "osVersion": "27.2.1",
+      "osVersion": "27.0.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-21",
-    "issueNumber": 829,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/829",
-    "notes": "Muito carregamento de sha …",
+    "updatedAt": "2026-12-30",
+    "issueNumber": 1028,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1028",
+    "notes": "Perfect",
     "reports": [
+      {
+        "device": "iPhone 13 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.0.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-30",
+        "notes": "Perfect",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.10",
+          "buildNumber": "12751",
+          "commitShort": "3f27e51c4"
+        }
+      },
       {
         "device": "iPhone 15",
         "platform": "ios",
@@ -152308,56 +152347,56 @@
     ],
     "summaries": {
       "all": {
-        "status": "ingame",
-        "perf": "ok",
-        "notes": "Muito carregamento de sha …",
-        "updatedAt": "2026-11-21",
-        "reportCount": 3,
+        "status": "playable",
+        "perf": "great",
+        "notes": "Perfect",
+        "updatedAt": "2026-12-30",
+        "reportCount": 4,
         "latestReport": {
-          "device": "iPhone 15",
+          "device": "iPhone 13 Pro Max",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.0.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "ok",
-          "date": "2026-11-21",
-          "notes": "Muito carregamento de sha …",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-30",
+          "notes": "Perfect",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.4.10",
+            "buildNumber": "12751",
+            "commitShort": "3f27e51c4"
           }
         },
         "bestReport": {
-          "device": "iPhone 15",
+          "device": "iPhone 13 Pro Max",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.0.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "ok",
-          "date": "2026-11-21",
-          "notes": "Muito carregamento de sha …",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-30",
+          "notes": "Perfect",
           "screenshots": [],
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.4.10",
+            "buildNumber": "12751",
+            "commitShort": "3f27e51c4"
           }
         },
-        "device": "iPhone 15",
+        "device": "iPhone 13 Pro Max",
         "platform": "ios",
-        "osVersion": "27.2.1",
+        "osVersion": "27.0.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.3",
-          "buildNumber": "11940",
-          "commitShort": "77cc1358b"
+          "appVersion": "2.4.10",
+          "buildNumber": "12751",
+          "commitShort": "3f27e51c4"
         }
       }
     }

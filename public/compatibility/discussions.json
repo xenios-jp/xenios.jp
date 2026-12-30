@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T02:05:57.851Z",
+  "generatedAt": "2026-12-30T06:58:23.569Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -1156,10 +1156,32 @@
     },
     "43430819": {
       "titleId": "43430819",
-      "issueNumber": 829,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/829",
-      "updatedAt": "2026-11-21",
+      "issueNumber": 1028,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1028",
+      "updatedAt": "2026-12-30",
       "entries": [
+        {
+          "id": "issue-1028",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/1028",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-30",
+          "createdAtMs": 1798596851000,
+          "issueNumber": 1028,
+          "excerpt": "Perfect",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "iPhone 13 Pro Max",
+            "platform": "iOS",
+            "osVersion": "iOS 27.0.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.10",
+            "buildNumber": "12751",
+            "commitShort": "`3f27e51c4`"
+          }
+        },
         {
           "id": "issue-829",
           "type": "issue",
@@ -1849,8 +1871,34 @@
       "titleId": "45410828",
       "issueNumber": 1014,
       "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1014",
-      "updatedAt": "2026-12-29",
+      "updatedAt": "2026-12-30",
       "entries": [
+        {
+          "id": "comment-8212900385",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/1014#issuecomment-8212900385",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-30",
+          "createdAtMs": 1798613752000,
+          "issueNumber": 1014,
+          "excerpt": "Safe house had better performance in recent update 2.4.11, Still has inconsistent frames ranging from 20-30 sometimes reach 40 depending if device is running hot.",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798613744037-1.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798613744037-2.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798613744037-3.jpg"
+          ],
+          "meta": {
+            "status": "ingame",
+            "perf": "poor",
+            "device": "iPhone 16 Pro",
+            "platform": "iOS",
+            "osVersion": "iOS 26.5.2",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.11",
+            "buildNumber": "12759",
+            "commitShort": "`3542f0304`"
+          }
+        },
         {
           "id": "comment-8176547758",
           "type": "comment",
