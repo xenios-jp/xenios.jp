@@ -2,9 +2,9 @@
 
 > **515 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **367** · 🔵 In-Game: **54** · 🟡 Intro: **18** · 🟠 Loads: **36** · 🔴 Doesn't Boot: **40**
+> 🟢 Playable: **368** · 🔵 In-Game: **54** · 🟡 Intro: **18** · 🟠 Loads: **36** · 🔴 Doesn't Boot: **39**
 >
-> 📱 iOS: **485** · 🖥️ macOS: **93**
+> 📱 iOS: **486** · 🖥️ macOS: **93**
 
 ## Legend
 
@@ -319,6 +319,7 @@
 | 🟢 | Spider Man: Edge Of Time | `415608B2` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-12-23 |
 | 🟢 | Spider-Man: Shattered Dimensions | `41560881` | 📱 iOS | Playable | 🚀 Great | iPhone 16 Pro | 2026-12-13 |
 | 🟢 | Spider-Man: Web of Shadows | `41560815` | 🖥️ macOS, 📱 iOS | Playable | 🚀 Great | MacBook Air (M2) | 2026-11-30 |
+| 🟢 | Split/Second | `425607E7` | 📱 iOS, 🖥️ macOS | Playable | 👌 OK | iPhone 18 Pro Max | 2026-12-31 |
 | 🟢 | SpongeBob HeroPants | `41560919` | 📱 iOS | Playable | 👌 OK | iPad Mini (A17 Pro) | 2026-03-08 |
 | 🟢 | SpongeBob SquarePants: Robotic Revenge | `41560900` | 📱 iOS | Playable | 🚀 Great | Unknown model | 2026-12-25 |
 | 🟢 | SpongeBob: Truth-Sq. | `54510850` | 📱 iOS | Playable | 🚀 Great | iPad Mini (A17 Pro) | 2026-06-27 |
@@ -519,7 +520,6 @@
 | 🔴 | Ninja Gaiden Black (Europe) | `5443000D` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 17 Pro Max | 2026-11-18 |
 | 🔴 | Plants vs Zombies Garden Warfare | `454109C9` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone XS Max | 2026-04-18 |
 | 🔴 | SmackDown vs. RAW 2009 | `54510826` | 📱 iOS | Doesn't Boot | ➖ N/A | iPad (A16) | 2026-03-16 |
-| 🔴 | Split/Second | `425607E7` | 🖥️ macOS | Doesn't Boot | ➖ N/A | MacBook Pro (M1) | 2026-04-12 |
 | 🔴 | SpongeBob SquarePants: Underpants Slam | `5841089F` | 📱 iOS | Doesn't Boot | ➖ N/A | iPad Mini (A17 Pro) | 2026-03-15 |
 | 🔴 | Star Ocean: The Last Hope | `535107DD` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16 Pro | 2026-03-03 |
 | 🔴 | State of Decay | `584111E8` | 📱 iOS | Doesn't Boot | ➖ N/A | iPhone 16 | 2026-07-15 |
