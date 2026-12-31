@@ -168419,20 +168419,39 @@
     "perf": "great",
     "tags": [],
     "platforms": [
+      "ios",
       "macos"
     ],
     "lastReport": {
-      "device": "MacBook Pro (M1 Pro)",
-      "platform": "macos",
-      "osVersion": "26.5.2",
+      "device": "iPhone 16",
+      "platform": "ios",
+      "osVersion": "27.2.1",
       "arch": "arm64",
-      "gpuBackend": "msc"
+      "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-31",
     "issueNumber": 962,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/962",
-    "notes": "Tested the Sonic & Sega All-Stars Racing with Banjo-Kazooie (USA, Europe) (Rev 1) ISO on an M1 Pro (32 GB), macOS 26.5.2, Release build 2.4.2 (12542), default settings, 1x resolution, Xbox-style gamepad.\n\n- Boots straight into menus and races. Played about 10 minutes with no crashes or hangs (36k+ guest frames).\n- Controller input works.\n- Audio (PHASE backend) is clean: 0 underruns logged.\n- Speed stays near full. There are short hitches the first time a new shader is seen (async pipeline compile with a vertex-only placeholder), and they go away once the cache is warm.\n- Missing XInputdFF* force-feedback exports (ordinals 0x282 to 0x289) and XamInputGetUserVibrationLevel, so rumble probably doesn't work. Gameplay isn't affected.\n- One unimplemented extern call: XCustomSetAction (harmless).\n- At boot there is a one-time GuestScheduler watchdog warning (\"no guest frame presented in 2000 ticks\"). It recovers by itself.\n- Pausing and resuming when the window is backgrounded or foregrounded works.",
+    "notes": "No performance issues.",
     "reports": [
+      {
+        "device": "iPhone 16",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-31",
+        "notes": "No performance issues.",
+        "screenshots": [],
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.12",
+          "buildNumber": "12763",
+          "commitShort": "d2bf2ab13"
+        }
+      },
       {
         "device": "MacBook Pro (M1 Pro)",
         "platform": "macos",
@@ -168457,54 +168476,54 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Tested the Sonic & Sega All-Stars Racing with Banjo-Kazooie (USA, Europe) (Rev 1) ISO on an M1 Pro (32 GB), macOS 26.5.2, Release build 2.4.2 (12542), default settings, 1x resolution, Xbox-style gamepad.\n\n- Boots straight into menus and races. Played about 10 minutes with no crashes or hangs (36k+ guest frames).\n- Controller input works.\n- Audio (PHASE backend) is clean: 0 underruns logged.\n- Speed stays near full. There are short hitches the first time a new shader is seen (async pipeline compile with a vertex-only placeholder), and they go away once the cache is warm.\n- Missing XInputdFF* force-feedback exports (ordinals 0x282 to 0x289) and XamInputGetUserVibrationLevel, so rumble probably doesn't work. Gameplay isn't affected.\n- One unimplemented extern call: XCustomSetAction (harmless).\n- At boot there is a one-time GuestScheduler watchdog warning (\"no guest frame presented in 2000 ticks\"). It recovers by itself.\n- Pausing and resuming when the window is backgrounded or foregrounded works.",
-        "updatedAt": "2026-12-19",
-        "reportCount": 1,
+        "notes": "No performance issues.",
+        "updatedAt": "2026-12-31",
+        "reportCount": 2,
         "latestReport": {
-          "device": "MacBook Pro (M1 Pro)",
-          "platform": "macos",
-          "osVersion": "26.5.2",
+          "device": "iPhone 16",
+          "platform": "ios",
+          "osVersion": "27.2.1",
           "arch": "arm64",
-          "gpuBackend": "msc",
+          "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-19",
-          "notes": "Tested the Sonic & Sega All-Stars Racing with Banjo-Kazooie (USA, Europe) (Rev 1) ISO on an M1 Pro (32 GB), macOS 26.5.2, Release build 2.4.2 (12542), default settings, 1x resolution, Xbox-style gamepad.\n\n- Boots straight into menus and races. Played about 10 minutes with no crashes or hangs (36k+ guest frames).\n- Controller input works.\n- Audio (PHASE backend) is clean: 0 underruns logged.\n- Speed stays near full. There are short hitches the first time a new shader is seen (async pipeline compile with a vertex-only placeholder), and they go away once the cache is warm.\n- Missing XInputdFF* force-feedback exports (ordinals 0x282 to 0x289) and XamInputGetUserVibrationLevel, so rumble probably doesn't work. Gameplay isn't affected.\n- One unimplemented extern call: XCustomSetAction (harmless).\n- At boot there is a one-time GuestScheduler watchdog warning (\"no guest frame presented in 2000 ticks\"). It recovers by itself.\n- Pausing and resuming when the window is backgrounded or foregrounded works.",
+          "date": "2026-12-31",
+          "notes": "No performance issues.",
           "screenshots": [],
-          "source": "github",
+          "source": "app",
           "build": {
-            "appVersion": "2.4.2",
-            "buildNumber": "12542",
-            "commitShort": "744149324"
+            "appVersion": "2.4.12",
+            "buildNumber": "12763",
+            "commitShort": "d2bf2ab13"
           }
         },
         "bestReport": {
-          "device": "MacBook Pro (M1 Pro)",
-          "platform": "macos",
-          "osVersion": "26.5.2",
+          "device": "iPhone 16",
+          "platform": "ios",
+          "osVersion": "27.2.1",
           "arch": "arm64",
-          "gpuBackend": "msc",
+          "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-19",
-          "notes": "Tested the Sonic & Sega All-Stars Racing with Banjo-Kazooie (USA, Europe) (Rev 1) ISO on an M1 Pro (32 GB), macOS 26.5.2, Release build 2.4.2 (12542), default settings, 1x resolution, Xbox-style gamepad.\n\n- Boots straight into menus and races. Played about 10 minutes with no crashes or hangs (36k+ guest frames).\n- Controller input works.\n- Audio (PHASE backend) is clean: 0 underruns logged.\n- Speed stays near full. There are short hitches the first time a new shader is seen (async pipeline compile with a vertex-only placeholder), and they go away once the cache is warm.\n- Missing XInputdFF* force-feedback exports (ordinals 0x282 to 0x289) and XamInputGetUserVibrationLevel, so rumble probably doesn't work. Gameplay isn't affected.\n- One unimplemented extern call: XCustomSetAction (harmless).\n- At boot there is a one-time GuestScheduler watchdog warning (\"no guest frame presented in 2000 ticks\"). It recovers by itself.\n- Pausing and resuming when the window is backgrounded or foregrounded works.",
+          "date": "2026-12-31",
+          "notes": "No performance issues.",
           "screenshots": [],
-          "source": "github",
+          "source": "app",
           "build": {
-            "appVersion": "2.4.2",
-            "buildNumber": "12542",
-            "commitShort": "744149324"
+            "appVersion": "2.4.12",
+            "buildNumber": "12763",
+            "commitShort": "d2bf2ab13"
           }
         },
-        "device": "MacBook Pro (M1 Pro)",
-        "platform": "macos",
-        "osVersion": "26.5.2",
+        "device": "iPhone 16",
+        "platform": "ios",
+        "osVersion": "27.2.1",
         "arch": "arm64",
-        "gpuBackend": "msc",
+        "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.2",
-          "buildNumber": "12542",
-          "commitShort": "744149324"
+          "appVersion": "2.4.12",
+          "buildNumber": "12763",
+          "commitShort": "d2bf2ab13"
         }
       }
     }

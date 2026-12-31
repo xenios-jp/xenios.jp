@@ -4,7 +4,7 @@
 >
 > 🟢 Playable: **367** · 🔵 In-Game: **54** · 🟡 Intro: **18** · 🟠 Loads: **36** · 🔴 Doesn't Boot: **40**
 >
-> 📱 iOS: **484** · 🖥️ macOS: **93**
+> 📱 iOS: **485** · 🖥️ macOS: **93**
 
 ## Legend
 
@@ -305,7 +305,7 @@
 | 🟢 | Sniper Elite 3: Ultimate Edition | `464F0803` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Pro Max | 2026-12-23 |
 | 🟢 | Sniper Ghost Warrior 2 | `435907D4` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Pro Max | 2026-12-20 |
 | 🟢 | Sniper: Ghost Warrior | `435907D1` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Pro Max | 2026-12-23 |
-| 🟢 | Sonic & SEGA All-Stars Racing | `53450815` | 🖥️ macOS | Playable | 🚀 Great | MacBook Pro (M1 Pro) | 2026-12-19 |
+| 🟢 | Sonic & SEGA All-Stars Racing | `53450815` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPhone 16 | 2026-12-31 |
 | 🟢 | Sonic Adventure 2 | `58411202` | 📱 iOS | Playable | 🚀 Great | iPad (A16) | 2026-12-26 |
 | 🟢 | Sonic CD | `584111F1` | 📱 iOS | Playable | 🚀 Great | iPhone 16e | 2026-12-22 |
 | 🟢 | Sonic Generations | `53450848` | 📱 iOS | Playable | 👌 OK | iPhone 13 Pro Max | 2026-09-28 |
