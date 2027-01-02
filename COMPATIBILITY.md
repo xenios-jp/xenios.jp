@@ -1,10 +1,10 @@
 # XeniOS Compatibility List
 
-> **515 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
+> **517 games tested** — auto-generated from [`data/compatibility.json`](data/compatibility.json)
 >
-> 🟢 Playable: **368** · 🔵 In-Game: **54** · 🟡 Intro: **18** · 🟠 Loads: **36** · 🔴 Doesn't Boot: **39**
+> 🟢 Playable: **369** · 🔵 In-Game: **54** · 🟡 Intro: **19** · 🟠 Loads: **36** · 🔴 Doesn't Boot: **39**
 >
-> 📱 iOS: **486** · 🖥️ macOS: **93**
+> 📱 iOS: **488** · 🖥️ macOS: **93**
 
 ## Legend
 
@@ -70,6 +70,7 @@
 | 🟢 | Call of Duty 3 | `415607E1` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-11-08 |
 | 🟢 | Call of Duty 4: Modern Warfare | `415607E6` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPad Air 11-inch (M2) | 2026-11-07 |
 | 🟢 | Call of Duty Classic | `58410957` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro Max | 2026-09-27 |
+| 🟢 | Call of Duty: Advanced Warfare | `41560914` | 📱 iOS | Playable | 🚀 Great | iPhone 17 Pro | 2027-01-02 |
 | 🟢 | Call of Duty: Black Ops | `41560855` | 📱 iOS | Playable | 🚀 Great | iPhone 14 Pro Max | 2026-12-20 |
 | 🟢 | Call of Duty: Black Ops II | `415608C3` | 📱 iOS | Playable | 👌 OK | iPhone 13 | 2026-12-27 |
 | 🟢 | Call of Duty: Black Ops III | `4156091D` | 📱 iOS, 🖥️ macOS | Playable | 🚀 Great | iPhone 16 Pro Max | 2026-11-19 |
@@ -451,6 +452,7 @@
 | 🟡 | Lego Batman 2: DC Super Heroes | `57520817` | 📱 iOS | Intro | 🐢 Poor | iPhone 13 | 2026-06-11 |
 | 🟡 | Lego Lord of the Rings | `5752081D` | 📱 iOS | Intro | 🐢 Poor | iPhone 16e | 2026-06-15 |
 | 🟡 | Naruto Shippuden: UNS 3 Full Burst | `4E4D085C` | 📱 iOS | Intro | 🐢 Poor | iPhone 15 Pro Max | 2026-03-13 |
+| 🟡 | NBA 2K18 | `545408C0` | 📱 iOS | Intro | 👌 OK | iPhone 16 Pro Max | 2027-01-02 |
 | 🟡 | PopCap Collection | `504787D8` | 📱 iOS | Intro | 🚀 Great | iPhone 13 Pro | 2026-09-10 |
 | 🟡 | Silent Hill: HD Collection | `4B4E0845` | 📱 iOS | Intro | 🚀 Great | iPad Pro 11-inch (M5) | 2026-03-31 |
 | 🟡 | Slender: The Arrival | `58411430` | 📱 iOS | Intro | 👌 OK | iPhone 16 | 2026-07-15 |
